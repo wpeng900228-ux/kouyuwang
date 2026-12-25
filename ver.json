@@ -1,15 +1,16 @@
 {
-  "v": "1.0.12",
-  "code": 13,
-  "ver": "1.0.12",
-  "versionName": "1.0.12",
-  "versionCode": 13,
+  "v": "1.0.13",
+  "code": 14,
+  "ver": "1.0.13",
+  "versionName": "1.0.13",
+  "versionCode": 14,
   "apk": "app.apk",
-  "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.12/app.apk",
+  "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.13/app.apk",
   "at": "2026-12-25",
-  "note": "1.0.12：修复补中文下载后仍显示补中文，已下完中文册自动补记账免重下。",
-  "apk_md5": "5f1276d0ece16c98abe27780cee435e3",
-  "apk_sha256": "870449cacc45fa46ea0da801bf7b291203e3435c242c580e253174e5a9dc6213",
-  "html_md5": "aa823a1699ca14a82d8013f7f4e95270",
-  "sig": "U+93EETQlO1MoiM3/iVY7Xy7hqJwl6zwYcArGf8FUTzQy4/V0A7/HZvjzNYMknMftJv7M/WkUgSQTLQxsLZoiALn49Y/E2JTCq2/C2X+opMJ8HxfmZ1o5z675PWiq7Y0I/8gWu3NLQ7Dy+Jfo1tpIsF+eY7FBw9YdC31aeLg2Dr8Ct9NbeCClMUE/0LeluWjr4/ioHBmorLp+Z2RTKGZYA1IOThEWwp4jCMXXBAaGibotgku4vPHj0MPJaAaUOvK2vGrZpBt+Q+f0aopomNhxGWB589iWp7DQ0iTOgJ5dUq0wsbZvk71l+q4nAXNDozX7hYVLaFfmqbWTypXx9iJViQ/m1//x/Qo2jTV26qY1j03O+v8Jw6cuwIexnSyWcpiVzwORvsMvK0Aqq6tTPr4igW2Zo9iM3jc861mH0gG210qa4vCDOpiIp7ZO8fjlVh4AgTWRoEKbtHhWzwxMnB/uGYIRYJ1Jq2CQ4MoyMWfaJ7fLgK5+Fsx3nTZ2DB5j/uf"
+  "note": "1.0.13：英音美音包下载记账修复，已下完自动补记账免重下。",
+  "apk_md5": "fe8994e84bba9fcff3f1b0e13be6ae45",
+  "apk_sha256": "38038aa96cb3c50e129d0bc4e3c2da8577bc58938e597ddbeb4c88c0f9b88534",
+  "html_md5": "fceef4257279a02d1cf1a0d6d2e0935e",
+  "roll": 100,
+  "sig": "BflH/sTEwbGC4YwWvp0/4vw1iD5xFusMgE+AbSnGRn1UWzyppVBS0NW27ZwC8cejbn/JO9ptbF4WQw8S21b0Pp/dhFAy90F+7q9DVeWuHuSoAZTQmjl5QQugs1/PsnVDLBLiuLmt/VCf6Vf7NcKeQdG+CHYNaracQlErTAyxN3XCx+gyLLSCGWGFnVRlKocAEum4DngktK2XGjT+45fMewSgTmEXbTigZJS9DX9qNx2LTXOOHfg/R3FdfrwnfxIwdy6JAu65t2R2NvWCEdaU44bA6wYsgbcQyFlTvSUEFzgnZVEeHWOkXOVswKkfo/WTl4gSb763dO4Lk99AUZgBHy/Q4EkMmQWjBKmE/czhG+04e8aQmd/EAHo5+qQY4cBbhxgjSkliOQYWyYILCFgYeQB50yPPILD9DLQ8F0A2aSAhBiGGpBIvBReBZotAl1yQIx8vDwrx6znYBZBLCHIzNMPhdFnQ42wfVCS+Wq45Aa7543VWPPQibkbNoSoN4yV3"
 }

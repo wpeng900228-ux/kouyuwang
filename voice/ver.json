@@ -1,0 +1,16 @@
+{
+  "v": "1.0.13",
+  "code": 14,
+  "ver": "1.0.13",
+  "versionName": "1.0.13",
+  "versionCode": 14,
+  "apk": "app.apk",
+  "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.13/app.apk",
+  "at": "2026-12-25",
+  "note": "1.0.13：英音美音包下载记账修复，已下完自动补记账免重下。",
+  "apk_md5": "fe8994e84bba9fcff3f1b0e13be6ae45",
+  "apk_sha256": "38038aa96cb3c50e129d0bc4e3c2da8577bc58938e597ddbeb4c88c0f9b88534",
+  "html_md5": "fceef4257279a02d1cf1a0d6d2e0935e",
+  "roll": 100,
+  "sig": "BflH/sTEwbGC4YwWvp0/4vw1iD5xFusMgE+AbSnGRn1UWzyppVBS0NW27ZwC8cejbn/JO9ptbF4WQw8S21b0Pp/dhFAy90F+7q9DVeWuHuSoAZTQmjl5QQugs1/PsnVDLBLiuLmt/VCf6Vf7NcKeQdG+CHYNaracQlErTAyxN3XCx+gyLLSCGWGFnVRlKocAEum4DngktK2XGjT+45fMewSgTmEXbTigZJS9DX9qNx2LTXOOHfg/R3FdfrwnfxIwdy6JAu65t2R2NvWCEdaU44bA6wYsgbcQyFlTvSUEFzgnZVEeHWOkXOVswKkfo/WTl4gSb763dO4Lk99AUZgBHy/Q4EkMmQWjBKmE/czhG+04e8aQmd/EAHo5+qQY4cBbhxgjSkliOQYWyYILCFgYeQB50yPPILD9DLQ8F0A2aSAhBiGGpBIvBReBZotAl1yQIx8vDwrx6znYBZBLCHIzNMPhdFnQ42wfVCS+Wq45Aa7543VWPPQibkbNoSoN4yV3"
+}
