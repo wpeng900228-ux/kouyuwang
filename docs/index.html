@@ -10204,11 +10204,11 @@ function vCmp0(a, b) {
 }
 let UP = { busy: false, info: null, msg: '', at: 0, err: '' };
 const CDN_BASE = 'https://raw.githubusercontent.com/wpeng900228-ux/kouyuwang/main';
-/* 更新源 GitHub 镜像：jsDelivr CDN 优先（加纳网络更稳），raw 兜底。
+/* 更新源 GitHub 镜像：raw 优先，jsDelivr 兜底（仓库超 50MB 时 jsDelivr 对 ver.json 返回 403，实测 raw 200）。
    以前只拉 raw 且仓库里没有 ver.json，检查更新必报「连不上服务器」。 */
 const VER_BASES = [
-  'https://cdn.jsdelivr.net/gh/wpeng900228-ux/kouyuwang@main',
-  CDN_BASE
+  CDN_BASE,
+  'https://cdn.jsdelivr.net/gh/wpeng900228-ux/kouyuwang@main'
 ];
 function verUrl() {
   return VER_BASES[0] + '/ver.json';
