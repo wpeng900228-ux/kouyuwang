@@ -1,16 +1,16 @@
 {
-  "v": "1.0.17",
-  "code": 18,
-  "ver": "1.0.17",
-  "versionName": "1.0.17",
-  "versionCode": 18,
+  "v": "1.0.18",
+  "code": 19,
+  "ver": "1.0.18",
+  "versionName": "1.0.18",
+  "versionCode": 19,
   "apk": "app.apk",
   "apk2": "app.apk",
   "at": "2026-12-25",
-  "note": "1.0.17：设置点哪停哪、a等虚词弱读、重点陈述句降调、Opus 64k标注。",
-  "apk_md5": "4c1de50b97297bb6def6442b4cb153b4",
-  "apk_sha256": "b359b60146bc533992a4b6444ca9f12fc6b5dd51b183f0d86953c7077f0179bb",
-  "html_md5": "085a58e577d6a08ed10dbaf231fdab5e",
+  "note": "1.0.18：a弱读重做、整句a弱读降调、箭头不读、播放跟读大按钮防误触、例句音标纯IPA。",
+  "apk_md5": "9759059f9569c31f040b03336241c84b",
+  "apk_sha256": "f753308b311ef44873e0102c0cc8afd1229acbab7fa579fa8d90661b6f8810f4",
+  "html_md5": "e2f110eb12e6f75fdf6d9814f2ca015e",
   "roll": 100,
-  "sig": "gC1N/6S+RdsoNPJg3NP2oJbIrMC+1TM5C04n8WTP2uzcYJ15TyK5QxrQ3aJNBqT8PxcorUf4CX30qoad+BWRCjT88Y5ibwHZihVHHXJo0QTnTUZJVDyI8IXGPiYrL9erz6bkkqmpd6R2sn5nntuTOGVg5nG+YTZpgT8Qz1TLOsrPom0utSn1uGBu0lVPShYkc0ejqmTQOHv4z8d5fI/5sAheNts7UIaY3AiUboGDgrtHaLd8F+lNKhA+9pa61qR0aY45wkM855md46oUYyFdvEZjHqOtLhBJzFMHRDhYAdceIPrC7s2WN5UgK2gbSXMOHSl2XqxiwLsPY2sYPWTNCVVSAQ6QB11NxPz4mnjZCMvriE/2HW+11pRUxcsmHTalyO+NdC6iwEHxOtLy/VByGZmw6UMlo77cUcGBhgZyPJzyLcUon1BgFbGTZ8Es67CVz2RRDhx+L83wQWkelcBg3renSEcHii2ZiVD76r599V1X6W0JwSYQ78rGv7DWW5H1"
+  "sig": "X15y+wITvBb9HznJOCYAmbB6Ygmsgs9UMm7pQud3X6vG1AvPZhiGemtc96SzUSrp8iSx28aeWlmTPAwNEop+lS/HrIdbmeUO9s3emZpvmo1VRQ8rvpN5X4ZYm5KbgDpg1MELZ61Iq1Mij4wQzT7G/i8vp9rYghr4ZnEQsQ8HykUHIEzO+V5nhVV2sj//5NbDsCnupL6mMQPlWvRtuYpuWuxhI+H78HuDM0SiKHiUL7ZWIa6SjqCGQNPLUkGHrHCAH6vSDG5CUFu4nfvxBfjgKFSVpdYGVSnm88u01gY21DFp6R91yi4tB/7P3fmAFmzuJygDF+IARyjNr+YkyP2n07whHItu4wcBfc8RKwC4Ab+OkutkmcLMiB3fIvLvB4mOWnN3v+WBAnAxyUwijo6d5X52S3GDq34rHh2QHf4BUvK5M35v3cmo7Y3AmQxA+YwTOzKAl2NNkrxpXdAekEXDwY22TyUUSCVs2cE73YbsN1M9ZvLlzOY3rJcBEW+ySoQb"
 }
