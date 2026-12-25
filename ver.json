@@ -1,16 +1,16 @@
 {
-  "v": "1.0.14",
-  "code": 15,
-  "ver": "1.0.14",
-  "versionName": "1.0.14",
-  "versionCode": 15,
+  "v": "1.0.15",
+  "code": 16,
+  "ver": "1.0.15",
+  "versionName": "1.0.15",
+  "versionCode": 16,
   "apk": "app.apk",
-  "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.14/app.apk",
+  "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.15/app.apk",
   "at": "2026-12-25",
-  "note": "1.0.14：全局优化，图标统一深浅适配，删重复，下载进度，流畅度。",
-  "apk_md5": "9aedeb51ecc069aed0074758fbc2d140",
-  "apk_sha256": "acd01844de063af7cc39f22e4035a6bcbb43ed5fbb4f4b3fcb961f70303a5ef8",
-  "html_md5": "c3f658a9eea2f6386a54b3ba7b09c636",
+  "note": "1.0.15：深浅适配修起点选项白底白字，删随身听底部提示。",
+  "apk_md5": "9eb3a9d50923726c4edf96a7b84f435f",
+  "apk_sha256": "c82e2a3c0e6d7b4cf1b2189a98866bb854a4363b8f369c146320fb296bcf7ea8",
+  "html_md5": "db4da508b6d94189f2794837eff1dafe",
   "roll": 100,
-  "sig": "PVeHjXF9p/kYlCw7MReBAk4xaIeLCgvKwHjjUTITFMyLYFB4Ni/MmBRLOJj/Aneb8Wu3mIYv53UULt3sMcS4LxP17LgLzCZt+Rp3Cj1rpv7KDxgoOgnIEtEnTz57LJidyoidBIepHqIhKrU/y9jbbmDe6DfQEp0unWsccXSNUSypkdZH6aQ1ZDYK2tWGvZ3R/t8X4slTRsQoyh/TsW2jJm0oKEUirZwnJOTWX3IU5FG2us49SYBVoV2b9mgtRmKhdwhqVG6oShfQOSqJqNRBh4uVT5M/Bkf+vG2saM7ILiSfmw6w6TCIhbkpB25OcsJ0Eha3xIF4eeiSzmdL2c8OC0ASXYGDGk2CA50cuL2np1Z5kMlmmPJOBQMCmBYKX+8F/WwvMDcLyhuHP0/cLhNhak7Dp27R/iNHBQ+TWf71v9fSRqni8fBPyj/PFvQqaCGPSrx59odtVNF2djLI0+SBEAxmdi43GAeSxi4U0GGR/Ww27tmWQdmquUlUnfENFTm6"
+  "sig": "Yq0DARRknsq1KBefROjlzqfNwLNR4qf7w/8ESpiryQpcTHL3umBxkq6ULIyOPb4sFT3624x37DjyazOxQrn9gjG1vPPgw7k9F5a931CjdXY52Kk21XfpokDhzM5+PGwf3LaLL2Wx3iHDGSVWzGbLn5AezIx13YwdV2l4LJkFIm6viIkb8VJPx54GgEimGAoJt+O583HXn2wummsxhRqYrL+Wfg/lVcJVPcfd6F0VZsFsWoFU4Zjv3qeSXU8CIQ13MloEfS7C7A5S9VqWkJrXDPEBgCmJAt7LtJpeHkO6x+mGd209syX9Abt+vAyg4iS7A07n+vbqBBapP2XmvZIvfkvJUmce4IigQo6f+BPdtckGxZ2s9wsE/Cs/xrMDh7KVbAxaBWNJ/XIsiUmj3yK4UBmkeVu5mU/Zw2sTmF/IKXjylmDdmlsT/WjgCNKBhZRw7NijnMwnyGicPV1uxhHPiEfhDfu0uU5kjL6UauYiXct3xLZEYwHN0aT5X4pIpA/j"
 }
