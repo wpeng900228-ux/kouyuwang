@@ -1,16 +1,16 @@
 {
-  "v": "1.0.15",
-  "code": 16,
-  "ver": "1.0.15",
-  "versionName": "1.0.15",
-  "versionCode": 16,
+  "v": "1.0.16",
+  "code": 17,
+  "ver": "1.0.16",
+  "versionName": "1.0.16",
+  "versionCode": 17,
   "apk": "app.apk",
-  "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.15/app.apk",
+  "apk2": "app.apk",
   "at": "2026-12-25",
-  "note": "1.0.15：深浅适配修起点选项白底白字，删随身听底部提示。",
-  "apk_md5": "9eb3a9d50923726c4edf96a7b84f435f",
-  "apk_sha256": "c82e2a3c0e6d7b4cf1b2189a98866bb854a4363b8f369c146320fb296bcf7ea8",
-  "html_md5": "db4da508b6d94189f2794837eff1dafe",
+  "note": "1.0.16：深浅小屏大字适配、词句库流畅、下载进度、应急品类WhatsApp模板新故事、句子发音诊断语气连读弱读爆破。",
+  "apk_md5": "536da28fbc21bdd7e805e217fad78bb3",
+  "apk_sha256": "b21b5a26ed98d2e711aa8b3047a077c6d074fe03cf8d7092c660ac388f71393a",
+  "html_md5": "18a5012bb9c2235f71d9cc57fea01b7a",
   "roll": 100,
-  "sig": "Yq0DARRknsq1KBefROjlzqfNwLNR4qf7w/8ESpiryQpcTHL3umBxkq6ULIyOPb4sFT3624x37DjyazOxQrn9gjG1vPPgw7k9F5a931CjdXY52Kk21XfpokDhzM5+PGwf3LaLL2Wx3iHDGSVWzGbLn5AezIx13YwdV2l4LJkFIm6viIkb8VJPx54GgEimGAoJt+O583HXn2wummsxhRqYrL+Wfg/lVcJVPcfd6F0VZsFsWoFU4Zjv3qeSXU8CIQ13MloEfS7C7A5S9VqWkJrXDPEBgCmJAt7LtJpeHkO6x+mGd209syX9Abt+vAyg4iS7A07n+vbqBBapP2XmvZIvfkvJUmce4IigQo6f+BPdtckGxZ2s9wsE/Cs/xrMDh7KVbAxaBWNJ/XIsiUmj3yK4UBmkeVu5mU/Zw2sTmF/IKXjylmDdmlsT/WjgCNKBhZRw7NijnMwnyGicPV1uxhHPiEfhDfu0uU5kjL6UauYiXct3xLZEYwHN0aT5X4pIpA/j"
+  "sig": "WfmprP3Z4LxbA9Pn3Q8Zj+GTfZLOMY/Bh3vfYnFpQZtVKL++jUH0HrCVoK1O6f+8iwcjDcjBdfTazlkvwSLmeporyZTIsng1MKMxIX0l6FWJUyL5H5YqfWbWdGFfyczHH2b43WHzWyhHd8ceicEtBCD8TaN+T9XzvfDRt7rm8KQtxJ2hqYnOmSQHQqax/+pyGAGF9MbsZvhBGtFi6E9nm76j7miQVEo2Fh1vsz9utRPmaqEWYF+egn9BE7SJgnlorz+lPjw21qEGWDFZR+ymL2UtnWt//ksiTDhNxqkhR4QPQIqdgDMUmsb0FEuQ79GpeXQ39cABYyq83HTp5Rb8QLT8xvKyLOKf0Cz0nhsfqeLCj5oktpB1MYqSDi5H0tOj2n8KTB3Dg4qfEAg29uqcoBk86gn1fViJeOXq4tZQ3kgxo/DNM+B/q4bi9UASBreoFmcnXdBii33hRDDd94e/yb4cBwSKVKmV+Vp62zaUVzQpR+1SwxffUJNuIfRwieYI"
 }
