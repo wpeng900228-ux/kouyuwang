@@ -1,15 +1,15 @@
 {
-  "v": "1.0.10",
-  "code": 11,
-  "ver": "1.0.10",
-  "versionName": "1.0.10",
-  "versionCode": 11,
+  "v": "1.0.11",
+  "code": 12,
+  "ver": "1.0.11",
+  "versionName": "1.0.11",
+  "versionCode": 12,
   "apk": "app.apk",
-  "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.10/app.apk",
+  "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.11/app.apk",
   "at": "2026-12-25",
-  "note": "1.0.10：删今日重复补习卡和练习场标题行，复习问答图标深色对比优化；新热更签名密钥，装此版后软件内一键升级。",
-  "apk_md5": "c762cf96d22dede66966ffd7e5e26348",
-  "apk_sha256": "2e34fc644b317a326cf3c19a84db308ba3a020bfb2e75aaa9773b48b9a915964",
-  "html_md5": "0a6949782325b817396ae2ce92025e83",
-  "sig": "TLj/H7R+vyHFZG2S8A6Jqp5yez/pjED6hIPTS2ltm4xRp0Exbh+vV6dlo3lySCfj6i7Vl506cPAFrr3OhjLxAt3de4fpfYSnzo5mnriXxgEicfpSiTZm6K2Y1LmTZbF4PT4QM7LvKg+pqAUI/lbnhg/JrS9fGyc9XCyeZN4Yg5a9dzF7eylMHB8LqL+RJoGTgXmpyggkQiwb76Py0WkJOKeub+F4J0LBP09dO2elcozKvl+IAZgVgpLziD/9A8HYjVZpy0rXQMXvcZ6N7Sb5Ldv+tnDjTVxIIxaBicdlEEHGXfbozGjxvqFa21AVc7aBrnHuMtcEE/UZbhUos9vgwQMcKcpXF2EWDmT5e3CxQmu0e2m2brp6l3ncf5PSVKPL3halQVSlxKylmFT6LN5u7dF2bicMmu0KgN8RhbfHASwypjR1ZvUwADRERwtZiCyeSvv1teU44Mo/Tj9iP9WRCX/c/sp0K+dLNXkT2QZcN/PAFrN/K4k+GaEtSIq9tdSe"
+  "note": "1.0.11：删今日重复补习卡和练习场标题行，复习图标深色优化，流畅度优化；新热更签名密钥，装此版后软件内一键升级。",
+  "apk_md5": "4da8e17a6f016c2f3192fa116f01a5b9",
+  "apk_sha256": "d85b15aec39e6e0b1ec258bfed527654f193773aa7600e486b4ace8f403a5db8",
+  "html_md5": "10fb539b9ae56ec6dbbd24d70e280668",
+  "sig": "F1I+QpKMKULjVQsM98T/k2AAb6+TyIe4HGQwhyWz4G7Z2q44lF/Ak8EG8iRTUT0VLN6lHeRTm+v4ogMRvXaiaFJndWTublxql0H4Z1pMFs3JlvIO7p6A1yU2+ixRPrkJS1eT+6Bw7TbKGEgI6r8Bd4+uIzrtAjczIra3OxeQ+LwNXqwtZSK0Jbudsqm88q8ZFyxw+ntiROLD3T7xRAC11ITbWhbb1vVdWUQhF2XKXz8DSGoTsZOf5VpkxC8yrppAYinH/LGVqctQBAo9xHvypIreyyVc+7RHcjUJEFKf6WQroxkNe6Uth6PDal+7UALklDrOKnjqRBd0lNwGQ5Td48hpoGv8u04+f2zOaR4YPYAiWbeDs4Sk1MxGqhBoTllNusUgcncMOfX3gelzvug40WkVtT8y7CgW0sxplTN7wm7OwHeSv+/adVWvBr3/olpsGGm4PfG/qTn1b7rn479qdC6/3Fi6UNUbJjHQdXmOTaMg/uklnkYczVMGhYiZkBuo"
 }
