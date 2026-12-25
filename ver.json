@@ -1,1 +1,1 @@
-{"apk":"app.apk","apk2":"","apk_md5":"","apk_sha256":"","at":"2026-12-25","code":4,"html_md5":"","note":"更新源已换 GitHub 镜像（jsDelivr 优先、raw 兜底）；正式发布前一键安装暂停，网页预览刷新即最新。","v":"1.0.3","ver":"1.0.3","versionCode":4,"versionName":"1.0.3"}
+{"apk": "app.apk", "apk2": "", "apk_md5": "", "apk_sha256": "", "at": "2026-12-25", "code": 5, "html_md5": "", "note": "等级图标错开、左右划今日三卡；正式发布前一键安装暂停，网页预览刷新即最新。", "v": "1.0.4", "ver": "1.0.4", "versionCode": 5, "versionName": "1.0.4"}
