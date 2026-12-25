@@ -1,16 +1,16 @@
 {
-  "v": "1.0.18",
-  "code": 19,
-  "ver": "1.0.18",
-  "versionName": "1.0.18",
-  "versionCode": 19,
+  "v": "1.0.19",
+  "code": 20,
+  "ver": "1.0.19",
+  "versionName": "1.0.19",
+  "versionCode": 20,
   "apk": "app.apk",
   "apk2": "app.apk",
   "at": "2026-12-25",
-  "note": "1.0.18：a弱读重做、整句a弱读降调、箭头不读、播放跟读大按钮防误触、例句音标纯IPA。",
-  "apk_md5": "9759059f9569c31f040b03336241c84b",
-  "apk_sha256": "f753308b311ef44873e0102c0cc8afd1229acbab7fa579fa8d90661b6f8810f4",
-  "html_md5": "e2f110eb12e6f75fdf6d9814f2ca015e",
+  "note": "1.0.19：全局深入排查修复——下载记账/镜像/校验、深浅色、词句库双跳页、金币双发、随身听队列错位、跟读评分序列对齐、考试门禁、升级源容错、原生后台与下载续装。",
+  "apk_md5": "78bab457842cc88d7e6669c511fb3a0b",
+  "apk_sha256": "a756bbe8dfe3a098885e873ddeb21eb2fc6af7ec86575fe0cbd2eb45aed64575",
+  "html_md5": "cdc68623bf9483f5bc16f58e2f0ee34f",
   "roll": 100,
-  "sig": "X15y+wITvBb9HznJOCYAmbB6Ygmsgs9UMm7pQud3X6vG1AvPZhiGemtc96SzUSrp8iSx28aeWlmTPAwNEop+lS/HrIdbmeUO9s3emZpvmo1VRQ8rvpN5X4ZYm5KbgDpg1MELZ61Iq1Mij4wQzT7G/i8vp9rYghr4ZnEQsQ8HykUHIEzO+V5nhVV2sj//5NbDsCnupL6mMQPlWvRtuYpuWuxhI+H78HuDM0SiKHiUL7ZWIa6SjqCGQNPLUkGHrHCAH6vSDG5CUFu4nfvxBfjgKFSVpdYGVSnm88u01gY21DFp6R91yi4tB/7P3fmAFmzuJygDF+IARyjNr+YkyP2n07whHItu4wcBfc8RKwC4Ab+OkutkmcLMiB3fIvLvB4mOWnN3v+WBAnAxyUwijo6d5X52S3GDq34rHh2QHf4BUvK5M35v3cmo7Y3AmQxA+YwTOzKAl2NNkrxpXdAekEXDwY22TyUUSCVs2cE73YbsN1M9ZvLlzOY3rJcBEW+ySoQb"
+  "sig": "Sj07C5bE6Epz86ZRFPGfBiQk31cNgfe6xgSZI4svfOHhENPbSfWw0rymRjqpiNvOEhS5IcJVdqUmvMGgvl3Fk+foC7DX8a6so/IR/OFS6wNo4vJxcvoIGf6hseqNj2UPYF+pgYNBSqXXjJqWZ0h73kWXfv6xiiJN8ACJMO8XsL9RaLDjgZSoKqyYclMf9V+WQ6Q5AcaD3lSnodPB9M11oL/zRrIP11iDlICa7or5UwX3+kaC8SWDhGu21CvVPg1SpaSZXte8EomOjX0G3p/8M0VJOdnAN6GZh4yPKFVnlMYzaz/hE2ajJgt53niTHp7N4bP2irivKfVEtHVoi0a26V73az7NfWmuSab561QMdmIz/lu81vI1c2v49Vfm10MXSsZjrRSi+8qG5J9DcCcshdKzIJe0EOSdML/joY9n3/E+z/E2hkhrCkrYjZvTsbOQ/el2rh5kkoVN0vqOBTNmeoBm7LlpAeFtKuzpP0oF0DSVbthG7RQgv5Jaw/Wimqai"
 }
