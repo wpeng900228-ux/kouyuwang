@@ -1,16 +1,16 @@
 {
-  "v": "1.0.16",
-  "code": 17,
-  "ver": "1.0.16",
-  "versionName": "1.0.16",
-  "versionCode": 17,
+  "v": "1.0.17",
+  "code": 18,
+  "ver": "1.0.17",
+  "versionName": "1.0.17",
+  "versionCode": 18,
   "apk": "app.apk",
   "apk2": "app.apk",
   "at": "2026-12-25",
-  "note": "1.0.16：深浅小屏大字适配、词句库流畅、下载进度、应急品类WhatsApp模板新故事、句子发音诊断语气连读弱读爆破。",
-  "apk_md5": "536da28fbc21bdd7e805e217fad78bb3",
-  "apk_sha256": "b21b5a26ed98d2e711aa8b3047a077c6d074fe03cf8d7092c660ac388f71393a",
-  "html_md5": "18a5012bb9c2235f71d9cc57fea01b7a",
+  "note": "1.0.17：设置点哪停哪、a等虚词弱读、重点陈述句降调、Opus 64k标注。",
+  "apk_md5": "4c1de50b97297bb6def6442b4cb153b4",
+  "apk_sha256": "b359b60146bc533992a4b6444ca9f12fc6b5dd51b183f0d86953c7077f0179bb",
+  "html_md5": "085a58e577d6a08ed10dbaf231fdab5e",
   "roll": 100,
-  "sig": "WfmprP3Z4LxbA9Pn3Q8Zj+GTfZLOMY/Bh3vfYnFpQZtVKL++jUH0HrCVoK1O6f+8iwcjDcjBdfTazlkvwSLmeporyZTIsng1MKMxIX0l6FWJUyL5H5YqfWbWdGFfyczHH2b43WHzWyhHd8ceicEtBCD8TaN+T9XzvfDRt7rm8KQtxJ2hqYnOmSQHQqax/+pyGAGF9MbsZvhBGtFi6E9nm76j7miQVEo2Fh1vsz9utRPmaqEWYF+egn9BE7SJgnlorz+lPjw21qEGWDFZR+ymL2UtnWt//ksiTDhNxqkhR4QPQIqdgDMUmsb0FEuQ79GpeXQ39cABYyq83HTp5Rb8QLT8xvKyLOKf0Cz0nhsfqeLCj5oktpB1MYqSDi5H0tOj2n8KTB3Dg4qfEAg29uqcoBk86gn1fViJeOXq4tZQ3kgxo/DNM+B/q4bi9UASBreoFmcnXdBii33hRDDd94e/yb4cBwSKVKmV+Vp62zaUVzQpR+1SwxffUJNuIfRwieYI"
+  "sig": "gC1N/6S+RdsoNPJg3NP2oJbIrMC+1TM5C04n8WTP2uzcYJ15TyK5QxrQ3aJNBqT8PxcorUf4CX30qoad+BWRCjT88Y5ibwHZihVHHXJo0QTnTUZJVDyI8IXGPiYrL9erz6bkkqmpd6R2sn5nntuTOGVg5nG+YTZpgT8Qz1TLOsrPom0utSn1uGBu0lVPShYkc0ejqmTQOHv4z8d5fI/5sAheNts7UIaY3AiUboGDgrtHaLd8F+lNKhA+9pa61qR0aY45wkM855md46oUYyFdvEZjHqOtLhBJzFMHRDhYAdceIPrC7s2WN5UgK2gbSXMOHSl2XqxiwLsPY2sYPWTNCVVSAQ6QB11NxPz4mnjZCMvriE/2HW+11pRUxcsmHTalyO+NdC6iwEHxOtLy/VByGZmw6UMlo77cUcGBhgZyPJzyLcUon1BgFbGTZ8Es67CVz2RRDhx+L83wQWkelcBg3renSEcHii2ZiVD76r599V1X6W0JwSYQ78rGv7DWW5H1"
 }
