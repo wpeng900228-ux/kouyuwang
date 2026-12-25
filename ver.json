@@ -1,1 +1,15 @@
-{"apk": "app.apk", "apk2": "", "apk_md5": "", "apk_sha256": "", "at": "2026-12-25", "code": 9, "html_md5": "", "note": "底栏今日/词句库/随身听/练习场/我的；今天要补放今日，练习工具放练习场。正式发布前一键安装暂停，网页预览刷新即最新。", "v": "1.0.8", "ver": "1.0.8", "versionCode": 9, "versionName": "1.0.8"}
+{
+  "v": "1.0.9",
+  "code": 10,
+  "ver": "1.0.9",
+  "versionName": "1.0.9",
+  "versionCode": 10,
+  "apk": "app.apk",
+  "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.9/app.apk",
+  "at": "2026-12-25",
+  "note": "1.0.9：删今日重复补习卡和练习场标题行；新热更签名密钥，装此版后软件内一键升级。",
+  "apk_md5": "f8c530b7fe60b11c17b2f79cf22caa53",
+  "apk_sha256": "5ceb06cddfe5dc88806e2d7a738064c9c346f886464ae45a85bffeec4f6a97af",
+  "html_md5": "4d7ac2d618f40f1c87ca4865c340f046",
+  "sig": "ZR1D13U3a6r8gHVyRAEZXXauy/oAsjyOtBmi1keOH/1aJhczcTTFgVApeJnGOJJ4eE5j0ux3Ba1lj68hzyGK7180dhtrq8mOY3Yvr0v7rwYgbvHjz0o4+bLpth2Zbv4aFxdRhfeT0ix9IfjrLBOAurzuc8ddSMWl6HkbAHHV0uZTrSHHm+bVcGoxV6PyrCotCrKHd3T9XkdmM8heWXntydq+OhOMRP+H1Se/OdjYdzfLqtZ+oMaqEBKyXJ/T7SaDtTlOMWZnaq0XCFE88UbUIT5USe9SqlGCHOBOYpwYTK1eAi4vD/Stx1YV/tHKLht3j4Wz3xGufCa/YnqXNhyVT5FY9cy2XFjF9No77wZVYFzMpYYgmyzCOKh0q7XA0JvjuCzaqqcsNlpRDR167IY/Rt7mFCvrSEZS121bUpq6Q+UNIIZmMN9tY/B1S6qIde0JNeGOJMlIWwige8m2bjJxLapBFr7byxVYRSe6ZCprOsy5fSX6kHV2yBjLa8DBD8rZ"
+}
