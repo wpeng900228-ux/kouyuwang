@@ -1,16 +1,16 @@
 {
-  "v": "1.0.23",
-  "code": 24,
-  "ver": "1.0.23",
-  "versionName": "1.0.23",
-  "versionCode": 24,
+  "v": "1.0.24",
+  "code": 25,
+  "ver": "1.0.24",
+  "versionName": "1.0.24",
+  "versionCode": 25,
   "apk": "app.apk",
   "apk2": "app.apk",
   "at": "2026-12-26",
-  "note": "1.0.23：单声音修复，点慢速播放中再点原速旧声立刻停、新点立刻播，全局播放入口单例打断（慢读/逐词/音标/读全文/议价/随身听）；语音包不变不重下，进度金币收藏设置已下语音包保留。",
-  "apk_md5": "253d04b896f93f8757cf5991768d3b8b",
-  "apk_sha256": "c89864e9765ef3a4508a2ea4b1e5546775b4b68545abd2caf801555a26decdf8",
-  "html_md5": "cc2c2f8d713fa08789932e2ee6d198f2",
+  "note": "1.0.24：去掉录音按钮和录音回放，保留打分和逐词；对话只留中文/听这句/打分，角色扮演和发音诊所改打分；语音包不变不重下，进度金币收藏设置已下语音包保留。",
+  "apk_md5": "5bde36e653fd141245a13ca60df2fd1a",
+  "apk_sha256": "5e11b71cbcac9e20f9e6d1e3535d75518da36f9797f0e75960634a05650cc348",
+  "html_md5": "7a3c8122638272d3d96ec99f57d510e4",
   "roll": 100,
-  "sig": "fMvqOmUYezgi/lIh8+U9WWgvq2hARdw+MAqPn/HDGb8fgCmFrjxPoDrLSInCB/M+CHIBMCYrUKUyJp8NXY2K2uAXJreRBVXBOFmB2f4XCrqZ+zQo8cec3V/gS6kVulUUqFYa0wBl+RwFAqD1X+/l0O0JLcn31+Lf5wL5bdgD/j1sbJLKHs9iObVw/MJDm6nT5iHvVziEFjAizPSyfkU4PX6kiPh7nBsMP4Rk/MERXQ4XGwsHwkwHgyMwmuOGAgIJjR5eLlaAmuITV0XIjGw5CA16LaRtgsKASiAirrylJnf1csksClV4jn9LLjaWFDUflFBiIX4JxXuPziDBiLf963nDJLBKi7O6JGQoym53uJAxoXkcBOvB+/EgRkGuvOGtCtBayuiNIxFgGOVZ+qdeHqDD531QQa4v/C/1JSKQeP3emKwFISjKdqK9NItA23V1D8Lw8rEUMGmvjANiZ53GmvCNbbxiBU1iNIUXaFbHeQPDAo5VXc7IK8uWJG/57u1a"
+  "sig": "ROeGeTq9nnXTPVsIY4cv7YZdQ8z8uRYuerEC4VOHci5FyLE1jkJRilyos+TLLgEXGB93blZUy/X5HMlTjuCrJwvcEIhD9zCO4f3aNkMBf+0W3KKnnluDn5zX5EEjhWpcrjqiCF7bA/W9T+bkEVNcwcRswjo7wot9NLb7Hn3PxUxBCq43UaOIw8lHy/lql4Sw0n25wlCWpKMK+Enf/F5gS2ATBo3Ok5DEzutZxMZGtUEuy+yr0WfL8vengtzfpHjXiSB7D38rm9b89wb5Ql1JSjQyXoV4l6+V3C2nh4iYQD9HoHeyRluwmB4JdOG3ORAtCBSKDOGwnp3CVqRXdyTKMJ1iwJWvrlqFsrxc9x6CewtBPWcAx6xjvQDMfxm1R1Ip72l+MFK+S+q1d8KKue2bFqebl+VA1rFAumc75uUJTcnc8aHmhzPuSXiJ2tqZvA4rXtCaT/8lgrx89Gq674c2XVBRviMuLZ5N2b5gWqN7sPpPbfpucrR01zqnWVxJ19Qz"
 }
