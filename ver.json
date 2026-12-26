@@ -1,16 +1,16 @@
 {
-  "v": "1.0.24",
-  "code": 25,
-  "ver": "1.0.24",
-  "versionName": "1.0.24",
-  "versionCode": 25,
+  "v": "1.0.25",
+  "code": 26,
+  "ver": "1.0.25",
+  "versionName": "1.0.25",
+  "versionCode": 26,
   "apk": "app.apk",
   "apk2": "app.apk",
   "at": "2026-12-26",
-  "note": "1.0.24：去掉录音按钮和录音回放，保留打分和逐词；对话只留中文/听这句/打分，角色扮演和发音诊所改打分；语音包不变不重下，进度金币收藏设置已下语音包保留。",
-  "apk_md5": "5bde36e653fd141245a13ca60df2fd1a",
-  "apk_sha256": "5e11b71cbcac9e20f9e6d1e3535d75518da36f9797f0e75960634a05650cc348",
-  "html_md5": "7a3c8122638272d3d96ec99f57d510e4",
+  "note": "1.0.25：单词级弱读专用响度，弱读clip不归一不过DSP、慢速最低0.85不拉长，逐词失败统一原生TTS调度，随身听单虚词原样缓存；weak1补丁和语音包不变不重下，进度金币收藏设置已下语音包保留。",
+  "apk_md5": "fb29abd145b2e298ee04af5de1bbe56a",
+  "apk_sha256": "62bea964be2d71aa29dd4d5bcc241fb33864e7addc5813d5cd632b895afd28a9",
+  "html_md5": "289790ddfed3bc0b853a31e54b426022",
   "roll": 100,
-  "sig": "ROeGeTq9nnXTPVsIY4cv7YZdQ8z8uRYuerEC4VOHci5FyLE1jkJRilyos+TLLgEXGB93blZUy/X5HMlTjuCrJwvcEIhD9zCO4f3aNkMBf+0W3KKnnluDn5zX5EEjhWpcrjqiCF7bA/W9T+bkEVNcwcRswjo7wot9NLb7Hn3PxUxBCq43UaOIw8lHy/lql4Sw0n25wlCWpKMK+Enf/F5gS2ATBo3Ok5DEzutZxMZGtUEuy+yr0WfL8vengtzfpHjXiSB7D38rm9b89wb5Ql1JSjQyXoV4l6+V3C2nh4iYQD9HoHeyRluwmB4JdOG3ORAtCBSKDOGwnp3CVqRXdyTKMJ1iwJWvrlqFsrxc9x6CewtBPWcAx6xjvQDMfxm1R1Ip72l+MFK+S+q1d8KKue2bFqebl+VA1rFAumc75uUJTcnc8aHmhzPuSXiJ2tqZvA4rXtCaT/8lgrx89Gq674c2XVBRviMuLZ5N2b5gWqN7sPpPbfpucrR01zqnWVxJ19Qz"
+  "sig": "na3Qqp5oPYsA7tQBbrV6zePfkPoFCMh6gu6/sGr31llpnJmX00msLpMgQ1JWSglvub4XvY/Aa+uBVVgjR1xYiuijM4GdJL4iYjFycJf8ti15ye/TMMdZWvZyMr0ZHoQfdCDEM34jT/NtZhz1tZmDkDIRzE82EcZHUbIrw4FM1tB7bKOMPxOfjrFyBpqE/W/WZ3whD64cVF+M44u7LRmh1qcZakZwLiE6H91UseGTaWfRxW55/qjwzV+59feRizJwq8cQfiq73oiJb7KAifTVOJa8vypU9ETFtPh/DpXl4ANCN8BwGX90a8y+V9L4/wIF11LafecBHVPn3UVzU+H/Yj0rZOFE7uCtTfFVO43DyYr/r/IlF1XhkIguGH2r5kmF+QjPvQaXoLXvWqE7nBzxR6IXLzWXAMgX5BIhzmFdjplK6U1LhJWoCL9bx80m5V0S5PUQSSlFohQxq50tQyIivsw065pVwU4jir4tGve3ladidK4NLSAl9rlGImVugb8P"
 }
