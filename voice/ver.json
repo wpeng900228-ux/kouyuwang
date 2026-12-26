@@ -1,16 +1,16 @@
 {
-  "v": "1.0.20",
-  "code": 21,
-  "ver": "1.0.20",
-  "versionName": "1.0.20",
-  "versionCode": 21,
+  "v": "1.0.21",
+  "code": 22,
+  "ver": "1.0.21",
+  "versionName": "1.0.21",
+  "versionCode": 22,
   "apk": "app.apk",
   "apk2": "app.apk",
   "at": "2026-12-26",
-  "note": "1.0.20：发音专项——整句弱读/陈述降调小补丁 weak1（英89句/美152句，启动后静默补下当前口音一份，不重下整册、进度金币语音包不动）；虚词弱读总表与逐词/音标/诊断同口径；随身听缓存换新版。",
-  "apk_md5": "179a7efdcfd7f6d6b9ae1558c4f75664",
-  "apk_sha256": "4c9fecea589e1f18332f88f6f27d0342fa9aead9b7f19f84264929e48a36c09b",
-  "html_md5": "082e0b6218a63ed17830dd81d3b53867",
+  "note": "1.0.21：小范围修复——逐词播放箭头残留标点不再误播/中断，语音包清单版本字段更新；弱读与语音补丁不变，不重下整册，进度金币收藏设置已下语音包保留。",
+  "apk_md5": "02e641fd92883c150ab319286cd61a2f",
+  "apk_sha256": "a2a5240d1e525b2fb32d9a661267230b41193e5d10b3c5f24a9a3b6ea2bd2ad1",
+  "html_md5": "1d7a11708ecf8d2bfd4ec77d92b34969",
   "roll": 100,
-  "sig": "fHMJFlQp+Ghox03yigiTZrtAdocM1Zs7a/Zfj3LhlNFzitNiWJT8epNasGrzlAIzLDwoYjWdbDc1IOnaL1G8ydSUoCcXzJFFzCORZYCfgJs2lArHdnZmK+zyanETOQyiDX4chg6494wsPkqvE0yfytbv3++lRjHVy/2cM32b8XxcP0piGU4Ioby2cOzSplp67CTOkt0SiYU1G3fYU2OU4bRXDCYWwfmpdLJWMy5MDv4B48Txq1rJ7yTyhBe6bY+5b9MRd2qgAeSjk3hS37gcMYzNHNrGWYjUi+181r31yMOn2RJTwLs++lNNkCoUXqAIziDUD+trEQidFlVgoWh0LZMNme2mkMYETUinIc8SHVg64nl5VqfuF8h+PrqJk0Crg7Io6ItcRzfeEBlMgW5d1U0HMekAzlG2vojsjuwS9DmbQx2YKNbhyq7a7b0DCw6yOgb7ii+Q7pJEk3aPaY8dIweu6EmGD8hvPj/jIvgPiBT+impMZzEWeXjWiX5gyqQq"
+  "sig": "KxX5e7PGJ42qkBPdGXHSnfZYCkC3YBhkUscnOMbjTcdWpD33oJNXdzQ88bLyQSvoI9vv+5Zxf9lkTNHFTt8jGidmgPCBfEdHqmV8N6qhFACzhq/vBCrUm3uxAKXwfA8dNnN47bmmY7Kzr2n23QQq6M5oxYsc+1H9IIxFXkF2ywfNMf51tEPw1YEIR21+N9ASBJ7WVykXrJ5GyafmkbMTnRfOEWk2P/Jh7FVM+8wrFAhhalXSuPJumiIs89Hy5x91+wPLngf9mMUINDowBPtkGntSSYDng5MrPN7THrjeuyFcebxFL4R2fj0O3sIctI2NdFlUazYPrURtjWKQs2xVlPZYE4RJOXhdvhbqkyKcpap4GAU2r87VPO3zPaVzocWR0g5YqIW+q77IZH2RkCjR7JBbdHtyLzp0XKIUwZsnLUSWbDjPIiUq4Fq2jmj++yUH2sJpT1uaUeVajNoGHcO14cuHIvgq1Rj+O6/2BBTLEqME5ITfKehu21NMIkLrgo4m"
 }
