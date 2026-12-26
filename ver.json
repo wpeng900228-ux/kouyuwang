@@ -1,16 +1,16 @@
 {
-  "v": "1.0.28",
-  "code": 29,
-  "ver": "1.0.28",
-  "versionName": "1.0.28",
-  "versionCode": 29,
+  "v": "1.0.29",
+  "code": 30,
+  "ver": "1.0.29",
+  "versionName": "1.0.29",
+  "versionCode": 30,
   "apk": "app.apk",
   "apk2": "app.apk",
   "at": "2026-12-26",
-  "note": "1.0.28：声调全量修正tone1+对话角色声story1小补丁静默补下（只下当前口音，英约24MB/美约41MB，尊重仅Wi-Fi）；语音包不变不重下，进度金币收藏设置已下语音包保留。",
-  "apk_md5": "971f9a4aff35db895967c041a02d7f08",
-  "apk_sha256": "0ca4ee826e2f84b228deb995c4f1d7813732f1f7649bb3991c954045831d630b",
-  "html_md5": "b07fb9b69a7015007eed662a1672e33b",
+  "note": "1.0.29：离线包下载修复（raw真续传优先、镜像轮换、512KB分片、降并发、重试9次）+我的页左右划选页+跟读去暂停去重复开始评分不自动重读；语音包不变不重下，进度金币收藏设置保留。",
+  "apk_md5": "371d39bc47288ec701a6f7423bdb6db5",
+  "apk_sha256": "2b20fcece65d8c865acb61864d9f3add46e22db49876b3253fa9bdc6a309eafa",
+  "html_md5": "488921e4d949cbd7d27b2d16ab6a795b",
   "roll": 100,
-  "sig": "fmXAYUpUbxwRSLpEHy+RtSG9TdJ4xyqwFRDWVg/+XPDgBug6yfhqcVo3ARWB4PMi3qPcRJctvOYS0XWWQtn2S2YmtmEuZlvSGeBqNHswNcYcGhWOnIsWlg3iZteYP7p7UQJa7hMg2u7xfSEdJxdxZCq4JHx7l4EGh4zuRPSFSn16zvW/vn3/pvqInRbFsGktBKFhzxTO+iz39zGiKpAoJNzjC3oEg6RjoXAWeFFmRBOP8+WMFH8QTGjbLOp4Omluy/Ssh5ApyohiUcF2DIXqDv5qXwFUtztyBPTtnksg0ywMbj4igg7pnBy/5hyr4hr/vBVqZXC48hsOU7y0PK+jIIsI7Q8xwktVWm5F3qZJHtJyZrKSA96Pr5wCWcolHSCuoAunVOdN20qq3RUkPZOnY89qYE2W44iwm4JPByr1fuAj0vSd37wqb5lzapo5kc93bTR4wcTkUy4fzNo4km10GHf9KFQmSMApbpiV+P9TBQgGg/NuwhKA/4RSOVpGXSld"
+  "sig": "loE9bmZeSdq31GaFbJnvuDp1ZPRD7++6EizP+TBuBrVWdM/2C/GMw9oWnnvQ8w34JEpc3g4blN54i4VkT8PSxPDD238RNHGJK57Gv1oU+3lTdInX/8IIvwucsCgyPTHIsMD66Syeu/dcH4XScT9LfptuBMkVQjmD9tRlf9Zm9+fzvfvuKAXwI4yBpr0WalacxshRAeof/YmV93k2dv7dVil5mEgiyepLvIwnaO06Fdyi5jyZHv5u9Z57qmEhzXzdUkbndzOv5ntJzIOv5EHzkUI6HttcWQ4RBMwKCxfUKYcFB9/T9WqNORpSQMWpGlv6RwQuQ2457mF312OwuecYfD7juYY4JvFmBF/wQkxAbA0j6JGVc0MOFzAYv1T2USBPKhEUNsHJpI0DpIzOU9iTA1xsbjvNksA14YB9m78OvZOeaMgAW13G7tDg1xPX2NXr1omYwNCDO+SiIpUyDVLG3wdARqC+f4ycqdaeCuGXIMtC0CmqWnIQiGnGXxIQ4YFk"
 }
