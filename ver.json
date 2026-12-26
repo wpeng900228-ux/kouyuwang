@@ -1,17 +1,17 @@
 {
-  "v": "1.0.34",
-  "code": 35,
-  "ver": "1.0.34",
-  "versionName": "1.0.34",
-  "versionCode": 35,
+  "v": "1.0.35",
+  "code": 36,
+  "ver": "1.0.35",
+  "versionName": "1.0.35",
+  "versionCode": 36,
   "apk": "app.apk",
-  "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.34/app.apk",
+  "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.35/app.apk",
   "at": "2026-12-26",
-  "note": "1.0.34：对话去掉喇叭，点句子发音、再点重播；逐词去掉，原速、慢速、跟读一行；离线高清标签去掉。语音包不变不重下，进度金币收藏设置保留。",
-  "apk_md5": "e9bc9cda95e1999e41613e6ed04152bc",
-  "apk_sha256": "2e854fdc5a7112639d810b916e3e49344c2b0ffbbcc2f71c6d702477aa0f280c",
+  "note": "1.0.35：点跟读直接开麦评分，不再停在等你开口二次点；原速慢速听完也自动开麦。语音包不变不重下，进度金币收藏设置保留。",
+  "apk_md5": "576d4a07fad4a31a70155b6ba17bf280",
+  "apk_sha256": "350ff8731b5ef4399bec99c894ab8e4fc1aecc3d9a80859ccf97f10e57f51e3e",
   "apk_bytes": 10230615,
-  "html_md5": "b3c6c068bc744530be305edeada85d20",
+  "html_md5": "48d48483c45afec94d2022352e81ff3c",
   "roll": 100,
-  "sig": "fJwXngI+iXMtUdui9ijL+DpKGiY/fRBfFxEujnhwN/pwzB23cbJwbZsMMWkRNGwURdMQufRDIcJ/ZGYWjwZW5qqUF5RAPYY3Di45E/uItZ/XtHyKfClc5CH4wJ3cktbFqEDKAcSgKRC2qtXh21r+KCeFEetNuE4WwnExgukFcyDMXEyleEbmESWI9dCmSVrWsIXYeFsy7e+vF2zNG8cQ/HeofnDRniJrD62Ao9Akl6kP+ihuLqABWxq235IBITeg8mrxBPYT4mZhbzr5lwEGTL5x77hXZcYU8PeFpFaLTJmxTuAEf1JjvMyzRqFRPzuR93uZumBZmEy7GeXgrgJJJtx2LEQaefnXB7c95+y0g5kfe3Av9I04gFYDwNJHeUKBLRf6PBvxYduuQnwPED0PMSs9BlPIiL48kjGQ4LAa7c619X9DFsOqjRkB+knXQprcsnPgUvL9C4xLFNhDx2yWUg7wY+MtqJj91IZwn1viIlbos2Avz5rKC5FfySEq1LDU"
+  "sig": "dYMgeEZhvmxRe2imY+ZJCFQbqSILeBy20ywt5aX7z7deCU5pVtBC+qO4dj1xuf0JwnjnE+MlNbrkhZB0WqHsMhTF6diNdez5tnSCqqDJX2z0B+Y7yBIuiXrWLyqBNwFxx+Y8hIcI7RNSD6RppSembf02wyWTo1HE9O8MX1V3bDjuvtq32lqi7MFwYzRfOXHO3G9wbtvtPOzpNDkO8xIjsTnt+Jq2wFkj856Bihz9d0/D6yygy6q82ns/OCyPIksW5x8M8KaXzM2uKo/spwkLCHnKEmfweW4G+/K8OWZ1+UTRXKLLCLgmAhIMBh9rw4JJhME1zPb491sbrGP9604eOEzALeDHmQ1O6T/ZxLOgF6neXyoXvHtM0BGa+YlZzTFeMLJXpELYHcIGXailn0BRljZ2n3z/V08AC83DI/3+yQog8wn1O1OJEtlZ9EMlOtMPIceO0cp+EmzzGL1RwZvSB0fa0hoXiTyvtOA7i2skGf2qnQWFenZxo82PdeB2DkaL"
 }
