@@ -1,16 +1,17 @@
 {
-  "v": "1.0.29",
-  "code": 30,
-  "ver": "1.0.29",
-  "versionName": "1.0.29",
-  "versionCode": 30,
+  "v": "1.0.30",
+  "code": 31,
+  "ver": "1.0.30",
+  "versionName": "1.0.30",
+  "versionCode": 31,
   "apk": "app.apk",
-  "apk2": "app.apk",
+  "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.30/app.apk",
   "at": "2026-12-26",
-  "note": "1.0.29：离线包下载修复（raw真续传优先、镜像轮换、512KB分片、降并发、重试9次）+我的页左右划选页+跟读去暂停去重复开始评分不自动重读；语音包不变不重下，进度金币收藏设置保留。",
-  "apk_md5": "371d39bc47288ec701a6f7423bdb6db5",
-  "apk_sha256": "2b20fcece65d8c865acb61864d9f3add46e22db49876b3253fa9bdc6a309eafa",
-  "html_md5": "488921e4d949cbd7d27b2d16ab6a795b",
+  "note": "1.0.30：检查更新自动下载安装（Wi-Fi直接下、流量先问、等Wi-Fi自动下、失败自动换镜像重试，下完校验弹安装只点安装）；语音包不变不重下，进度金币收藏设置保留。",
+  "apk_md5": "4e1cd9517d899e568675b4890c5a34bd",
+  "apk_sha256": "a244935df4cec2dfec73cbacaee03dce1f25650f0ed03edac77ee4b931954676",
+  "apk_bytes": 10226519,
+  "html_md5": "6ea9c74da6664da7a8a92c7ae1490fc9",
   "roll": 100,
-  "sig": "loE9bmZeSdq31GaFbJnvuDp1ZPRD7++6EizP+TBuBrVWdM/2C/GMw9oWnnvQ8w34JEpc3g4blN54i4VkT8PSxPDD238RNHGJK57Gv1oU+3lTdInX/8IIvwucsCgyPTHIsMD66Syeu/dcH4XScT9LfptuBMkVQjmD9tRlf9Zm9+fzvfvuKAXwI4yBpr0WalacxshRAeof/YmV93k2dv7dVil5mEgiyepLvIwnaO06Fdyi5jyZHv5u9Z57qmEhzXzdUkbndzOv5ntJzIOv5EHzkUI6HttcWQ4RBMwKCxfUKYcFB9/T9WqNORpSQMWpGlv6RwQuQ2457mF312OwuecYfD7juYY4JvFmBF/wQkxAbA0j6JGVc0MOFzAYv1T2USBPKhEUNsHJpI0DpIzOU9iTA1xsbjvNksA14YB9m78OvZOeaMgAW13G7tDg1xPX2NXr1omYwNCDO+SiIpUyDVLG3wdARqC+f4ycqdaeCuGXIMtC0CmqWnIQiGnGXxIQ4YFk"
+  "sig": "Ow9+6csJitHaKlHawmjL1fQJgwuA9qwAzo9e5EFypkeslkmcXHsinShe3IYENgf1Hm9GQCfG4gLr+Srjt5Jzf7IItediqFoSVkU8F6FVZZKaLMS7HayjQ+vgNBTE/jZ7TEosXoLZ8VRA0txGY0zI5PVCzRvknc3+V/2MTEDEVFQYZLRT77nsXdmslp2nxXHpA1/Z+6w43sgXoFqYX4JqGiv+O582I2pxdm5X2gAS9rpMmps/BJOJ472pZxg5caWE0yaNXhEnBm6OKvFzJk1NzPJ+4WiSReWCNiyMdbpcP7GleDD0Y1x6LMlLE1LhhCgLYy0L9vOupKPULiNBjFfy/Jd0IA3Q+BUYjrF2wefBAjeIWfVMO+g7yCPGkmGuiiXXXyfBQum0dG5PC4S+i2F7Dqaz8EHQ9jf9ixJItAvDfh4REuGM58ORkn9ryFMMj+RqGF2wvhiMesg+qcl5AdZzt4R4pd9p2oKqRIDl6lfHV/9gW9slmcsA72R3VL0HQsmW"
 }
