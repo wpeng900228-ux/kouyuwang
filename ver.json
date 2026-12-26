@@ -1,16 +1,16 @@
 {
-  "v": "1.0.21",
-  "code": 22,
-  "ver": "1.0.21",
-  "versionName": "1.0.21",
-  "versionCode": 22,
+  "v": "1.0.22",
+  "code": 23,
+  "ver": "1.0.22",
+  "versionName": "1.0.22",
+  "versionCode": 23,
   "apk": "app.apk",
   "apk2": "app.apk",
   "at": "2026-12-26",
-  "note": "1.0.21：小范围修复——逐词播放箭头残留标点不再误播/中断，语音包清单版本字段更新；弱读与语音补丁不变，不重下整册，进度金币收藏设置已下语音包保留。",
-  "apk_md5": "02e641fd92883c150ab319286cd61a2f",
-  "apk_sha256": "a2a5240d1e525b2fb32d9a661267230b41193e5d10b3c5f24a9a3b6ea2bd2ad1",
-  "html_md5": "1d7a11708ecf8d2bfd4ec77d92b34969",
+  "note": "1.0.22：IPA未通过项修复（美音双r、ask/class/schedule/bathroom、BATH例外、want/not混排、new/seven拼写冒充、漏词、atm/mtn）+点词is/a弱读统一；弱读补丁不变，不重下整册，进度金币收藏设置已下语音包保留。",
+  "apk_md5": "f68e99c63444d2b59be040d77dc6fbc4",
+  "apk_sha256": "56300bff95a09066435b3c89d6f7865677aaf207af1fbc91d94521e840934f2b",
+  "html_md5": "13bd342eca587cc1bbacd50b1d744a69",
   "roll": 100,
-  "sig": "KxX5e7PGJ42qkBPdGXHSnfZYCkC3YBhkUscnOMbjTcdWpD33oJNXdzQ88bLyQSvoI9vv+5Zxf9lkTNHFTt8jGidmgPCBfEdHqmV8N6qhFACzhq/vBCrUm3uxAKXwfA8dNnN47bmmY7Kzr2n23QQq6M5oxYsc+1H9IIxFXkF2ywfNMf51tEPw1YEIR21+N9ASBJ7WVykXrJ5GyafmkbMTnRfOEWk2P/Jh7FVM+8wrFAhhalXSuPJumiIs89Hy5x91+wPLngf9mMUINDowBPtkGntSSYDng5MrPN7THrjeuyFcebxFL4R2fj0O3sIctI2NdFlUazYPrURtjWKQs2xVlPZYE4RJOXhdvhbqkyKcpap4GAU2r87VPO3zPaVzocWR0g5YqIW+q77IZH2RkCjR7JBbdHtyLzp0XKIUwZsnLUSWbDjPIiUq4Fq2jmj++yUH2sJpT1uaUeVajNoGHcO14cuHIvgq1Rj+O6/2BBTLEqME5ITfKehu21NMIkLrgo4m"
+  "sig": "S47LS9nhummhcHvaik28DUAV6ks8xILC/LK1BmpS3/D6UGoq0+Z9vXG04pii/rbOxOrR1osLakp7Hbow0cW77uXSRA+DjLkiW1EPHccndD54utlg1hOLfVt1LpjJ5gX0+7AXmNKOmXh89sZcQZ+08z7nGvdIXJV8BnAa/ZXJz2STHI7mNq9WrTeJs9agf4WxshgmHsbYqgkZIXtmqB7cYQz5VykNL1DnkTRzW/u6pepfx1nkfajSULvCRkoim14saQKJKcEGgsG4dl6G5KPbmP6iG5c4ftXm1XlPhYlmzvetXeXt16cfLJ5EdV5XUyamxleqvNUy6mqNOI1pbglWgXWK8e4qqJJSbZZ0i4cv10ljQsqIKvB0sNlYbAyd9cuMKPIi+ieozEf5aWdOt700o0ArZ6L2Pl51vW0Z6alvoEUnHjObyatNb7FBDXMaQmwhzfsu5VIcTdS6/hnc0hJf9JXw24DVsDm1YxnbH4p0yRf1AaBru/b5ijcPIMd0cPPc"
 }
