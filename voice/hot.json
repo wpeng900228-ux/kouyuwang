@@ -1,14 +1,14 @@
 {
-  "v": "1.0.18",
-  "code": 19,
-  "html_md5": "e2f110eb12e6f75fdf6d9814f2ca015e",
-  "md5": "e2f110eb12e6f75fdf6d9814f2ca015e",
+  "v": "1.0.20",
+  "code": 21,
+  "html_md5": "082e0b6218a63ed17830dd81d3b53867",
+  "md5": "082e0b6218a63ed17830dd81d3b53867",
   "gz": "hot.html.gz",
   "base": "",
   "dff": "",
-  "apk_md5": "9759059f9569c31f040b03336241c84b",
-  "apk_sha256": "f753308b311ef44873e0102c0cc8afd1229acbab7fa579fa8d90661b6f8810f4",
+  "apk_md5": "179a7efdcfd7f6d6b9ae1558c4f75664",
+  "apk_sha256": "4c9fecea589e1f18332f88f6f27d0342fa9aead9b7f19f84264929e48a36c09b",
   "roll": 100,
-  "at": "2026-12-25",
-  "sig": "OY5MuA65CkNKveP3whXyz5UHT7+O322tF0qugZkcDn4W3EMGOd8ypZn4sW9s26ne1dYr9qCMFKIVeFQyHzgYb1fg4AZqy5EF1E8TaC+XI2VbvivNk8yXADgawAsvc2yXS7x0O8e9jJ8My/3kqnO872u7mqgrHCtizVUZw0rHY4d3XXJYBE2ZwdaWv/vZhNA1mq9jY+vAq9jWfmSgO4YMY983YAPB9wnvny0N4wEfeSh0HWOWvZspCF1sIb9Tcbgh6fv3laYtvA0AkV0/IQtJZdt3kIyv7cbU+gkVcdiv1NyAltMLUa6hdMrSFg4ty9T1Q2DwRU3vW761djjydjAr9paR5l1YXyrWgGFW0SYFqJ/7x6ydQyY3yjFDdNqSG0tha7Gv8Z0XfPNFVEmfZafkZtNtPYAoesCHX4NjHzOZKDUDi84ZMv8TR/mlCkt38W6uBAt12VCCUQPttGVUbGO5oVLdg2AEvsmPtr28GVNjf72y/C3qsC17mMjGkojas0oq"
+  "at": "2026-12-26",
+  "sig": "E+SEDr2Tr8NB2HyGge0OhVk7ep+I183M17xIkf2Epq5PTek+VKaRHLHrBlmns5GSdoxNNyzlE5PPkiJCv2DHzQ01SUg7+cA6eYQhKqRY/jVSQ9X9pBZxkONL70Ks9LTvFVzASApcI4TVtAsERpbw7u8BEscvfZcpIaKy3wLJ2s/YwPQm5jtWwNfhi6EMqUW1c4urz2QrY2n8yRAjWZ5hHpreuqjc5zGLyJpeNHXOBEWN92DOMwUZFaKKwJZT2jbhFNDi/Exuk3Z+MwdgZBVG0L5ZWKdfW04npJqxfHHXaIXxz+UvgBKI8wayu/hgydR5/bDcnSrrsN+SUnXaaJNYNcoy1WTEgNERdyunAsOru9SkU/7/zyJtIMFq0RRyRiv0eHU8fifnZDLtd1UaFc9BDowVO99IHtlQR72Shc6vNfBj3AXMJEPzanN6IJsjLQ49qw6ZfosTbyOVBRofkm2j1LTL5l55Dda6puLi7t64h/lCaNQ+Gtd7iuHemZP2oOVE"
 }
