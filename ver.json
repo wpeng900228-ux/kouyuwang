@@ -1,16 +1,16 @@
 {
-  "v": "1.0.26",
-  "code": 27,
-  "ver": "1.0.26",
-  "versionName": "1.0.26",
-  "versionCode": 27,
+  "v": "1.0.27",
+  "code": 28,
+  "ver": "1.0.27",
+  "versionName": "1.0.27",
+  "versionCode": 28,
   "apk": "app.apk",
   "apk2": "app.apk",
   "at": "2026-12-26",
-  "note": "1.0.26：单词变化形态修正（is原形be过去式was不再ising、sheep复数sheep、不可数不显示复数、情态动词不乱拼）；弱读词慢速按钮标真实0.85倍；弹窗点外面/下滑/右划/返回都能关。语音包不变不重下，进度金币收藏设置已下语音包保留。",
-  "apk_md5": "f464efdf2c2b65ac803eaeafd4817128",
-  "apk_sha256": "7a8bcdd74b49aedcc9a85bf472100f62481c4e7c28462280e815b5628213733a",
-  "html_md5": "f93b51e86a909591de32ee79a58e2ef2",
+  "note": "1.0.27：逐页排查三批修复（热更根目录统一、随身听续听/补丁缓存/TTS女声、形态IPA弱读语境、诊断定位、今日最小包入口、弹窗考试SRS落盘等P1P2）；语音包不变不重下，进度金币收藏设置已下语音包保留。",
+  "apk_md5": "0bb89d5dbc9d113613406ad7b7f7d7c8",
+  "apk_sha256": "3ae6d26c63b26bf0d1199429dc1deeb9eb35b9653ce02d50ca0607201930ea71",
+  "html_md5": "67661ad8eb68601b108f03d75bc8b2c8",
   "roll": 100,
-  "sig": "J9THwvRFOjezEW5zFpKGxJIme/KWMJ6ZRPvB69BsuGo4WfsMHO6cj096WozELLuOZBuIAyB/XDbXgy5Vy6HidPQ0nOlzy0lRrT8jpSPT7ZH44EdCZK+/C6uQPzrUWjg2MdnNFRVMaX7pD6KqW0w1WjSC3Krib2q4WjDQukwOUuF6AhOocm5SLWKRlR4pCUwlrF8HaGdh4JJARepAkXwgQri3PRv/cl5SlLguRC1gkcJ3pT03TY7Ok5FQuijCL6q6rdOBeM2ePwKqRHNHFye8OkZwoP8G4jNGr1mv2pR4tf/qJ+ihXiTmhrUSlaQVhNP2rc69zuw/CG4Eieb2hLIT8ZW1idyMlvA/4HMGA6qoHLj80W6O2DlIWKccikTLrXyeUrm4qgDkrIvh7SJ3s/Ct7/vj19bGrA7Y5Vr9bCrgvQ/NtdAGrZ99MbvPppcrDXYGppYkfBiDRw+6XO1l0h6yokSULqV34zFQ42nRC+6vFAAMEZv9q73DwAh3R2H3dbsq"
+  "sig": "aMwOyvbBQxzhLxtRiQfJb7ADUDj7NYqsluWqsMCnL8Kk59gbpmXBpO9IydRz31nMp/Nb2BkPKU1fA4n/7shfaM+ZilUXhl9OGEc6mPjmyQxPT1qpl1mweUcOmCaHw1FtzAchYWN7hBNX2QzxQk5AYFjd5fcov23l2+anCR7d125VYTMiEr2YfTAv/8iujsEYXOqOhLDlxii8jgdNh18EPYwHnZGWsOJIHLqkjwB7/3NpiwsuP8nH22QEB9KU+S3NG3AgqgyP6UB8dGXEugPgM3NhM8OPWn7V3IUdijvPGe9rmnH+L45/UTJrx7MsZdZaWqYyDaEPkeHUtlUPgzVMGk3f/cntXPgVeAU6YXRGW9Cb4Oz9okL96H3aYoDdGwJEu0lh4ba8OhbCAFikjoQw+isxz1ElKwi5DZq1sMdqhc2E8bjsZFnsZIl8oslwoY7nRyfhAbR9Z+5Q4T5k7orXeRl/Du70z0kU7TiXbKjklBJAU8NE31tYLvwJD389IiL7"
 }
