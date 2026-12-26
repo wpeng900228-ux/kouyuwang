@@ -1,16 +1,16 @@
 {
-  "v": "1.0.13",
-  "code": 14,
-  "ver": "1.0.13",
-  "versionName": "1.0.13",
-  "versionCode": 14,
+  "v": "1.0.20",
+  "code": 21,
+  "ver": "1.0.20",
+  "versionName": "1.0.20",
+  "versionCode": 21,
   "apk": "app.apk",
-  "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.13/app.apk",
-  "at": "2026-12-25",
-  "note": "1.0.13：英音美音包下载记账修复，已下完自动补记账免重下。",
-  "apk_md5": "fe8994e84bba9fcff3f1b0e13be6ae45",
-  "apk_sha256": "38038aa96cb3c50e129d0bc4e3c2da8577bc58938e597ddbeb4c88c0f9b88534",
-  "html_md5": "fceef4257279a02d1cf1a0d6d2e0935e",
+  "apk2": "app.apk",
+  "at": "2026-12-26",
+  "note": "1.0.20：发音专项——整句弱读/陈述降调小补丁 weak1（英89句/美152句，启动后静默补下当前口音一份，不重下整册、进度金币语音包不动）；虚词弱读总表与逐词/音标/诊断同口径；随身听缓存换新版。",
+  "apk_md5": "179a7efdcfd7f6d6b9ae1558c4f75664",
+  "apk_sha256": "4c9fecea589e1f18332f88f6f27d0342fa9aead9b7f19f84264929e48a36c09b",
+  "html_md5": "082e0b6218a63ed17830dd81d3b53867",
   "roll": 100,
-  "sig": "BflH/sTEwbGC4YwWvp0/4vw1iD5xFusMgE+AbSnGRn1UWzyppVBS0NW27ZwC8cejbn/JO9ptbF4WQw8S21b0Pp/dhFAy90F+7q9DVeWuHuSoAZTQmjl5QQugs1/PsnVDLBLiuLmt/VCf6Vf7NcKeQdG+CHYNaracQlErTAyxN3XCx+gyLLSCGWGFnVRlKocAEum4DngktK2XGjT+45fMewSgTmEXbTigZJS9DX9qNx2LTXOOHfg/R3FdfrwnfxIwdy6JAu65t2R2NvWCEdaU44bA6wYsgbcQyFlTvSUEFzgnZVEeHWOkXOVswKkfo/WTl4gSb763dO4Lk99AUZgBHy/Q4EkMmQWjBKmE/czhG+04e8aQmd/EAHo5+qQY4cBbhxgjSkliOQYWyYILCFgYeQB50yPPILD9DLQ8F0A2aSAhBiGGpBIvBReBZotAl1yQIx8vDwrx6znYBZBLCHIzNMPhdFnQ42wfVCS+Wq45Aa7543VWPPQibkbNoSoN4yV3"
+  "sig": "fHMJFlQp+Ghox03yigiTZrtAdocM1Zs7a/Zfj3LhlNFzitNiWJT8epNasGrzlAIzLDwoYjWdbDc1IOnaL1G8ydSUoCcXzJFFzCORZYCfgJs2lArHdnZmK+zyanETOQyiDX4chg6494wsPkqvE0yfytbv3++lRjHVy/2cM32b8XxcP0piGU4Ioby2cOzSplp67CTOkt0SiYU1G3fYU2OU4bRXDCYWwfmpdLJWMy5MDv4B48Txq1rJ7yTyhBe6bY+5b9MRd2qgAeSjk3hS37gcMYzNHNrGWYjUi+181r31yMOn2RJTwLs++lNNkCoUXqAIziDUD+trEQidFlVgoWh0LZMNme2mkMYETUinIc8SHVg64nl5VqfuF8h+PrqJk0Crg7Io6ItcRzfeEBlMgW5d1U0HMekAzlG2vojsjuwS9DmbQx2YKNbhyq7a7b0DCw6yOgb7ii+Q7pJEk3aPaY8dIweu6EmGD8hvPj/jIvgPiBT+impMZzEWeXjWiX5gyqQq"
 }
