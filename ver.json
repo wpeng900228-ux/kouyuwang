@@ -1,17 +1,17 @@
 {
-  "v": "1.0.30",
-  "code": 31,
-  "ver": "1.0.30",
-  "versionName": "1.0.30",
-  "versionCode": 31,
+  "v": "1.0.31",
+  "code": 32,
+  "ver": "1.0.31",
+  "versionName": "1.0.31",
+  "versionCode": 32,
   "apk": "app.apk",
-  "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.30/app.apk",
+  "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.31/app.apk",
   "at": "2026-12-26",
-  "note": "1.0.30：检查更新自动下载安装（Wi-Fi直接下、流量先问、等Wi-Fi自动下、失败自动换镜像重试，下完校验弹安装只点安装）；语音包不变不重下，进度金币收藏设置保留。",
-  "apk_md5": "4e1cd9517d899e568675b4890c5a34bd",
-  "apk_sha256": "a244935df4cec2dfec73cbacaee03dce1f25650f0ed03edac77ee4b931954676",
+  "note": "1.0.31：修英音已下却误报美式试听（连点口音旧试听作废）、场景英文深色对比度、我的页左右划无反应；语音包不变不重下，进度金币收藏设置保留。",
+  "apk_md5": "e3047de7c1839bce694852cae07ddfd3",
+  "apk_sha256": "1a4acb940e53a0c9f0503ea33ed08abf4ddf64ec4e8a24998cb07a5325a88d61",
   "apk_bytes": 10226519,
-  "html_md5": "6ea9c74da6664da7a8a92c7ae1490fc9",
+  "html_md5": "26f0c6f01448daa729991e09d8649245",
   "roll": 100,
-  "sig": "Ow9+6csJitHaKlHawmjL1fQJgwuA9qwAzo9e5EFypkeslkmcXHsinShe3IYENgf1Hm9GQCfG4gLr+Srjt5Jzf7IItediqFoSVkU8F6FVZZKaLMS7HayjQ+vgNBTE/jZ7TEosXoLZ8VRA0txGY0zI5PVCzRvknc3+V/2MTEDEVFQYZLRT77nsXdmslp2nxXHpA1/Z+6w43sgXoFqYX4JqGiv+O582I2pxdm5X2gAS9rpMmps/BJOJ472pZxg5caWE0yaNXhEnBm6OKvFzJk1NzPJ+4WiSReWCNiyMdbpcP7GleDD0Y1x6LMlLE1LhhCgLYy0L9vOupKPULiNBjFfy/Jd0IA3Q+BUYjrF2wefBAjeIWfVMO+g7yCPGkmGuiiXXXyfBQum0dG5PC4S+i2F7Dqaz8EHQ9jf9ixJItAvDfh4REuGM58ORkn9ryFMMj+RqGF2wvhiMesg+qcl5AdZzt4R4pd9p2oKqRIDl6lfHV/9gW9slmcsA72R3VL0HQsmW"
+  "sig": "NxjRS32JtJ+uSJndFuqzCTaOxaFD3f3IR/8P8B+Vha2FwGajzE2zkhaEBQir+5tv2HtP70+IyfDvVlPm3FjSYoF4e1tVoWwmqeZCmuS6fm9NSZwcqAHCElb7ZXOnUyveu3KhdyGSoQoO1HKRmXVL3/sVfqcx/so0X5vHLRYKTr5hkdJHVfajPTeaFi5b73K+nqxTh1kn0ytUbFCKZVWFnw2+0IxMh0eCcGL+U85xI7Zyse8bYYq8lDf9j5h52A4gxU/YRXtrEkaig6dCcmIe6B780yX7LafHXsJpSP4mLVdkUpH/iUUwl0pShZSXmnHg68GQ+WP+i0XAjRc5zqUgnxs4JwQb/rDLefy63oqS8GIGJVumLYsowTazbWRijK6lIYmx5GbokkFQ9SjNW2DxkmdM613Rv5K9iyaKXnUWVtf/p8YQskEVJVU5dVrUtCb6ShwPWMYuUe7Z/UMrP+WepPm9Rub5zgeAMSn+ipvjYwzBYudGIAGvUuEfHex4i7tz"
 }
