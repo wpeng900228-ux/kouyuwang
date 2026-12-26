@@ -1,17 +1,17 @@
 {
-  "v": "1.0.33",
-  "code": 34,
-  "ver": "1.0.33",
-  "versionName": "1.0.33",
-  "versionCode": 34,
+  "v": "1.0.34",
+  "code": 35,
+  "ver": "1.0.34",
+  "versionName": "1.0.34",
+  "versionCode": 35,
   "apk": "app.apk",
-  "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.33/app.apk",
+  "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.34/app.apk",
   "at": "2026-12-26",
-  "note": "1.0.33：主页整页一屏（按批准效果图）——主卡压紧、今天三件事、错题与考试和接下来左右并排、成长记录和底栏一屏看全，不用上下滑；深色浅色小屏大字适配；语音包不变不重下，进度金币收藏设置保留。",
-  "apk_md5": "537ed3570ff8700c1e294c5d5e89e79a",
-  "apk_sha256": "a110cde31f5d11e35446c976dc1d0919004c6f7df59a3ee02e52345d787767a8",
+  "note": "1.0.34：对话去掉喇叭，点句子发音、再点重播；逐词去掉，原速、慢速、跟读一行；离线高清标签去掉。语音包不变不重下，进度金币收藏设置保留。",
+  "apk_md5": "e9bc9cda95e1999e41613e6ed04152bc",
+  "apk_sha256": "2e854fdc5a7112639d810b916e3e49344c2b0ffbbcc2f71c6d702477aa0f280c",
   "apk_bytes": 10230615,
-  "html_md5": "9339f844f2daf2b62dd6ff20b8fb2834",
+  "html_md5": "b3c6c068bc744530be305edeada85d20",
   "roll": 100,
-  "sig": "noyQB4lRnM1sGg8A9+MFprbL/wPm24wH9Ro6Q98Xo2HrsXhlQU3CiIZPQnEQCVy7tybksD5N3ky8jpTghZLf4sau3GU2TS0e32xfMRminrJZ4XGxd6nPdSRx9t4NW8T5lNR1V9nEbPtR+fAkwgsLJ9YfpKqJwxsgVeu1RcH3yMVQeZ2uglMF9rVPdROyJOIUQNWANraDETZE5bymK5VzcDFXXLRgou8xlmb76sBFz4PeHslfneJhci9eEJPQwGjwYD5Zq4Cgk15BJbYnxUsF0uAXrfdPE0HND/QMZyrDMgHTaBc7YFtPIhrw4bJDE31tD0U11qpUIzVNJdYiAMXgEd/mgd4wICQuilzXQssu9dhJHdGWzuIQKkPfqOyqDDHSaTv8OIwygt8OdEtOvq04daFOebJEc/WbEpnjlvVLlkAvkh1Yo9eQD+3m3kyPwurBgS1tmHyyhpVhSepiqj+d5EX+wwTIRB+SRwAyw6EicmeENRTahdZzCrkY7yH75jzU"
+  "sig": "fJwXngI+iXMtUdui9ijL+DpKGiY/fRBfFxEujnhwN/pwzB23cbJwbZsMMWkRNGwURdMQufRDIcJ/ZGYWjwZW5qqUF5RAPYY3Di45E/uItZ/XtHyKfClc5CH4wJ3cktbFqEDKAcSgKRC2qtXh21r+KCeFEetNuE4WwnExgukFcyDMXEyleEbmESWI9dCmSVrWsIXYeFsy7e+vF2zNG8cQ/HeofnDRniJrD62Ao9Akl6kP+ihuLqABWxq235IBITeg8mrxBPYT4mZhbzr5lwEGTL5x77hXZcYU8PeFpFaLTJmxTuAEf1JjvMyzRqFRPzuR93uZumBZmEy7GeXgrgJJJtx2LEQaefnXB7c95+y0g5kfe3Av9I04gFYDwNJHeUKBLRf6PBvxYduuQnwPED0PMSs9BlPIiL48kjGQ4LAa7c619X9DFsOqjRkB+knXQprcsnPgUvL9C4xLFNhDx2yWUg7wY+MtqJj91IZwn1viIlbos2Avz5rKC5FfySEq1LDU"
 }
