@@ -1,17 +1,17 @@
 {
-  "v": "1.0.47",
+  "v": "1.0.48",
   "code": 43,
-  "ver": "1.0.47",
-  "versionName": "1.0.47",
+  "ver": "1.0.48",
+  "versionName": "1.0.48",
   "versionCode": 43,
   "apk": "app.apk",
   "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.46/app.apk",
   "at": "2026-12-27",
-  "note": "1.0.47 页面热更（安装包仍 1.0.46/versionCode 43，不用重装）：数字与钱新增「数字拆读机 · 数字英语规律」——输入价格数量分段点听、连起来原速/慢速/跟读，英美 and 规则分开，-teen/-ty、0 跳过、市场简说、小数价规律卡点听。增量约5KB，流量先问，进度金币收藏设置已下语音包保留。",
+  "note": "1.0.48 页面热更（安装包仍 1.0.46/versionCode 43，不用重装）：治理合入——指定口音整册真正播指定口音（缺音不拿当前口音冒充、翻译朗读跟随当前口音），发版单一版本源门禁。增量约几KB，流量先问，进度金币收藏设置已下语音包保留。",
   "apk_md5": "30cc9a1f98ace8b78f94bbcb73ab544f",
   "apk_sha256": "5bbcc089df64c54e8db29d62b0efe2e14eb0572c64e82261283dda93ce8b0d34",
   "apk_bytes": 11066199,
-  "html_md5": "a6fc8c4682bf86ad6c056938cd88db8d",
+  "html_md5": "3bbed6d4c342ae7a4b70e0044eb2e5e2",
   "roll": 100,
-  "sig": "XbLogTzmLV2Wgu+Qp9oOAgl/6IkdeU1jxVAZx2f6bvDEbDZcUl9fEafWbPQC6BpgC2oE3pNHszMgXtrS/lki1IXhzMqwZxLu0NlLuefEvIwmyqbmI3QqCNgKQ2dMflQY+RJ6DMB2GLuvIVBmCEbwIUdGzMiIudzh7LB1FDJNk1LRkCFhYDOGpuykJEpCmRjuqmq4UmMqsxEv0HDwMQk9DMSVLzPd6Z1s61UjwraSObrs9Gn6ZZljDnwQESE0iSiQ7QZ19C4aam4e8XdzPuKc0ATlcWrmnnwMir9+9mzELPfAsdBEACgvxZXdx0fFZpaKsXz9p3VF00+uIH67ZbO4D+RXsNSor2l5xwwSqyEi9reEyjEACO/zgScpbltlUeKYpZ9tC5coIssdcCOUsX3s9WNPHhm+uYdw5GpPM4Jd/yqf6/Y4fkt76K1D6OGFJPXxzBCBZt+i4E2Ou+lrTfe4mvUWRiZXvyoGeFwkYLfLq+8M2ZWbebq6chZEWnv9bpzT"
+  "sig": "muTNludNcAkR7kqmWMHceX6cPdlQ4wQA9RS/Ou7TEy+BKdo6pDr0DgeVeZ97liYe/Pt3jWXPJIYil2AW96iqxkTORUPNm//Ihs6JJqZ31pqnGg9Hb0oim/kjPERz51IOwNmAjIcry+g8pujkyIV7F6UBnptd0vVSf9x16bxktUrAhp5fvg1vCpl0joxpJU3hQrhsOaS/4hbs/E8b23ZB2xsbqS8tQF3B98vyik9S1HcGZ4tKdOXHtaTYnyzXIpUCmwSD990QkTLl+4bNKI9CYcwWE4Jjm0hARdcInu0VGYMCZAF8Mhv8qjigWfT40+/8JwDC2i34Wo1mQspJZUi/S1xClXPw+KQlK5m4XV+eydx4Fy+qXy4MOEOcdI+ruTsGPJDF+JVfQo2Qt5ekz351hoH8ZF2aX40lKHriQF2IJksakgBZfyeSj+HYLNxXHPrwa6MGQLvoYlla00gE232IxJJCRgN9NFWzbn/tAYvaJSRTqnNrOS/0yCbHNJCqWnKx"
 }
