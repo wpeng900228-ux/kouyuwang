@@ -1,17 +1,17 @@
 {
-  "v": "1.0.44",
+  "v": "1.0.45",
   "code": 42,
-  "ver": "1.0.44",
-  "versionName": "1.0.44",
+  "ver": "1.0.45",
+  "versionName": "1.0.45",
   "versionCode": 42,
   "apk": "app.apk",
   "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.42/app.apk",
   "at": "2026-12-27",
-  "note": "1.0.44 页面热更（不重装、安装包仍1.0.42/versionCode42）：主页等级徽章旁加XP条，点徽章进身份等级，零基础/日常/外贸三身份适配；删“点徽章看等级/还差”文字。点检查更新只换页面（1.0.43页增量约1.3KB，其它页整页约3.9MB，流量先问），进度金币收藏设置已下语音包保留。",
+  "note": "1.0.45 页面热更（不重装、安装包仍1.0.42/versionCode42）：修检查更新卡在检查中没进度——增量基线改回1.0.42内置页（只下约6KB）、下载显示已等秒数、等候延长到240秒、超时不假报失败。点检查更新只换页面，流量先问，进度金币收藏设置已下语音包保留。",
   "apk_md5": "a8f452862744d28e421aa3c9b058f27a",
   "apk_sha256": "97fec29846c9de19d18b2289fdae9b6563ea5b861c16aa80648a920b3a33ed37",
   "apk_bytes": 11058007,
-  "html_md5": "e894b3133b87f5fab88305ca0d85abcf",
+  "html_md5": "673f5886230012c26905f75dea7da1f3",
   "roll": 100,
-  "sig": "ntGTBQGwrZsv8A34GJbSVE1f2wv7yV2jhcYkdiRRwiImESzMpa+2tsuBYZKXEOzmoakA8Gu1JEm/cZXRrgktSYocC6YU0nOZdAdjF29KinLFbYyEveML/05C/2t8TRFJDYaJ/wNbtE9FTMrVOFbJF91gWvQACHcS689l31xr0m2ag7mVh92eiCQbcFvL120pqWD1W4xc1WejCWY4OE59V0Iy98BXB6IKKuQxrVW78u+hheuynzL6xuKwhCJUKgAq8neyILRYXMc8PP+XRK6w6R8fTtHVGFxev4f61/mQqnuwqI2LKKGZYUGByAov72XxFnQdwPTLY5FYUqvdWxMsEQEJqBFTKDeDTwJKXCGe28nEQuqOG/SclRFtAE3fEGBTL+J+0mlgC8ifIY6dTiKbPKPd1UvXMHKOhTwHsS+kxHnGm+NWiIyOBWa+reDyouKvEmCTn0vSC4+xlWY2NCHEdRSHtyPHyMUcmG1Qgz0AA4WehCuvSvysmaNT0blAdBms"
+  "sig": "WD9lzv+dtAIMzm+fLKJYfF1k+PguVeVmiy8TPQC8zZbDjsK6MdZofLBzlDiZBhojqJgpz5syJBeNhg2Hh6rnWRWuXXVdfct7FxgECvLEjBpAYE5jWMTDnJ5vZMrk2KGF4SdHC3mcUjPH+x0qe8SYVpGHuE8OjpwbQTLfTcx/fJDUcryVro1Zz7xwMEsMyezETzAKYIUnfvtgfDBBZNGXRdxxZuEIR+2TgNUEbCTu91+ymTnfoTOQ2iLZAAY56yqBcJn990UxuBZfyKiDUuYUQkRSpBt2S2LV5nktk6upCisvI2NIY0+3hxNDa/XuBZVy8jl1CNuFnctzhVWuBquCQzJDJ+xiP4mXHOr3IAO2qjecCuVFs8IbSQBs4YgEACD8zLaXEveEtlEgXJoADluOFngx1vIw4BvEZpC07qNRb7K4rKmmSWbnpuFyyHCNJ22FhaV7LwJIvJvzsLdJ0lII7l0CmLlo4tddVTdC+KgE5SMRHlyT7oANUr8N2yROBSOx"
 }
