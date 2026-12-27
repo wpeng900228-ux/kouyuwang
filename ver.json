@@ -5,7 +5,7 @@
   "versionName": "1.0.37",
   "versionCode": 38,
   "apk": "app.apk",
-  "apk2": "app.apk",
+  "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.37/app.apk",
   "at": "2026-12-27",
   "note": "1.0.37：修议价点听没声——议价角色声补丁下载提前、没下到且没课程录音时明说并问是否用流量下当前身份补丁（约13MB）；手机系统英文声音口音对不上时用同语种声音兜底不再掉网络语音；中文诊断先试离线中文包不误报。进度金币收藏设置已下语音包保留不重下。",
   "apk_md5": "586def0ceb0922cad6a94d0fc46c8b3a",
@@ -13,5 +13,5 @@
   "apk_bytes": 10234711,
   "html_md5": "bab8527a98c8ec1f2a8d4e2c608984be",
   "roll": 100,
-  "sig": "FEZzaaADpcbJCXYgBjPR34CNmh7TNdiTm3CEdRpjXgaTM2bJcxliS/rgd6bYX5a/OZA1swC/Hs+IYdC4Gup77v347q/VYhG4Vr9T73zAZ5NWxmcdctyHoAfvh0aPG6WEYXg4DdihJyaW2XpboJNj7QYdzS1LqGNlP7emxtMhzIAqtEuFsHVwfBoBd2RMpBefTxcKihuPy7RAYJgC7gUrha8e1RESRq5DRdZKSNziYnL877tAfWGZf9zDMbQtGkxpyM3qO95UpzPsiEd4hY8KVAg7wKyiiqC04XIe5hPZSz2VDWC+fislmcT4RCNLAZktqhtnYRRpIS05PNHI8FRFpOQKbhy7WaPXynQ72hN7VCGMEjyUesjRF6UXW9v1JdaRIeTYqKMnXyJUbgf5z4WQqZ3kFi5d91ejT4lLM8j+dTV2UpscNLeLLHTqffREgwJ0tBk9S7HEioDOhe9BBCfuIT1rIcWta6GlUgmtQaEv0vfIFpTMIgl+nITr2wYvutft"
+  "sig": "vD8XG+vtwAeb7r73cLcpHbGSGSzLz3PwkcEk2quaFgL8PCDseHXDhcCnRSDSuZPPF0+KvMZZUoiFLryPc/3Hp1euCs/yb6KV0iHUTCU69Pee+f1CYWBGuHawSPHpjVLFelThoJ+kop1sQVz3JcRdwEaFatgefa8eTRuUpETamCGqh77P35zbyV85vB2Xw18qArPu5HL/Rm+NtL0wisafvzmq72XMY581gkaeO5usCnXdW3doTVASowGlHxU60A6sahgfbYZC8SlveI+p+FvDigKf0oP1/XBE+78wL78quBAGooGI7yGRlnLhiSHYsMA3nITTHCaFPsCAosvraxeLRTxj1/ewpqroy2XEvntWVDWwEGps1Z0c6tXcI6g1YS5L5d3FkNtdZVIzggNFQGCToiX4H3diEDXp58C2zPXdxm0FoqQUPUABp3gOp1NYcn6VcH2zBzrN9b6A9caGYmV9Obc6Rtk3FQ5dPLXMb/+wWa8jM/pMm4EcX5GwpfOD0u26"
 }
