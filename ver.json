@@ -1,17 +1,17 @@
 {
-  "v": "1.0.37",
-  "code": 38,
-  "ver": "1.0.37",
-  "versionName": "1.0.37",
-  "versionCode": 38,
+  "v": "1.0.38",
+  "code": 39,
+  "ver": "1.0.38",
+  "versionName": "1.0.38",
+  "versionCode": 39,
   "apk": "app.apk",
-  "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.37/app.apk",
+  "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.38/app.apk",
   "at": "2026-12-27",
-  "note": "1.0.37：修议价点听没声——议价角色声补丁下载提前、没下到且没课程录音时明说并问是否用流量下当前身份补丁（约13MB）；手机系统英文声音口音对不上时用同语种声音兜底不再掉网络语音；中文诊断先试离线中文包不误报。进度金币收藏设置已下语音包保留不重下。",
-  "apk_md5": "586def0ceb0922cad6a94d0fc46c8b3a",
-  "apk_sha256": "05f6f999e7f853b3cd6a854ce2c5566c40c4c76516f2fdc76e8bb9ee1ff438d4",
+  "note": "1.0.38：修单词声音——jeep等24个辨音词以前没录音掉系统语音声音低，现163个例词/辨音词英美全量重录统一响度小补丁（只下当前口音约1.6MB）；see不再读I see，two/big例词重录；发音课顶部小格可点跳张；音标+单词按钮读本卡例词不再读别的词；do/have/that/you等例词读强读。进度金币收藏设置已下语音包保留不重下。",
+  "apk_md5": "ebd8d0fd1bbd488be181354c5fea541f",
+  "apk_sha256": "9d013f3285b9df4fd8277cffeb827a65ad32fad86e4ca9eb20fe27e8acffe70f",
   "apk_bytes": 10234711,
-  "html_md5": "bab8527a98c8ec1f2a8d4e2c608984be",
+  "html_md5": "689cb92e0130082c06fb51c9aef27590",
   "roll": 100,
-  "sig": "vD8XG+vtwAeb7r73cLcpHbGSGSzLz3PwkcEk2quaFgL8PCDseHXDhcCnRSDSuZPPF0+KvMZZUoiFLryPc/3Hp1euCs/yb6KV0iHUTCU69Pee+f1CYWBGuHawSPHpjVLFelThoJ+kop1sQVz3JcRdwEaFatgefa8eTRuUpETamCGqh77P35zbyV85vB2Xw18qArPu5HL/Rm+NtL0wisafvzmq72XMY581gkaeO5usCnXdW3doTVASowGlHxU60A6sahgfbYZC8SlveI+p+FvDigKf0oP1/XBE+78wL78quBAGooGI7yGRlnLhiSHYsMA3nITTHCaFPsCAosvraxeLRTxj1/ewpqroy2XEvntWVDWwEGps1Z0c6tXcI6g1YS5L5d3FkNtdZVIzggNFQGCToiX4H3diEDXp58C2zPXdxm0FoqQUPUABp3gOp1NYcn6VcH2zBzrN9b6A9caGYmV9Obc6Rtk3FQ5dPLXMb/+wWa8jM/pMm4EcX5GwpfOD0u26"
+  "sig": "k/2T1CMEtxf8gWZC4GtJM0W2xSFvmMYxfEhABnlrCbQ0uDKoS6Hp6mXD5I/HTzhu9HFNtXeZgzmvOUZpFlypBaAG9vouxaSSo1GH0+djyDYF2dcdt4GLBkkDvf0O0LUypB8m7YRA7/R4Egp3quxDAuN1LfsPq//Zg9qgMpUJUu1qzP26bZlrJ0o90ozrRmxbEilg0YLF7NRwDk8AZ2X4kiANfF9yIfjQtqq0L0cuTwhkG4Lc577bYYj0wZHmfXKNXRlgfugp3/g4o6FN3gVOFDmRYlaG0Z8hwTN1O5X2oAIUTOhAGJkRxSBK6jld/K9ZZsjbN85GeXNxuV59XLWrPOztH4fSblAK2ItWtKLJnmP/rhmQcmKwbLhbilD9r3/r2EzdREIkVflRmUfgnkpunkAN5m9JdeMvZNpVZ2uIyQjqnFdjyFYMMkiw0Sn28o24qij8kv6ZKdegIwE1chy9igExVfgkYfJcd9W/R6VLMK6radI6cb/2GePSqCpxMzPF"
 }
