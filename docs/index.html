@@ -2048,7 +2048,7 @@ body.fs-l .home-one .level-next,body.fs-xl .home-one .level-next{white-space:nor
 })();
 
 /* 页面显示用版本号：正式发版时与 AndroidManifest 的 versionName 对齐；预览热更页可以先领先安装包 */
-const APP_V='1.0.49';
+const APP_V='1.0.50';
 
 var LZString=function(){var r=String.fromCharCode,o="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=",n="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+-$",e={};function t(r,o){if(!e[r]){e[r]={};for(var n=0;n<r.length;n++)e[r][r.charAt(n)]=n}return e[r][o]}var i={compressToBase64:function(r){if(null==r)return"";var n=i._compress(r,6,function(r){return o.charAt(r)});switch(n.length%4){default:case 0:return n;case 1:return n+"===";case 2:return n+"==";case 3:return n+"="}},decompressFromBase64:function(r){return null==r?"":""==r?null:i._decompress(r.length,32,function(n){return t(o,r.charAt(n))})},compressToUTF16:function(o){return null==o?"":i._compress(o,15,function(o){return r(o+32)})+" "},decompressFromUTF16:function(r){return null==r?"":""==r?null:i._decompress(r.length,16384,function(o){return r.charCodeAt(o)-32})},compressToUint8Array:function(r){for(var o=i.compress(r),n=new Uint8Array(2*o.length),e=0,t=o.length;e<t;e++){var s=o.charCodeAt(e);n[2*e]=s>>>8,n[2*e+1]=s%256}return n},decompressFromUint8Array:function(o){if(null==o)return i.decompress(o);for(var n=new Array(o.length/2),e=0,t=n.length;e<t;e++)n[e]=256*o[2*e]+o[2*e+1];var s=[];return n.forEach(function(o){s.push(r(o))}),i.decompress(s.join(""))},compressToEncodedURIComponent:function(r){return null==r?"":i._compress(r,6,function(r){return n.charAt(r)})},decompressFromEncodedURIComponent:function(r){return null==r?"":""==r?null:(r=r.replace(/ /g,"+"),i._decompress(r.length,32,function(o){return t(n,r.charAt(o))}))},compress:function(o){return i._compress(o,16,function(o){return r(o)})},_compress:function(r,o,n){if(null==r)return"";var e,t,i,s={},u={},a="",p="",c="",l=2,f=3,h=2,d=[],m=0,v=0;for(i=0;i<r.length;i+=1)if(a=r.charAt(i),Object.prototype.hasOwnProperty.call(s,a)||(s[a]=f++,u[a]=!0),p=c+a,Object.prototype.hasOwnProperty.call(s,p))c=p;else{if(Object.prototype.hasOwnProperty.call(u,c)){if(c.charCodeAt(0)<256){for(e=0;e<h;e++)m<<=1,v==o-1?(v=0,d.push(n(m)),m=0):v++;for(t=c.charCodeAt(0),e=0;e<8;e++)m=m<<1|1&t,v==o-1?(v=0,d.push(n(m)),m=0):v++,t>>=1}else{for(t=1,e=0;e<h;e++)m=m<<1|t,v==o-1?(v=0,d.push(n(m)),m=0):v++,t=0;for(t=c.charCodeAt(0),e=0;e<16;e++)m=m<<1|1&t,v==o-1?(v=0,d.push(n(m)),m=0):v++,t>>=1}0==--l&&(l=Math.pow(2,h),h++),delete u[c]}else for(t=s[c],e=0;e<h;e++)m=m<<1|1&t,v==o-1?(v=0,d.push(n(m)),m=0):v++,t>>=1;0==--l&&(l=Math.pow(2,h),h++),s[p]=f++,c=String(a)}if(""!==c){if(Object.prototype.hasOwnProperty.call(u,c)){if(c.charCodeAt(0)<256){for(e=0;e<h;e++)m<<=1,v==o-1?(v=0,d.push(n(m)),m=0):v++;for(t=c.charCodeAt(0),e=0;e<8;e++)m=m<<1|1&t,v==o-1?(v=0,d.push(n(m)),m=0):v++,t>>=1}else{for(t=1,e=0;e<h;e++)m=m<<1|t,v==o-1?(v=0,d.push(n(m)),m=0):v++,t=0;for(t=c.charCodeAt(0),e=0;e<16;e++)m=m<<1|1&t,v==o-1?(v=0,d.push(n(m)),m=0):v++,t>>=1}0==--l&&(l=Math.pow(2,h),h++),delete u[c]}else for(t=s[c],e=0;e<h;e++)m=m<<1|1&t,v==o-1?(v=0,d.push(n(m)),m=0):v++,t>>=1;0==--l&&(l=Math.pow(2,h),h++)}for(t=2,e=0;e<h;e++)m=m<<1|1&t,v==o-1?(v=0,d.push(n(m)),m=0):v++,t>>=1;for(;;){if(m<<=1,v==o-1){d.push(n(m));break}v++}return d.join("")},decompress:function(r){return null==r?"":""==r?null:i._decompress(r.length,32768,function(o){return r.charCodeAt(o)})},_decompress:function(o,n,e){var t,i,s,u,a,p,c,l=[],f=4,h=4,d=3,m="",v=[],g={val:e(0),position:n,index:1};for(t=0;t<3;t+=1)l[t]=t;for(s=0,a=Math.pow(2,2),p=1;p!=a;)u=g.val&g.position,g.position>>=1,0==g.position&&(g.position=n,g.val=e(g.index++)),s|=(u>0?1:0)*p,p<<=1;switch(s){case 0:for(s=0,a=Math.pow(2,8),p=1;p!=a;)u=g.val&g.position,g.position>>=1,0==g.position&&(g.position=n,g.val=e(g.index++)),s|=(u>0?1:0)*p,p<<=1;c=r(s);break;case 1:for(s=0,a=Math.pow(2,16),p=1;p!=a;)u=g.val&g.position,g.position>>=1,0==g.position&&(g.position=n,g.val=e(g.index++)),s|=(u>0?1:0)*p,p<<=1;c=r(s);break;case 2:return""}for(l[3]=c,i=c,v.push(c);;){if(g.index>o)return"";for(s=0,a=Math.pow(2,d),p=1;p!=a;)u=g.val&g.position,g.position>>=1,0==g.position&&(g.position=n,g.val=e(g.index++)),s|=(u>0?1:0)*p,p<<=1;switch(c=s){case 0:for(s=0,a=Math.pow(2,8),p=1;p!=a;)u=g.val&g.position,g.position>>=1,0==g.position&&(g.position=n,g.val=e(g.index++)),s|=(u>0?1:0)*p,p<<=1;l[h++]=r(s),c=h-1,f--;break;case 1:for(s=0,a=Math.pow(2,16),p=1;p!=a;)u=g.val&g.position,g.position>>=1,0==g.position&&(g.position=n,g.val=e(g.index++)),s|=(u>0?1:0)*p,p<<=1;l[h++]=r(s),c=h-1,f--;break;case 2:return v.join("")}if(0==f&&(f=Math.pow(2,d),d++),l[c])m=l[c];else{if(c!==h)return null;m=i+i.charAt(0)}v.push(m),l[h++]=i+m.charAt(0),i=m,0==--f&&(f=Math.pow(2,d),d++)}}};return i}();"function"==typeof define&&define.amd?define(function(){return LZString}):"undefined"!=typeof module&&null!=module?module.exports=LZString:"undefined"!=typeof angular&&null!=angular&&angular.module("LZString",[]).factory("LZString",function(){return LZString});
 var QRCode;!function(){function a(a){this.mode=c.MODE_8BIT_BYTE,this.data=a,this.parsedData=[];for(var b=[],d=0,e=this.data.length;e>d;d++){var f=this.data.charCodeAt(d);f>65536?(b[0]=240|(1835008&f)>>>18,b[1]=128|(258048&f)>>>12,b[2]=128|(4032&f)>>>6,b[3]=128|63&f):f>2048?(b[0]=224|(61440&f)>>>12,b[1]=128|(4032&f)>>>6,b[2]=128|63&f):f>128?(b[0]=192|(1984&f)>>>6,b[1]=128|63&f):b[0]=f,this.parsedData=this.parsedData.concat(b)}this.parsedData.length!=this.data.length&&(this.parsedData.unshift(191),this.parsedData.unshift(187),this.parsedData.unshift(239))}function b(a,b){this.typeNumber=a,this.errorCorrectLevel=b,this.modules=null,this.moduleCount=0,this.dataCache=null,this.dataList=[]}function i(a,b){if(void 0==a.length)throw new Error(a.length+"/"+b);for(var c=0;c<a.length&&0==a[c];)c++;this.num=new Array(a.length-c+b);for(var d=0;d<a.length-c;d++)this.num[d]=a[d+c]}function j(a,b){this.totalCount=a,this.dataCount=b}function k(){this.buffer=[],this.length=0}function m(){return"undefined"!=typeof CanvasRenderingContext2D}function n(){var a=!1,b=navigator.userAgent;return/android/i.test(b)&&(a=!0,aMat=b.toString().match(/android ([0-9]\.[0-9])/i),aMat&&aMat[1]&&(a=parseFloat(aMat[1]))),a}function r(a,b){for(var c=1,e=s(a),f=0,g=l.length;g>=f;f++){var h=0;switch(b){case d.L:h=l[f][0];break;case d.M:h=l[f][1];break;case d.Q:h=l[f][2];break;case d.H:h=l[f][3]}if(h>=e)break;c++}if(c>l.length)throw new Error("Too long data");return c}function s(a){var b=encodeURI(a).toString().replace(/\%[0-9a-fA-F]{2}/g,"a");return b.length+(b.length!=a?3:0)}a.prototype={getLength:function(){return this.parsedData.length},write:function(a){for(var b=0,c=this.parsedData.length;c>b;b++)a.put(this.parsedData[b],8)}},b.prototype={addData:function(b){var c=new a(b);this.dataList.push(c),this.dataCache=null},isDark:function(a,b){if(0>a||this.moduleCount<=a||0>b||this.moduleCount<=b)throw new Error(a+","+b);return this.modules[a][b]},getModuleCount:function(){return this.moduleCount},make:function(){this.makeImpl(!1,this.getBestMaskPattern())},makeImpl:function(a,c){this.moduleCount=4*this.typeNumber+17,this.modules=new Array(this.moduleCount);for(var d=0;d<this.moduleCount;d++){this.modules[d]=new Array(this.moduleCount);for(var e=0;e<this.moduleCount;e++)this.modules[d][e]=null}this.setupPositionProbePattern(0,0),this.setupPositionProbePattern(this.moduleCount-7,0),this.setupPositionProbePattern(0,this.moduleCount-7),this.setupPositionAdjustPattern(),this.setupTimingPattern(),this.setupTypeInfo(a,c),this.typeNumber>=7&&this.setupTypeNumber(a),null==this.dataCache&&(this.dataCache=b.createData(this.typeNumber,this.errorCorrectLevel,this.dataList)),this.mapData(this.dataCache,c)},setupPositionProbePattern:function(a,b){for(var c=-1;7>=c;c++)if(!(-1>=a+c||this.moduleCount<=a+c))for(var d=-1;7>=d;d++)-1>=b+d||this.moduleCount<=b+d||(this.modules[a+c][b+d]=c>=0&&6>=c&&(0==d||6==d)||d>=0&&6>=d&&(0==c||6==c)||c>=2&&4>=c&&d>=2&&4>=d?!0:!1)},getBestMaskPattern:function(){for(var a=0,b=0,c=0;8>c;c++){this.makeImpl(!0,c);var d=f.getLostPoint(this);(0==c||a>d)&&(a=d,b=c)}return b},createMovieClip:function(a,b,c){var d=a.createEmptyMovieClip(b,c),e=1;this.make();for(var f=0;f<this.modules.length;f++)for(var g=f*e,h=0;h<this.modules[f].length;h++){var i=h*e,j=this.modules[f][h];j&&(d.beginFill(0,100),d.moveTo(i,g),d.lineTo(i+e,g),d.lineTo(i+e,g+e),d.lineTo(i,g+e),d.endFill())}return d},setupTimingPattern:function(){for(var a=8;a<this.moduleCount-8;a++)null==this.modules[a][6]&&(this.modules[a][6]=0==a%2);for(var b=8;b<this.moduleCount-8;b++)null==this.modules[6][b]&&(this.modules[6][b]=0==b%2)},setupPositionAdjustPattern:function(){for(var a=f.getPatternPosition(this.typeNumber),b=0;b<a.length;b++)for(var c=0;c<a.length;c++){var d=a[b],e=a[c];if(null==this.modules[d][e])for(var g=-2;2>=g;g++)for(var h=-2;2>=h;h++)this.modules[d+g][e+h]=-2==g||2==g||-2==h||2==h||0==g&&0==h?!0:!1}},setupTypeNumber:function(a){for(var b=f.getBCHTypeNumber(this.typeNumber),c=0;18>c;c++){var d=!a&&1==(1&b>>c);this.modules[Math.floor(c/3)][c%3+this.moduleCount-8-3]=d}for(var c=0;18>c;c++){var d=!a&&1==(1&b>>c);this.modules[c%3+this.moduleCount-8-3][Math.floor(c/3)]=d}},setupTypeInfo:function(a,b){for(var c=this.errorCorrectLevel<<3|b,d=f.getBCHTypeInfo(c),e=0;15>e;e++){var g=!a&&1==(1&d>>e);6>e?this.modules[e][8]=g:8>e?this.modules[e+1][8]=g:this.modules[this.moduleCount-15+e][8]=g}for(var e=0;15>e;e++){var g=!a&&1==(1&d>>e);8>e?this.modules[8][this.moduleCount-e-1]=g:9>e?this.modules[8][15-e-1+1]=g:this.modules[8][15-e-1]=g}this.modules[this.moduleCount-8][8]=!a},mapData:function(a,b){for(var c=-1,d=this.moduleCount-1,e=7,g=0,h=this.moduleCount-1;h>0;h-=2)for(6==h&&h--;;){for(var i=0;2>i;i++)if(null==this.modules[d][h-i]){var j=!1;g<a.length&&(j=1==(1&a[g]>>>e));var k=f.getMask(b,d,h-i);k&&(j=!j),this.modules[d][h-i]=j,e--,-1==e&&(g++,e=7)}if(d+=c,0>d||this.moduleCount<=d){d-=c,c=-c;break}}}},b.PAD0=236,b.PAD1=17,b.createData=function(a,c,d){for(var e=j.getRSBlocks(a,c),g=new k,h=0;h<d.length;h++){var i=d[h];g.put(i.mode,4),g.put(i.getLength(),f.getLengthInBits(i.mode,a)),i.write(g)}for(var l=0,h=0;h<e.length;h++)l+=e[h].dataCount;if(g.getLengthInBits()>8*l)throw new Error("code length overflow. ("+g.getLengthInBits()+">"+8*l+")");for(g.getLengthInBits()+4<=8*l&&g.put(0,4);0!=g.getLengthInBits()%8;)g.putBit(!1);for(;;){if(g.getLengthInBits()>=8*l)break;if(g.put(b.PAD0,8),g.getLengthInBits()>=8*l)break;g.put(b.PAD1,8)}return b.createBytes(g,e)},b.createBytes=function(a,b){for(var c=0,d=0,e=0,g=new Array(b.length),h=new Array(b.length),j=0;j<b.length;j++){var k=b[j].dataCount,l=b[j].totalCount-k;d=Math.max(d,k),e=Math.max(e,l),g[j]=new Array(k);for(var m=0;m<g[j].length;m++)g[j][m]=255&a.buffer[m+c];c+=k;var n=f.getErrorCorrectPolynomial(l),o=new i(g[j],n.getLength()-1),p=o.mod(n);h[j]=new Array(n.getLength()-1);for(var m=0;m<h[j].length;m++){var q=m+p.getLength()-h[j].length;h[j][m]=q>=0?p.get(q):0}}for(var r=0,m=0;m<b.length;m++)r+=b[m].totalCount;for(var s=new Array(r),t=0,m=0;d>m;m++)for(var j=0;j<b.length;j++)m<g[j].length&&(s[t++]=g[j][m]);for(var m=0;e>m;m++)for(var j=0;j<b.length;j++)m<h[j].length&&(s[t++]=h[j][m]);return s};for(var c={MODE_NUMBER:1,MODE_ALPHA_NUM:2,MODE_8BIT_BYTE:4,MODE_KANJI:8},d={L:1,M:0,Q:3,H:2},e={PATTERN000:0,PATTERN001:1,PATTERN010:2,PATTERN011:3,PATTERN100:4,PATTERN101:5,PATTERN110:6,PATTERN111:7},f={PATTERN_POSITION_TABLE:[[],[6,18],[6,22],[6,26],[6,30],[6,34],[6,22,38],[6,24,42],[6,26,46],[6,28,50],[6,30,54],[6,32,58],[6,34,62],[6,26,46,66],[6,26,48,70],[6,26,50,74],[6,30,54,78],[6,30,56,82],[6,30,58,86],[6,34,62,90],[6,28,50,72,94],[6,26,50,74,98],[6,30,54,78,102],[6,28,54,80,106],[6,32,58,84,110],[6,30,58,86,114],[6,34,62,90,118],[6,26,50,74,98,122],[6,30,54,78,102,126],[6,26,52,78,104,130],[6,30,56,82,108,134],[6,34,60,86,112,138],[6,30,58,86,114,142],[6,34,62,90,118,146],[6,30,54,78,102,126,150],[6,24,50,76,102,128,154],[6,28,54,80,106,132,158],[6,32,58,84,110,136,162],[6,26,54,82,110,138,166],[6,30,58,86,114,142,170]],G15:1335,G18:7973,G15_MASK:21522,getBCHTypeInfo:function(a){for(var b=a<<10;f.getBCHDigit(b)-f.getBCHDigit(f.G15)>=0;)b^=f.G15<<f.getBCHDigit(b)-f.getBCHDigit(f.G15);return(a<<10|b)^f.G15_MASK},getBCHTypeNumber:function(a){for(var b=a<<12;f.getBCHDigit(b)-f.getBCHDigit(f.G18)>=0;)b^=f.G18<<f.getBCHDigit(b)-f.getBCHDigit(f.G18);return a<<12|b},getBCHDigit:function(a){for(var b=0;0!=a;)b++,a>>>=1;return b},getPatternPosition:function(a){return f.PATTERN_POSITION_TABLE[a-1]},getMask:function(a,b,c){switch(a){case e.PATTERN000:return 0==(b+c)%2;case e.PATTERN001:return 0==b%2;case e.PATTERN010:return 0==c%3;case e.PATTERN011:return 0==(b+c)%3;case e.PATTERN100:return 0==(Math.floor(b/2)+Math.floor(c/3))%2;case e.PATTERN101:return 0==b*c%2+b*c%3;case e.PATTERN110:return 0==(b*c%2+b*c%3)%2;case e.PATTERN111:return 0==(b*c%3+(b+c)%2)%2;default:throw new Error("bad maskPattern:"+a)}},getErrorCorrectPolynomial:function(a){for(var b=new i([1],0),c=0;a>c;c++)b=b.multiply(new i([1,g.gexp(c)],0));return b},getLengthInBits:function(a,b){if(b>=1&&10>b)switch(a){case c.MODE_NUMBER:return 10;case c.MODE_ALPHA_NUM:return 9;case c.MODE_8BIT_BYTE:return 8;case c.MODE_KANJI:return 8;default:throw new Error("mode:"+a)}else if(27>b)switch(a){case c.MODE_NUMBER:return 12;case c.MODE_ALPHA_NUM:return 11;case c.MODE_8BIT_BYTE:return 16;case c.MODE_KANJI:return 10;default:throw new Error("mode:"+a)}else{if(!(41>b))throw new Error("type:"+b);switch(a){case c.MODE_NUMBER:return 14;case c.MODE_ALPHA_NUM:return 13;case c.MODE_8BIT_BYTE:return 16;case c.MODE_KANJI:return 12;default:throw new Error("mode:"+a)}}},getLostPoint:function(a){for(var b=a.getModuleCount(),c=0,d=0;b>d;d++)for(var e=0;b>e;e++){for(var f=0,g=a.isDark(d,e),h=-1;1>=h;h++)if(!(0>d+h||d+h>=b))for(var i=-1;1>=i;i++)0>e+i||e+i>=b||(0!=h||0!=i)&&g==a.isDark(d+h,e+i)&&f++;f>5&&(c+=3+f-5)}for(var d=0;b-1>d;d++)for(var e=0;b-1>e;e++){var j=0;a.isDark(d,e)&&j++,a.isDark(d+1,e)&&j++,a.isDark(d,e+1)&&j++,a.isDark(d+1,e+1)&&j++,(0==j||4==j)&&(c+=3)}for(var d=0;b>d;d++)for(var e=0;b-6>e;e++)a.isDark(d,e)&&!a.isDark(d,e+1)&&a.isDark(d,e+2)&&a.isDark(d,e+3)&&a.isDark(d,e+4)&&!a.isDark(d,e+5)&&a.isDark(d,e+6)&&(c+=40);for(var e=0;b>e;e++)for(var d=0;b-6>d;d++)a.isDark(d,e)&&!a.isDark(d+1,e)&&a.isDark(d+2,e)&&a.isDark(d+3,e)&&a.isDark(d+4,e)&&!a.isDark(d+5,e)&&a.isDark(d+6,e)&&(c+=40);for(var k=0,e=0;b>e;e++)for(var d=0;b>d;d++)a.isDark(d,e)&&k++;var l=Math.abs(100*k/b/b-50)/5;return c+=10*l}},g={glog:function(a){if(1>a)throw new Error("glog("+a+")");return g.LOG_TABLE[a]},gexp:function(a){for(;0>a;)a+=255;for(;a>=256;)a-=255;return g.EXP_TABLE[a]},EXP_TABLE:new Array(256),LOG_TABLE:new Array(256)},h=0;8>h;h++)g.EXP_TABLE[h]=1<<h;for(var h=8;256>h;h++)g.EXP_TABLE[h]=g.EXP_TABLE[h-4]^g.EXP_TABLE[h-5]^g.EXP_TABLE[h-6]^g.EXP_TABLE[h-8];for(var h=0;255>h;h++)g.LOG_TABLE[g.EXP_TABLE[h]]=h;i.prototype={get:function(a){return this.num[a]},getLength:function(){return this.num.length},multiply:function(a){for(var b=new Array(this.getLength()+a.getLength()-1),c=0;c<this.getLength();c++)for(var d=0;d<a.getLength();d++)b[c+d]^=g.gexp(g.glog(this.get(c))+g.glog(a.get(d)));return new i(b,0)},mod:function(a){if(this.getLength()-a.getLength()<0)return this;for(var b=g.glog(this.get(0))-g.glog(a.get(0)),c=new Array(this.getLength()),d=0;d<this.getLength();d++)c[d]=this.get(d);for(var d=0;d<a.getLength();d++)c[d]^=g.gexp(g.glog(a.get(d))+b);return new i(c,0).mod(a)}},j.RS_BLOCK_TABLE=[[1,26,19],[1,26,16],[1,26,13],[1,26,9],[1,44,34],[1,44,28],[1,44,22],[1,44,16],[1,70,55],[1,70,44],[2,35,17],[2,35,13],[1,100,80],[2,50,32],[2,50,24],[4,25,9],[1,134,108],[2,67,43],[2,33,15,2,34,16],[2,33,11,2,34,12],[2,86,68],[4,43,27],[4,43,19],[4,43,15],[2,98,78],[4,49,31],[2,32,14,4,33,15],[4,39,13,1,40,14],[2,121,97],[2,60,38,2,61,39],[4,40,18,2,41,19],[4,40,14,2,41,15],[2,146,116],[3,58,36,2,59,37],[4,36,16,4,37,17],[4,36,12,4,37,13],[2,86,68,2,87,69],[4,69,43,1,70,44],[6,43,19,2,44,20],[6,43,15,2,44,16],[4,101,81],[1,80,50,4,81,51],[4,50,22,4,51,23],[3,36,12,8,37,13],[2,116,92,2,117,93],[6,58,36,2,59,37],[4,46,20,6,47,21],[7,42,14,4,43,15],[4,133,107],[8,59,37,1,60,38],[8,44,20,4,45,21],[12,33,11,4,34,12],[3,145,115,1,146,116],[4,64,40,5,65,41],[11,36,16,5,37,17],[11,36,12,5,37,13],[5,109,87,1,110,88],[5,65,41,5,66,42],[5,54,24,7,55,25],[11,36,12],[5,122,98,1,123,99],[7,73,45,3,74,46],[15,43,19,2,44,20],[3,45,15,13,46,16],[1,135,107,5,136,108],[10,74,46,1,75,47],[1,50,22,15,51,23],[2,42,14,17,43,15],[5,150,120,1,151,121],[9,69,43,4,70,44],[17,50,22,1,51,23],[2,42,14,19,43,15],[3,141,113,4,142,114],[3,70,44,11,71,45],[17,47,21,4,48,22],[9,39,13,16,40,14],[3,135,107,5,136,108],[3,67,41,13,68,42],[15,54,24,5,55,25],[15,43,15,10,44,16],[4,144,116,4,145,117],[17,68,42],[17,50,22,6,51,23],[19,46,16,6,47,17],[2,139,111,7,140,112],[17,74,46],[7,54,24,16,55,25],[34,37,13],[4,151,121,5,152,122],[4,75,47,14,76,48],[11,54,24,14,55,25],[16,45,15,14,46,16],[6,147,117,4,148,118],[6,73,45,14,74,46],[11,54,24,16,55,25],[30,46,16,2,47,17],[8,132,106,4,133,107],[8,75,47,13,76,48],[7,54,24,22,55,25],[22,45,15,13,46,16],[10,142,114,2,143,115],[19,74,46,4,75,47],[28,50,22,6,51,23],[33,46,16,4,47,17],[8,152,122,4,153,123],[22,73,45,3,74,46],[8,53,23,26,54,24],[12,45,15,28,46,16],[3,147,117,10,148,118],[3,73,45,23,74,46],[4,54,24,31,55,25],[11,45,15,31,46,16],[7,146,116,7,147,117],[21,73,45,7,74,46],[1,53,23,37,54,24],[19,45,15,26,46,16],[5,145,115,10,146,116],[19,75,47,10,76,48],[15,54,24,25,55,25],[23,45,15,25,46,16],[13,145,115,3,146,116],[2,74,46,29,75,47],[42,54,24,1,55,25],[23,45,15,28,46,16],[17,145,115],[10,74,46,23,75,47],[10,54,24,35,55,25],[19,45,15,35,46,16],[17,145,115,1,146,116],[14,74,46,21,75,47],[29,54,24,19,55,25],[11,45,15,46,46,16],[13,145,115,6,146,116],[14,74,46,23,75,47],[44,54,24,7,55,25],[59,46,16,1,47,17],[12,151,121,7,152,122],[12,75,47,26,76,48],[39,54,24,14,55,25],[22,45,15,41,46,16],[6,151,121,14,152,122],[6,75,47,34,76,48],[46,54,24,10,55,25],[2,45,15,64,46,16],[17,152,122,4,153,123],[29,74,46,14,75,47],[49,54,24,10,55,25],[24,45,15,46,46,16],[4,152,122,18,153,123],[13,74,46,32,75,47],[48,54,24,14,55,25],[42,45,15,32,46,16],[20,147,117,4,148,118],[40,75,47,7,76,48],[43,54,24,22,55,25],[10,45,15,67,46,16],[19,148,118,6,149,119],[18,75,47,31,76,48],[34,54,24,34,55,25],[20,45,15,61,46,16]],j.getRSBlocks=function(a,b){var c=j.getRsBlockTable(a,b);if(void 0==c)throw new Error("bad rs block @ typeNumber:"+a+"/errorCorrectLevel:"+b);for(var d=c.length/3,e=[],f=0;d>f;f++)for(var g=c[3*f+0],h=c[3*f+1],i=c[3*f+2],k=0;g>k;k++)e.push(new j(h,i));return e},j.getRsBlockTable=function(a,b){switch(b){case d.L:return j.RS_BLOCK_TABLE[4*(a-1)+0];case d.M:return j.RS_BLOCK_TABLE[4*(a-1)+1];case d.Q:return j.RS_BLOCK_TABLE[4*(a-1)+2];case d.H:return j.RS_BLOCK_TABLE[4*(a-1)+3];default:return void 0}},k.prototype={get:function(a){var b=Math.floor(a/8);return 1==(1&this.buffer[b]>>>7-a%8)},put:function(a,b){for(var c=0;b>c;c++)this.putBit(1==(1&a>>>b-c-1))},getLengthInBits:function(){return this.length},putBit:function(a){var b=Math.floor(this.length/8);this.buffer.length<=b&&this.buffer.push(0),a&&(this.buffer[b]|=128>>>this.length%8),this.length++}};var l=[[17,14,11,7],[32,26,20,14],[53,42,32,24],[78,62,46,34],[106,84,60,44],[134,106,74,58],[154,122,86,64],[192,152,108,84],[230,180,130,98],[271,213,151,119],[321,251,177,137],[367,287,203,155],[425,331,241,177],[458,362,258,194],[520,412,292,220],[586,450,322,250],[644,504,364,280],[718,560,394,310],[792,624,442,338],[858,666,482,382],[929,711,509,403],[1003,779,565,439],[1091,857,611,461],[1171,911,661,511],[1273,997,715,535],[1367,1059,751,593],[1465,1125,805,625],[1528,1190,868,658],[1628,1264,908,698],[1732,1370,982,742],[1840,1452,1030,790],[1952,1538,1112,842],[2068,1628,1168,898],[2188,1722,1228,958],[2303,1809,1283,983],[2431,1911,1351,1051],[2563,1989,1423,1093],[2699,2099,1499,1139],[2809,2213,1579,1219],[2953,2331,1663,1273]],o=function(){var a=function(a,b){this._el=a,this._htOption=b};return a.prototype.draw=function(a){function g(a,b){var c=document.createElementNS("http://www.w3.org/2000/svg",a);for(var d in b)b.hasOwnProperty(d)&&c.setAttribute(d,b[d]);return c}var b=this._htOption,c=this._el,d=a.getModuleCount();Math.floor(b.width/d),Math.floor(b.height/d),this.clear();var h=g("svg",{viewBox:"0 0 "+String(d)+" "+String(d),width:"100%",height:"100%",fill:b.colorLight});h.setAttributeNS("http://www.w3.org/2000/xmlns/","xmlns:xlink","http://www.w3.org/1999/xlink"),c.appendChild(h),h.appendChild(g("rect",{fill:b.colorDark,width:"1",height:"1",id:"template"}));for(var i=0;d>i;i++)for(var j=0;d>j;j++)if(a.isDark(i,j)){var k=g("use",{x:String(i),y:String(j)});k.setAttributeNS("http://www.w3.org/1999/xlink","href","#template"),h.appendChild(k)}},a.prototype.clear=function(){for(;this._el.hasChildNodes();)this._el.removeChild(this._el.lastChild)},a}(),p="svg"===document.documentElement.tagName.toLowerCase(),q=p?o:m()?function(){function a(){this._elImage.src=this._elCanvas.toDataURL("image/png"),this._elImage.style.display="block",this._elCanvas.style.display="none"}function d(a,b){var c=this;if(c._fFail=b,c._fSuccess=a,null===c._bSupportDataURI){var d=document.createElement("img"),e=function(){c._bSupportDataURI=!1,c._fFail&&_fFail.call(c)},f=function(){c._bSupportDataURI=!0,c._fSuccess&&c._fSuccess.call(c)};return d.onabort=e,d.onerror=e,d.onload=f,d.src="data:image/gif;base64,iVBORw0KGgoAAAANSUhEUgAAAAUAAAAFCAYAAACNbyblAAAAHElEQVQI12P4//8/w38GIAXDIBKE0DHxgljNBAAO9TXL0Y4OHwAAAABJRU5ErkJggg==",void 0}c._bSupportDataURI===!0&&c._fSuccess?c._fSuccess.call(c):c._bSupportDataURI===!1&&c._fFail&&c._fFail.call(c)}if(this._android&&this._android<=2.1){var b=1/window.devicePixelRatio,c=CanvasRenderingContext2D.prototype.drawImage;CanvasRenderingContext2D.prototype.drawImage=function(a,d,e,f,g,h,i,j){if("nodeName"in a&&/img/i.test(a.nodeName))for(var l=arguments.length-1;l>=1;l--)arguments[l]=arguments[l]*b;else"undefined"==typeof j&&(arguments[1]*=b,arguments[2]*=b,arguments[3]*=b,arguments[4]*=b);c.apply(this,arguments)}}var e=function(a,b){this._bIsPainted=!1,this._android=n(),this._htOption=b,this._elCanvas=document.createElement("canvas"),this._elCanvas.width=b.width,this._elCanvas.height=b.height,a.appendChild(this._elCanvas),this._el=a,this._oContext=this._elCanvas.getContext("2d"),this._bIsPainted=!1,this._elImage=document.createElement("img"),this._elImage.style.display="none",this._el.appendChild(this._elImage),this._bSupportDataURI=null};return e.prototype.draw=function(a){var b=this._elImage,c=this._oContext,d=this._htOption,e=a.getModuleCount(),f=d.width/e,g=d.height/e,h=Math.round(f),i=Math.round(g);b.style.display="none",this.clear();for(var j=0;e>j;j++)for(var k=0;e>k;k++){var l=a.isDark(j,k),m=k*f,n=j*g;c.strokeStyle=l?d.colorDark:d.colorLight,c.lineWidth=1,c.fillStyle=l?d.colorDark:d.colorLight,c.fillRect(m,n,f,g),c.strokeRect(Math.floor(m)+.5,Math.floor(n)+.5,h,i),c.strokeRect(Math.ceil(m)-.5,Math.ceil(n)-.5,h,i)}this._bIsPainted=!0},e.prototype.makeImage=function(){this._bIsPainted&&d.call(this,a)},e.prototype.isPainted=function(){return this._bIsPainted},e.prototype.clear=function(){this._oContext.clearRect(0,0,this._elCanvas.width,this._elCanvas.height),this._bIsPainted=!1},e.prototype.round=function(a){return a?Math.floor(1e3*a)/1e3:a},e}():function(){var a=function(a,b){this._el=a,this._htOption=b};return a.prototype.draw=function(a){for(var b=this._htOption,c=this._el,d=a.getModuleCount(),e=Math.floor(b.width/d),f=Math.floor(b.height/d),g=['<table style="border:0;border-collapse:collapse;">'],h=0;d>h;h++){g.push("<tr>");for(var i=0;d>i;i++)g.push('<td style="border:0;border-collapse:collapse;padding:0;margin:0;width:'+e+"px;height:"+f+"px;background-color:"+(a.isDark(h,i)?b.colorDark:b.colorLight)+';"></td>');g.push("</tr>")}g.push("</table>"),c.innerHTML=g.join("");var j=c.childNodes[0],k=(b.width-j.offsetWidth)/2,l=(b.height-j.offsetHeight)/2;k>0&&l>0&&(j.style.margin=l+"px "+k+"px")},a.prototype.clear=function(){this._el.innerHTML=""},a}();QRCode=function(a,b){if(this._htOption={width:256,height:256,typeNumber:4,colorDark:"#000000",colorLight:"#ffffff",correctLevel:d.H},"string"==typeof b&&(b={text:b}),b)for(var c in b)this._htOption[c]=b[c];"string"==typeof a&&(a=document.getElementById(a)),this._android=n(),this._el=a,this._oQRCode=null,this._oDrawing=new q(this._el,this._htOption),this._htOption.text&&this.makeCode(this._htOption.text)},QRCode.prototype.makeCode=function(a){this._oQRCode=new b(r(a,this._htOption.correctLevel),this._htOption.correctLevel),this._oQRCode.addData(a),this._oQRCode.make(),this._el.title=a,this._oDrawing.draw(this._oQRCode),this.makeImage()},QRCode.prototype.makeImage=function(){"function"==typeof this._oDrawing.makeImage&&(!this._android||this._android>=3)&&this._oDrawing.makeImage()},QRCode.prototype.clear=function(){this._oDrawing.clear()},QRCode.CorrectLevel=d}();
@@ -4578,26 +4578,45 @@ function themeMedia() {
 function darkOn() {
   const t = (typeof themeGet === 'function') ? themeGet() : ((S.settings && S.settings.theme) || 'light');
   if (t === 'dark') return true;
-  if (t === 'auto') { const mq = themeMedia(); return !!(mq && mq.matches); }
+  if (t === 'auto') return themeSystemDark();
   return false;
 }
-let THEME_MQ = null, THEME_WATCHED = false;
+let THEME_MQ = null, THEME_WATCHED = false, THEME_LAST_DARK = null, THEME_TIMER = 0;
+function themeSystemDark() {
+  try {
+    if (window.PPNative && typeof window.PPNative.systemDark === 'function') return !!window.PPNative.systemDark();
+  } catch (e) { errLog('04-shell:systemDark', e && e.message); }
+  const mq = themeMedia(); /* 每次现查，不用旧 mq 快照 */
+  return !!(mq && mq.matches);
+}
+function themeSync(force) {
+  try {
+    if (themeGet() !== 'auto') { THEME_LAST_DARK = null; return; }
+    const d = themeSystemDark();
+    if (force || d !== THEME_LAST_DARK || document.body.classList.contains('dark') !== d) {
+      THEME_LAST_DARK = d;
+      applyLook(); /* 只切 body class/meta，不整页重绘，不闪不跳 */
+    }
+  } catch (e) { errLog('04-shell:themeSync', e && e.message); }
+}
 function themeWatch() {
   if (THEME_WATCHED) return;
-  const mq = themeMedia();
-  if (!mq) return;
-  THEME_WATCHED = true; THEME_MQ = mq;
-  const fn = () => { try { applyLook(); } catch (e) { errLog('04-shell:themeWatch', e && e.message); } };
+  THEME_WATCHED = true;
+  const mq = themeMedia(); THEME_MQ = mq;
+  const fn = () => themeSync(true);
   try {
-    if (mq.addEventListener) mq.addEventListener('change', fn);
-    else if (mq.addListener) mq.addListener(fn);
+    if (mq && mq.addEventListener) mq.addEventListener('change', fn);
+    else if (mq && mq.addListener) mq.addListener(fn);
   } catch (e) { errLog('04-shell.js:21', e && e.message); }
-  /* 手机切深浅时 WebView 不一定发 change：回前台/重新聚焦再核一次，别一夜过去还黑着 */
-  ['visibilitychange', 'focus', 'pageshow'].forEach(ev => {
+  ['visibilitychange', 'focus', 'pageshow', 'resize'].forEach(ev => {
     window.addEventListener(ev, () => { if (themeGet() === 'auto') setTimeout(fn, 0); });
   });
-  /* P3：删 30s 常驻轮询——matchMedia change + visibility/focus/pageshow 已覆盖切后台/锁屏/改设置；
-     唯一独占场景（前台不动、系统按时段自动切且 WebView 不发 change）延迟到下次交互/回前台跟随，可接受 */
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) themeSync(true); });
+  /* 小米等 WebView 切系统深浅常不发 change：auto 且前台时 800ms 现查一次，
+     只在真变化时切 class。手动浅/深不轮询生效，后台不跑。 */
+  THEME_TIMER = setInterval(() => {
+    if (!document.hidden && themeGet() === 'auto') themeSync(false);
+  }, 800);
 }
 function applyLook() {
   const b = document.body;
@@ -11844,13 +11863,8 @@ let ME_TAB = 'asset';
       var i = tabs.indexOf(ME_TAB); if (i < 0) i = 0;
       var n = dx < 0 ? Math.min(2, i + 1) : Math.max(0, i - 1);
       if (n === i) return;
-      ME_TAB = tabs[n];
-      window.__meSwipeDir = dx < 0 ? 'me-in-l' : 'me-in-r';
       window.__meSwipeAt = Date.now();
-      var keepY = window.scrollY;   /* 1.0.32 保位：划动换组不回顶、不跳位 */
-      render();
-      if (window.scrollY !== keepY) window.scrollTo(0, keepY);
-      requestAnimationFrame(function () { if (window.scrollY !== keepY) window.scrollTo(0, keepY); });
+      if (typeof ppMeTab === 'function') ppMeTab(tabs[n]); else { ME_TAB = tabs[n]; render(); }
     } catch (err) { }
   }, { passive: true });
   document.addEventListener('click', function (e) {
@@ -11863,10 +11877,10 @@ function viewMe() {
   const tp = totalProgress();
   const swipeCls = window.__meSwipeDir || ''; window.__meSwipeDir = '';
   return `
-  <style>.me-card{display:none}.me-card.on{display:block}
+  <style>.me-card{display:none;content-visibility:visible;contain-intrinsic-size:none}.me-card.on{display:block}.me-card .item{content-visibility:visible;contain-intrinsic-size:none}
   @keyframes meInL{from{transform:translateX(14px)}to{transform:none}}
   @keyframes meInR{from{transform:translateX(-14px)}to{transform:none}}
-  .me-in-l{animation:meInL .18s ease-out;will-change:transform}.me-in-r{animation:meInR .18s ease-out;will-change:transform}</style>
+  .me-in-l,.me-in-r{animation:none}</style>
   <div data-me-swipe="1">
   <div class="card tight" style="position:sticky;top:0;z-index:4;background:var(--bg);padding-top:2px">
     <div class="seg" role="group" aria-label="我的分组">
@@ -11874,10 +11888,10 @@ function viewMe() {
       <button type="button" class="${ME_TAB === 'settings' ? 'on' : ''}" data-act="meTab" data-t="settings">设置</button>
       <button type="button" class="${ME_TAB === 'about' ? 'on' : ''}" data-act="meTab" data-t="about">关于</button>
     </div>
-    <p class="small muted" style="margin:7px 2px 0;line-height:1.5">${ME_TAB === 'asset' ? '你的课、词、包和备份都在这组。' : ME_TAB === 'settings' ? '学习 / 声音与离线 / 数据与关于，三组。' : '版本、隐私、软件介绍，在这一组。'} · 左右划也能换组</p>
+    <p id="meTabDesc" class="small muted" style="margin:7px 2px 0;line-height:1.5">${ME_TAB === 'asset' ? '你的课、词、包和备份都在这组。' : ME_TAB === 'settings' ? '学习 / 声音与离线 / 数据与关于，三组。' : '版本、隐私、软件介绍，在这一组。'} · 左右划也能换组</p>
   </div>
   <div class="me-swipe-body ${swipeCls}">
-  <div class="card tight warn-card me-card ${ME_TAB === 'settings' ? 'on' : ''}">
+  <div class="card tight warn-card me-card ${ME_TAB === 'settings' ? 'on' : ''}" data-me-group="settings">
     <div class="row"><b style="font-size:15px">🔧 没声音？点这里排查</b><span class="spacer"></span>
       <span class="small muted">今日 ${goalTodayN()} / ${esc(S.goal)} 句</span></div>
     <div class="row mt8" style="gap:8px;flex-wrap:wrap">
@@ -11889,18 +11903,18 @@ function viewMe() {
     <p class="small muted" style="margin:8px 0 0">自带基础句${PACK_VOICE === 'gb' ? '英音' : '美音'}不用下包；整课没声多半是语音包还没下，或手机没装英文朗读。</p>
   </div>
   ${typeof identityLevelsCardHtml === 'function' ? identityLevelsCardHtml() : ''}
-  <div class="card tight me-card ${ME_TAB === 'asset' ? 'on' : ''}">
+  <div class="card tight me-card ${ME_TAB === 'asset' ? 'on' : ''}" data-me-group="asset">
     <div class="row"><b style="font-size:15px">学习奖励 · 物品库</b><span class="spacer"></span>
       <span class="small muted">余额 ${coinFormat(coinGet())} 金币${(typeof giftPendingCount === 'function' && giftPendingCount()) ? ' · 待核销 ' + giftPendingCount() + ' 张' : ''}</span></div>
     <p class="small muted" style="margin:8px 0 0;line-height:1.6">学习奖励价值透明：10 金币=1 元。奖励档位和目标物品都在物品库，标明约值与还差多少；管理员按实际价报价，兑换后不可退币。</p>
     <button class="btn sm primary block mt8" data-go="#/gifts" style="min-height:44px">查看物品库</button>
   </div>
-  <div class="card me-card ${ME_TAB === 'asset' ? 'on' : ''}">
+  <div class="card me-card ${ME_TAB === 'asset' ? 'on' : ''}" data-me-group="asset">
     <div class="row"><span class="h3">🗺 能力地图</span><span class="spacer"></span><span class="pill a">能谈成什么</span></div>
     <p class="small muted mt8">问价、报价、送货、应急……八件事你现在敢开口的占几成。</p>
     <button class="btn soft block sm mt10" data-go="#/map">看看我现在能谈什么</button>
   </div>
-  <div class="card me-card ${ME_TAB === 'settings' ? 'on' : ''}">
+  <div class="card me-card ${ME_TAB === 'settings' ? 'on' : ''}" data-me-group="settings">
     <div class="h3">📚 学习</div>
     <div class="item" data-go="#/prof"><div class="it"><b>🎽 学习身份</b><span>${pmeta(CURP).icon} ${pmeta(CURP).name} · 点这里换教材，进度各自存</span></div></div>
     <div class="item"><div class="it"><b>每日目标</b><span>按句数算 · 今日已学 ${goalTodayN()} / ${esc(S.goal)} 句${goalTodayN() >= (S.goal || 8) ? ' · 已达标 ✓' : ''}</span></div>
@@ -11923,7 +11937,7 @@ function viewMe() {
       <button class="btn sm ghost" data-act="cycleFs">${S.settings.fs === 'l' ? '大' : S.settings.fs === 'xl' ? '特大' : '标准'}</button></div>
   </div>
 
-  <div class="card me-card ${ME_TAB === 'settings' ? 'on' : ''}">
+  <div class="card me-card ${ME_TAB === 'settings' ? 'on' : ''}" data-me-group="settings">
     <div class="h3">🔊 声音与离线</div>
     <div class="item"><div class="it"><b>系统语音口音</b><span>机器合成语音用哪种口音（离线语音包不受影响）</span></div>
       <button class="btn sm ghost" data-act="cycleVoice">${S.settings.voice === 'en-GB' ? '英式 🔊' : '美式 🔊'}</button></div>
@@ -11954,7 +11968,7 @@ function viewMe() {
     <p class="small muted" style="margin:8px 0 4px;line-height:1.6">没声音排查在「设置」顶部：三连检、试一下声音都在那里。常见原因：手机静音／媒体音量 0；系统语音引擎缺失。</p>
   </div>
 
-  <div class="card me-card ${ME_TAB === 'settings' ? 'on' : ''}">
+  <div class="card me-card ${ME_TAB === 'settings' ? 'on' : ''}" data-me-group="settings">
     <div class="h3">💾 数据与关于</div>
     <p class="small muted" style="margin:6px 0 2px">备份/恢复在「学习资产」组，版本/隐私/介绍在「关于」组。</p>
     <details class="mfold" style="margin-top:4px">
@@ -11965,7 +11979,7 @@ function viewMe() {
     </details>
   </div>
 
-  <div class="card me-card ${ME_TAB === 'asset' ? 'on' : ''}">
+  <div class="card me-card ${ME_TAB === 'asset' ? 'on' : ''}" data-me-group="asset">
     <div class="row"><span class="h3">📥 离线翻译词库</span><span class="spacer"></span>
       ${dictInstalled() ? `<span class="pill">已装 ${((dictMeta()[DICT_ID].sz || 0) / 1048576).toFixed(1)}MB</span>` : ''}</div>
     <p class="small muted mt8">5.9 万词 + 2.7 万整句，每个词带音标，<b>断网也能查</b>。</p>
@@ -11996,13 +12010,13 @@ function viewMe() {
   </div>
 
 
-  <div class="card me-card ${ME_TAB === 'asset' ? 'on' : ''}">
+  <div class="card me-card ${ME_TAB === 'asset' ? 'on' : ''}" data-me-group="asset">
     <div class="row"><span class="h3">📚 词句库（1.0 全量）</span><span class="spacer"></span>
       <button class="btn sm soft" data-go="#/bank">去逛</button></div>
     <p class="small muted mt8">${bankSentTotal()} 句 · ${DATA.bank.cats.length} 个场景 · ${wordBankTotal()} 个单词，全部带音标。已收藏句子 ${S.fav.length} 句、单词 ${(S.favW || []).length} 个。</p>
   </div>
 
-  <div class="card me-card ${ME_TAB === 'asset' ? 'on' : ''}">
+  <div class="card me-card ${ME_TAB === 'asset' ? 'on' : ''}" data-me-group="asset">
     <div class="row"><span class="h3">💾 数据与备份</span><span class="spacer"></span><span class="pill ${learnedCount() > 10 ? 'b' : 'a'}">${learnedCount()} 句进度</span></div>
     <p class="small muted mt8">只存这台手机，不上传，系统备份也不会带走它。<b>换机/重装前请先导出备份</b>（生成备份码或导出备份文件，抄到微信收藏里），清缓存前也一样，出事用它恢复。</p>
     <div class="row mt10" style="gap:8px">
@@ -12056,7 +12070,7 @@ function viewMe() {
     })()}
   </div>
 
-  <div class="card me-card ${ME_TAB === 'about' ? 'on' : ''}">
+  <div class="card me-card ${ME_TAB === 'about' ? 'on' : ''}" data-me-group="about">
     <details class="mfold" style="margin:0;border-top:0">
       <summary><b>🔒 隐私与许可</b> · 录音去哪了 / 用了什么开源件</summary>
       <p class="small muted mt8" style="line-height:1.7">
@@ -12069,7 +12083,7 @@ function viewMe() {
     </details>
   </div>
 
-  <div class="card me-card ${ME_TAB === 'about' ? 'on' : ''}">
+  <div class="card me-card ${ME_TAB === 'about' ? 'on' : ''}" data-me-group="about">
     <div class="row"><span class="h3">🔄 系统升级</span><span class="spacer"></span>
       <span class="pill ${upNewer() ? 'a' : ''}">${IS_APK ? (PAGE_VER !== APP_VER ? '页面 v' + esc(PAGE_VER) : 'v' + esc(APP_VER)) : '网页版'}</span></div>
     <p class="small muted mt8">${IS_APK
@@ -12099,7 +12113,7 @@ function viewMe() {
     </details>
   </div>
 
-  <div class="card me-card ${ME_TAB === 'about' ? 'on' : ''}">
+  <div class="card me-card ${ME_TAB === 'about' ? 'on' : ''}" data-me-group="about">
     <details class="mfold" style="margin:0;border-top:0;padding-bottom:12px">
     <summary><b>📱 软件介绍</b> · 专为非洲外贸商人 · 顺序解锁 / 后台随身听 / 学习奖励</summary>
     <div class="small muted mt8" style="line-height:1.75">
@@ -23800,7 +23814,7 @@ function renderFallbackHtml(e) {
 let PP_ANCHOR = null;
 let PP_ANCHOR_SEQ = 0;
 /* 本意就是回顶/换内容的动作不保位：meTab 切组、pvUS/pvGB 切口音后代码显式 scrollTo(0,0) */
-const PP_ANCHOR_SKIP = { meTab: 1, pvUS: 1, pvGB: 1 };
+const PP_ANCHOR_SKIP = { meTab: 1, pvUS: 1, pvGB: 1, cycleFs: 1, setTheme: 1, cycleTheme: 1, cycleGoal: 1, cycleRemind: 1, toggleAutoPlay: 1, toggleCn: 1, togglePhon: 1, cycleVoice: 1, cycleTts: 1, tgWifi: 1, tgNetText: 1, cycleRate: 1, setSlow: 1, cycleClarity: 1, tgAutoBk: 1, tgCloud: 1, packHd: 1 };
 function ppAnchorSig(el) {
   try {
     const parts = [el.tagName || ''];
@@ -24190,6 +24204,53 @@ function replayEn(text, rate) {
   speak(t, { rate: rate || .85 });
   return true;
 }
+
+/* 设置原地更新(1.0.50):点开关/选择只改被点按钮和说明,不整页 render。
+   旧法 innerHTML 全换 + content-visibility 占位高 + 锚点多帧 scrollTo = 抖动闪屏。 */
+function ppSetBtn(el, text, cls) {
+  try {
+    if (text != null) el.textContent = text;
+    if (cls) el.className = cls;
+    el.setAttribute('aria-pressed', /primary|soft|on/.test(el.className) ? 'true' : 'false');
+  } catch (e) { errLog('18-events:ppSetBtn', e && e.message); }
+}
+function ppSetDesc(el, text) {
+  try {
+    const item = el.closest('.item'); if (!item) return;
+    const sp = item.querySelector('.it span'); if (sp) sp.textContent = text;
+  } catch (e) { errLog('18-events:ppSetDesc', e && e.message); }
+}
+function ppKeepTop(el, fn) {
+  let top = null;
+  try { top = el.getBoundingClientRect().top; } catch (e) {}
+  fn();
+  try {
+    if (top != null) {
+      const dy = el.getBoundingClientRect().top - top;
+      if (Math.abs(dy) > 0.5) window.scrollTo(0, Math.max(0, window.scrollY + dy));
+    }
+  } catch (e) { errLog('18-events:ppKeepTop', e && e.message); }
+}
+function ppMeTab(tab) {
+  ME_TAB = ['asset','settings','about'].includes(tab) ? tab : 'asset';
+  try {
+    document.querySelectorAll('[data-act="meTab"]').forEach(b => {
+      const on = b.dataset.t === ME_TAB;
+      b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    document.querySelectorAll('.me-card[data-me-group]').forEach(c => c.classList.toggle('on', c.dataset.meGroup === ME_TAB));
+    const d = document.getElementById('meTabDesc');
+    if (d) d.textContent = (ME_TAB === 'asset' ? '你的课、词、包和备份都在这组。' : ME_TAB === 'settings' ? '学习 / 声音与离线 / 数据与关于，三组。' : '版本、隐私、软件介绍，在这一组。') + ' · 左右划也能换组';
+  } catch (e) { errLog('18-events:ppMeTab', e && e.message); render(); }
+}
+function ppThemePaint() {
+  try {
+    document.querySelectorAll('[data-act="setTheme"]').forEach(b => {
+      const on = b.dataset.t === themeGet();
+      b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  } catch (e) { errLog('18-events:ppThemePaint', e && e.message); }
+}
 document.addEventListener('click', e => {
   unlockAudio();
   if (!VOICES.length) { loadVoices(); setTimeout(loadVoices, 600); }
@@ -24280,7 +24341,7 @@ document.addEventListener('click', e => {
     case 'frameOpen': PF = !PF; { const y = window.scrollY; render(); window.scrollTo(0, y); } break;
     case 'roleOpen': { const i = +el.dataset.i; if (PR[i]) delete PR[i]; else PR[i] = 1; const y = window.scrollY; render(); window.scrollTo(0, y); break; }
     case 'pPlay': speak(el.dataset.en, { rate: .85 }); break;
-    case 'meTab': { ME_TAB = el.dataset.t || 'asset'; render(); window.scrollTo(0, 0); break; }
+    case 'meTab': { ppMeTab(el.dataset.t || 'asset'); break; }
     case 'negStart': negStart(el.dataset.scene || (+el.dataset.i || 0)); break;
     case 'negPick': negPick(+el.dataset.i); break;
     case 'negAgain': negAgain(); break;
@@ -24719,15 +24780,19 @@ document.addEventListener('click', e => {
     case 'packAll': (async () => { if (await netGuard('一键下载必修语音包', packRemainingMb())) downloadAllPacks(); })(); break;
     case 'packGrp': (async () => { const _g = packGroupOf(el.dataset.g); const _ids = _g ? _g.ids : null; if (await netGuard('下载这一组语音包', packRemainingMb(PACKS.filter(x => _ids ? _ids.indexOf(x.id) >= 0 : x.id[0] === el.dataset.g)))) downloadAllPacks(_ids || el.dataset.g); })(); break;
     case 'packHdUp': upgradeToHd(); break;
-    case 'tgWifi': S.settings.wifiOnly = !S.settings.wifiOnly; save(); render();
+    case 'tgWifi': S.settings.wifiOnly = !S.settings.wifiOnly; save();
+      ppSetBtn(el, S.settings.wifiOnly ? '已开' : '关闭', 'btn sm ' + (S.settings.wifiOnly ? 'primary' : 'ghost'));
+      ppSetDesc(el, S.settings.wifiOnly ? '开着：只在 Wi-Fi 下开整套；用流量会先问你一句' : '关着：用手机流量也会直接下（注意流量费）');
       toast(S.settings.wifiOnly ? '已开：只在 Wi-Fi 下自动下整套' : '已关：用流量也会下，注意流量费'); break;
-    case 'tgNetText': S.settings.netText = S.settings.netText === false ? true : false; if (S.settings.netText) S.settings.netNotice = true; save(); render();
+    case 'tgNetText': S.settings.netText = S.settings.netText === false ? true : false; if (S.settings.netText) S.settings.netNotice = true; save();
+      ppSetBtn(el, S.settings.netText === false ? '关闭' : '已开', 'btn sm ' + (S.settings.netText === false ? 'ghost' : 'primary'));
+      ppSetDesc(el, S.settings.netText === false ? '关着：朗读只用离线包/系统语音，翻译只查离线词库，文本不出手机' : '开着：离线没有的句子会把文本发给有道/百度等服务换语音，联网翻译同理');
       toast(S.settings.netText ? '已开：离线没有的句子会联网朗读/翻译（文本会发给第三方服务）' : '已关：文本不出手机，朗读走离线包/系统语音，翻译走离线词库', 4200); break;
     case 'packHd': {
       if (!OPUS_OK) { toast('这台机器不认 Opus 格式，离线包只有 Opus 一套、没有 mp3 可退', 4200); break; }
       PACK_HD = !PACK_HD;
       try { safeSet('pp2.hd', PACK_HD ? '1' : '0'); } catch (e) { errLog('18-events.js:491', e && e.message); }
-      render();
+      ppSetBtn(el, PACK_HD ? '已开' : '已关', 'btn sm ' + (PACK_HD ? 'primary' : 'ghost'));
       toast(PACK_HD ? '高清已开（Opus 64k）：接下来下的册都是高清版；已下的点上面「换成高清」' : '高清已关（离线包只有 Opus 一套）', 4200);
       break;
     }
@@ -25317,7 +25382,7 @@ document.addEventListener('click', e => {
     case 'cycleTts': {
       const seq = ['auto', 'synth', 'net'];
       S.settings.ttsMode = seq[(seq.indexOf(S.settings.ttsMode || 'auto') + 1) % 3];
-      save(); render();
+      save(); ppSetBtn(el, S.settings.ttsMode === 'net' ? '网络语音' : S.settings.ttsMode === 'synth' ? '系统语音' : '自动');
       toast(S.settings.ttsMode === 'net' ? '已用网络语音' : S.settings.ttsMode === 'synth' ? '已用系统语音' : '自动：系统优先，念不出就切网络');
       break;
     }
@@ -25494,11 +25559,11 @@ document.addEventListener('click', e => {
       render(); break;
     }
     case 'bkExport': bkExportSheet(); break;
-    case 'tgAutoBk': S.settings.autoBk = !(S.settings.autoBk !== false); save(); render(); break;
+    case 'tgAutoBk': S.settings.autoBk = !(S.settings.autoBk !== false); save(); ppSetBtn(el, S.settings.autoBk ? '开' : '关', 'btn sm ' + (S.settings.autoBk ? 'soft' : 'ghost')); break;
     case 'bkNow': { const ok = bkSnap(true); render(); toast(ok ? '已经存好一份今天的备份' : '没存上，手机存储可能满了'); break; }
     case 'bkRestoreAuto': bkRestoreAuto(); break;
     case 'bkFile': bkExportFile(); break;
-    case 'tgCloud': try { S.settings.cloudOn = !S.settings.cloudOn; saveNow(); render(); toast(S.settings.cloudOn ? '云同步已开：点「配置 / 备份」填自己的 WebDAV' : '云同步已关，本机数据不受影响'); } catch (e) { errLog('18-events:tgCloud', e && e.message); } break;
+    case 'tgCloud': try { S.settings.cloudOn = !S.settings.cloudOn; saveNow(); ppSetBtn(el, S.settings.cloudOn ? '关掉' : '开启', 'btn sm ' + (S.settings.cloudOn ? 'soft' : 'ghost')); ppSetDesc(el, S.settings.cloudOn ? (S.settings.cloudUrl ? '已开 · ' + S.settings.cloudUrl : '已开，但还没填 WebDAV 地址') : '不开也能用；开了只在你自己的网盘存一份加密备份'); toast(S.settings.cloudOn ? '云同步已开：点「配置 / 备份」填自己的 WebDAV' : '云同步已关，本机数据不受影响'); } catch (e) { errLog('18-events:tgCloud', e && e.message); } break;
     case 'cloudOpen': try { cloudOpenSheet(); } catch (e) { errLog('18-events:cloudOpen', e && e.message); } break;
     case 'cloudSaveCfg': try { cloudSaveCfg(); } catch (e) { errLog('18-events:cloudSaveCfg', e && e.message); } break;
     case 'cloudPut': try { cloudPut(); } catch (e) { errLog('18-events:cloudPut', e && e.message); } break;
@@ -25557,34 +25622,36 @@ document.addEventListener('click', e => {
       const want = accentGet() === 'gb' ? 'us' : 'gb';
       if (setAccent(want) === false) { toast('正在下载语音包，下载完再切换口音'); break; }
       const gb = want === 'gb';
-      save(); render();
+      save();
+      ppSetBtn(el, gb ? '英式 🔊' : '美式 🔊');
+      try { document.querySelectorAll('.me-card p.small').forEach(x => { if (/录音包同步/.test(x.textContent)) x.textContent = '录音包同步：' + (gb ? '英音' : '美音') + ' · 点这个按钮两处一起换，不会一半英一半美'; if (/音标也跟着换/.test(x.textContent)) x.textContent = '音标也跟着换：' + (gb ? '英音显示英标，美音显示美标（美标为规则转换参考，以音频为准）' : '美音显示美标，英音显示英标（美标为规则转换参考，以音频为准）'); }); } catch (e) { errLog('18-events:cycleVoicePaint', e && e.message); }
       const m = packMeta();
       const n = PACKS.filter(p => PACK_IN_APP[p.id] || (m[packVId(p.id)] && m[packVId(p.id)].n)).length;
       toast('系统和录音包都切到' + (gb ? '英音' : '美音') + ' · 这套已存 ' + n + '/' + PACKS.length + ' 册' + (n < PACKS.length ? '，缺的会先用手机自带发音' : ''), 3400);
       break;
     }
-    case 'cycleClarity': { const cs = ['clear', 'market', 'soft']; const i = cs.indexOf(S.settings.clarity || 'clear'); S.settings.clarity = cs[(i + 1) % cs.length]; save(); render(); toast('清晰度：' + (S.settings.clarity === 'soft' ? '柔和（耳机）' : S.settings.clarity === 'market' ? '市场（更响）' : '清晰（默认）')); setTimeout(() => speak('The price is clear. Please listen.', { rate: 1 }), 260); break; }
+    case 'cycleClarity': { const cs = ['clear', 'market', 'soft']; const i = cs.indexOf(S.settings.clarity || 'clear'); S.settings.clarity = cs[(i + 1) % cs.length]; save(); ppSetBtn(el, S.settings.clarity === 'soft' ? '柔和' : S.settings.clarity === 'market' ? '市场' : '清晰'); ppSetDesc(el, S.settings.clarity === 'soft' ? '柔和：耳机/安静环境，响度低一档不刺耳' : S.settings.clarity === 'market' ? '市场：嘈杂环境再响一档，齿音尾音更突出' : '清晰（默认）：市场扬声器听清，耳机不刺耳；所有录音统一响度'); toast('清晰度：' + (S.settings.clarity === 'soft' ? '柔和（耳机）' : S.settings.clarity === 'market' ? '市场（更响）' : '清晰（默认）')); setTimeout(() => speak('The price is clear. Please listen.', { rate: 1 }), 260); break; }
     case 'voiceCalib': voiceCalib(); break;
-    case 'cycleRate': { const rs = [0.8, 1, 1.25, 1.5]; const i = rs.indexOf(S.settings.rate); S.settings.rate = rs[(i + 1) % rs.length]; save(); render(); break; }
+    case 'cycleRate': { const rs = [0.8, 1, 1.25, 1.5]; const i = rs.indexOf(S.settings.rate); S.settings.rate = rs[(i + 1) % rs.length]; save(); ppSetBtn(el, S.settings.rate + '×'); break; }
     case 'setSlow': {
       const r = parseFloat(el.dataset.r);
       if (!r) break;
       S.settings.slowRate = r;
       save();
-      render();
+      try { document.querySelectorAll('[data-act="setSlow"]').forEach(b => { const on = Math.abs((parseFloat(b.dataset.r)||0)-r)<0.01; b.className='btn sm '+(on?'primary':'ghost'); b.setAttribute('aria-pressed',on?'true':'false'); }); } catch(e) { errLog('18-events:setSlowPaint',e&&e.message); }
       toast('慢读改成 ' + r + '×，点 🐢 试一下');
       setTimeout(() => { if (L && L.sub && L.sub.sentences) playSlow(L.sub.sentences[L.idx || 0].en); else playSlow('The price is too high.'); }, 260);
       break;
     }
-    case 'toggleAutoPlay': S.settings.autoPlay = !S.settings.autoPlay; save(); render(); break;
-    case 'setTheme': { const t = themeSet(el.dataset.t); save(); applyLook(); render(); toast(t === 'dark' ? '深色模式' : t === 'auto' ? '跟随系统深浅' : '浅色模式'); break; }
-    case 'cycleTheme': { const ts = ['light', 'dark', 'auto']; const i = ts.indexOf(themeGet()); const t = themeSet(ts[(i + 1) % ts.length]); save(); applyLook(); render(); toast(t === 'dark' ? '深色模式' : t === 'auto' ? '跟随系统深浅' : '浅色模式'); break; }
+    case 'toggleAutoPlay': S.settings.autoPlay = !S.settings.autoPlay; save(); ppSetBtn(el, S.settings.autoPlay ? '开' : '关', 'btn sm ' + (S.settings.autoPlay ? 'soft' : 'ghost')); break;
+    case 'setTheme': { const t = themeSet(el.dataset.t); save(); ppKeepTop(el, () => { applyLook(); ppThemePaint(); if (typeof themeSync === 'function') themeSync(true); }); toast(t === 'dark' ? '深色模式' : t === 'auto' ? '跟随系统深浅' : '浅色模式'); break; }
+    case 'cycleTheme': { const ts = ['light', 'dark', 'auto']; const i = ts.indexOf(themeGet()); const t = themeSet(ts[(i + 1) % ts.length]); save(); ppKeepTop(el, () => { applyLook(); ppThemePaint(); if (typeof themeSync === 'function') themeSync(true); }); toast(t === 'dark' ? '深色模式' : t === 'auto' ? '跟随系统深浅' : '浅色模式'); break; }
     case 'pronNoteDone': S.mig = S.mig || {}; S.mig.pronNote = 1; save(); render(); break;
-    case 'cycleFs': { const fs = ['n', 'l', 'xl']; const i = fs.indexOf(S.settings.fs || 'n'); S.settings.fs = fs[(i + 1) % fs.length]; save(); applyLook(); render(); toast(S.settings.fs === 'l' ? '字大小：大' : S.settings.fs === 'xl' ? '字大小：特大' : '字大小：标准'); break; }
-    case 'cycleRemind': { const rs = ['', '19:00', '20:00', '21:00', '22:00']; const i = rs.indexOf(S.settings.remind || ''); S.settings.remind = rs[(i + 1) % rs.length]; save(); render(); toast(S.settings.remind ? '每天 ' + S.settings.remind + ' 后打开 App 会弹横幅提醒（今日已学 ' + goalTodayN() + '/' + S.goal + ' 句）' : '提醒已关', 3600); break; }
-    case 'toggleCn': S.settings.cnOn = !S.settings.cnOn; save(); render(); break;
-    case 'togglePhon': S.settings.showPhon = !S.settings.showPhon; save(); render(); break;
-    case 'cycleGoal': { const gs = [5, 8, 12, 20]; const i = gs.indexOf(S.goal); S.goal = gs[(i + 1) % gs.length]; save(); render(); toast('每日目标 ' + S.goal + ' 句 · 今日已学 ' + goalTodayN() + ' 句'); break; }
+    case 'cycleFs': { const fs = ['n', 'l', 'xl']; const i = fs.indexOf(S.settings.fs || 'n'); S.settings.fs = fs[(i + 1) % fs.length]; save(); ppKeepTop(el, () => { applyLook(); ppSetBtn(el, S.settings.fs === 'l' ? '大' : S.settings.fs === 'xl' ? '特大' : '标准'); }); toast(S.settings.fs === 'l' ? '字大小：大' : S.settings.fs === 'xl' ? '字大小：特大' : '字大小：标准'); break; }
+    case 'cycleRemind': { const rs = ['', '19:00', '20:00', '21:00', '22:00']; const i = rs.indexOf(S.settings.remind || ''); S.settings.remind = rs[(i + 1) % rs.length]; save(); ppSetBtn(el, S.settings.remind || '关'); toast(S.settings.remind ? '每天 ' + S.settings.remind + ' 后打开 App 会弹横幅提醒（今日已学 ' + goalTodayN() + '/' + S.goal + ' 句）' : '提醒已关', 3600); break; }
+    case 'toggleCn': S.settings.cnOn = !S.settings.cnOn; save(); ppSetBtn(el, S.settings.cnOn ? '显示中文' : '先藏中文', 'btn sm ' + (S.settings.cnOn ? 'ghost' : 'soft')); break;
+    case 'togglePhon': S.settings.showPhon = !S.settings.showPhon; save(); ppSetBtn(el, S.settings.showPhon ? '开' : '关', 'btn sm ' + (S.settings.showPhon ? 'soft' : 'ghost')); break;
+    case 'cycleGoal': { const gs = [5, 8, 12, 20]; const i = gs.indexOf(S.goal); S.goal = gs[(i + 1) % gs.length]; save(); ppSetBtn(el, S.goal + ' 句'); ppSetDesc(el, '按句数算 · 今日已学 ' + goalTodayN() + ' / ' + S.goal + ' 句' + (goalTodayN() >= (S.goal || 8) ? ' · 已达标 ✓' : '')); toast('每日目标 ' + S.goal + ' 句 · 今日已学 ' + goalTodayN() + ' 句'); break; }
     case 'trimRestore': {
       const b = S._trimBackup;
       if (!b || !b.items) { toast('没有可恢复的记录'); break; }
@@ -34990,7 +35057,7 @@ function identityLevelHtml(id, compact) {
   </div>`;
 }
 function identityLevelsCardHtml() {
-  return `<div class="card tight me-card ${ME_TAB === 'asset' ? 'on' : ''}">
+  return `<div class="card tight me-card ${ME_TAB === 'asset' ? 'on' : ''}" data-me-group="asset">
     <div class="row"><b style="font-size:15px">身份等级</b><span class="spacer"></span><span class="small muted">与金币分开</span></div>
     ${CH_IDS.map(id => identityLevelHtml(id, false)).join('')}
   </div>`;
