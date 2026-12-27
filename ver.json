@@ -1,17 +1,17 @@
 {
-  "v": "1.0.42",
+  "v": "1.0.43",
   "code": 42,
-  "ver": "1.0.42",
-  "versionName": "1.0.42",
+  "ver": "1.0.43",
+  "versionName": "1.0.43",
   "versionCode": 42,
   "apk": "app.apk",
   "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.42/app.apk",
   "at": "2026-12-27",
-  "note": "1.0.42 第二轮汇总：开机不自动下整页、随身听锁屏不断/被杀续播、跟读识别库更新、静音损坏录音逐条验不假生效；20弱读词补齐、拼写例词/声调38/议价角色声修正补丁只下当前口音；孤立例词强读句中弱读统一；金币事务/大文件流式导入/补丁流式下载。进度金币收藏设置已下语音包保留。",
+  "note": "1.0.43 页面热更（不重装、安装包仍1.0.42/versionCode42）：声调补修三 tone4，16条中14条修正（英2/美12，只下当前口音约51KB/278KB，逐条验过才生效）；2条美音A lost bag/A second shop待人工耳听保留旧声调。点检查更新只换页面（增量约2KB），进度金币收藏设置已下语音包保留。",
   "apk_md5": "a8f452862744d28e421aa3c9b058f27a",
   "apk_sha256": "97fec29846c9de19d18b2289fdae9b6563ea5b861c16aa80648a920b3a33ed37",
   "apk_bytes": 11058007,
-  "html_md5": "0248f93e2fc4c65a15db8f5941de05d0",
+  "html_md5": "e4844f541d39182e1afdfeca8eb37b8d",
   "roll": 100,
-  "sig": "uEA2fSFKYdoHWbNu73MzIrdzd1tU7waOhe8d2QJYV8Dazqe+gb5jh651ixIOdvUkKtlVY1FsgeBCIRPnyOUleNMQ6Os96n+J0WuzeCFlw+sTJGNL+LahiCPHd08lKhWRcxyVS6A6SYBVDlsFmmWyHmC3qe+cdwcHvl3aeUaL3swS9ue+lVlZnOb54jvOUeux4cMZQq8F3OocI8cqNffLbCnkZh0WIjjegFyJfqxbkygCnz6gIASu0vuwgt0BqhryRHz0ea7r8/Jt0fAvgz9kGNtv7/Euvs0mnQI8fPnefLTg67XwcmPyswdbOQ8od7v89z9SzJ/DwKISAolXwD74v7oojkgkp8x33TxaaHZABzdyYaPyiAO4BEy1k/YhmIE5Q8Jo1vJdOwS5cV3hYwixeMsuVSJt8LjuV84vVyS/cW8DbejV9nbfb5lthoAV/8EcgXYSeX/Oh2Az0SKcCyXVOylMPkGfRxZIsnqL3b60F9n4yzhVNkRKcWk0uG/DA85i"
+  "sig": "fiNWBHgbOkjjGe0EHhrBw5X3GcWBl2qVTn7iyLNQrwXuc05Krevvz0HXgB3B2f9ZQq9Z554FUXGO4ayuiIXFgdDFXa2+YUcltFpcNjrOhLQVHXiEL+1sX0ywXe+UhlP+ZnccvlkenMyayLEPIjvIHA34KWieZd8ib5wGJQJu6UBNY3VbTcGifJyPfHFt0IwZEBiUYN5vezGhPuKiVV+qg6NTMnZgSPQgo+d0Z9jeQJBYEcOMAnkbNO2K8P8iM+KrxLT1qWv9g4yqcqIZr3Pi6vJzblVmnKzs7XsoUAtBSBAmnEtZgaSnsJ58lKRaSpjUtBqNWh3Ozs/q1IzVEzR6jVAx79VPdHnLe0sHBXopYWO9sw6wE9Eh5BgQ+XXnx/AC5gEDTCfGM1/RnaEaj3yHNMd5yUPlCcvHtM3oBlFqXrL0qX8kPyh/86M019CUsQx0CwNGGWdoP3gHSh0K0GONctVh6TFSvVASn3lYeR2RR6o2u21vYY4jmtP4/T2XH+NT"
 }
