@@ -1,17 +1,17 @@
 {
-  "v": "1.0.39",
-  "code": 40,
-  "ver": "1.0.39",
-  "versionName": "1.0.39",
-  "versionCode": 40,
+  "v": "1.0.40",
+  "code": 41,
+  "ver": "1.0.40",
+  "versionName": "1.0.40",
+  "versionCode": 41,
   "apk": "app.apk",
-  "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.39/app.apk",
+  "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.40/app.apk",
   "at": "2026-12-27",
-  "note": "1.0.39：音标卡加常见拼写——20张音标卡每卡1到4个最常见拼写加1个例外，点拼写听例词，点音标听音标本身，点白色例词只读本词；卡片压缩尽量一屏看完。进度金币收藏设置已下语音包保留不重下。",
-  "apk_md5": "12de81971f2a938082f556e413dce019",
-  "apk_sha256": "1ed3cab7edc340a882a1acb2b3ef174fe82da4b57db22247b1881d72534dbf6c",
+  "note": "1.0.40：随身听换句不闪不跳——换句只换文字不整页重绘，分类/列表弹窗不重建，句子区固定高度，英中切换只变透明度；英→中/分类等选中按钮改深绿底白字不再太亮。进度金币收藏设置已下语音包保留不重下。",
+  "apk_md5": "1822c54641212c72371cc1ee6272016a",
+  "apk_sha256": "1b96a23aab67e9d9b411558fd5c1bac808a67918fb1d156dd6938d3acc4a336a",
   "apk_bytes": 10234711,
-  "html_md5": "99760cc5c2076c85fc87d139e7ed5c8b",
+  "html_md5": "9df4e51411f46f8f9f8825605d9b7086",
   "roll": 100,
-  "sig": "jGVfBmMO9AWQ6s2HIJecR9w5pGYt/9eQOWk+4Upsk8XSbpyxO9PJckJBPnJkt0Hvl3XGPeD15Dhe/XW1jgII7UnZhM4c/6BVOoFtrRzQthOix33/bRbwgnnmEMzsiXvMySdopWsGrU8kZgjNZKYc+P3SJybuoDPb4CYomfINjCie/9ZAx4X8Q22+jMZfV1weqF+ln56tXujH11MC5EVs9vQBWIvkPw3dOfImlq1CY7DC1mkc77udmgdhKTibu6xfjzzny+gykpAPU6J7CjBdVC1bd8+PNnfSEVuRB+dWmC0++vHDKjTYJXIJFxTf0PJlhfeOIZNBMoXjGC7GFc5SJhULak+jYcQpdapfhXK6IYVChNhWfBY/11Em/RFIN/x/7x4AZvoZyF4pKKQ0hjIar7WB2lQSH2eQQH2qtIqEGjaFuw58cKuKRqtnYGfbnQlolE9gTlZ8PlN+DeXdnKigB00fPvNJwrcvJdRmP04mLK0zUwevNJwTkdiCE9AcqU9l"
+  "sig": "MbeS6tElTZJr0YAcLYKHuUi3grc7BKnotF105M0jF24p2wIzKl/42zx2G7CBTejWcNvlTecFjk+7Kv4P6qJ3Kgc0z58sKVouO6KtsSZ7q/avCRgk1lB00tzrmYCcPITBRh6Fy+/qGBrcRsz7kdVq9he2ePFPCMf9B0xKmSE7wn08tBFd3KKNkO/Ic6+M50bPa+447UJLS8k6lvXI2Cwao5SHjwTp4thwzbdIN0p+Xg8/++x2uDihJ4cbnHhKHCvtCbbHtBGSii2QaXqZKNPk/LvJ7pzqxKLt9YZpYOJ/hjJQbSdCEK0SE1zpd5ERF/NdfeJIlk/t1bY4fmt3NihcJkVUn5lb2PtzAH+OejG4vF8YgNMpiy00P8ztCRy+qCORNQI4rGjyy4hUb4lfWOjlsM/FbnB1Gr2pzpm4LGAo6D+kyTdGPVKJu8lHZQdGyfUgE9c2KrK1GU7f6b7wPbe2ZYKVlLWC+fe8+SFcX8rojO7L5OULT48q4A30IxG3utMa"
 }
