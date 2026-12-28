@@ -1,17 +1,17 @@
 {
-  "v": "1.0.52",
+  "v": "1.0.53",
   "code": 43,
-  "ver": "1.0.52",
-  "versionName": "1.0.52",
+  "ver": "1.0.53",
+  "versionName": "1.0.53",
   "versionCode": 43,
   "apk": "app.apk",
   "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.46/app.apk",
   "at": "2026-12-28",
-  "note": "1.0.52 安全治理：远程语音清单签名、逐片校验、下载进度不闪、发版密钥门禁；进度金币语音包不动。",
+  "note": "1.0.53 质量修复+划屏优化：备份校验和与恢复撤销、弱网退避续传、点选不闪、主页/我的页跟手划、边缘返回交系统手势；",
   "apk_md5": "30cc9a1f98ace8b78f94bbcb73ab544f",
   "apk_sha256": "5bbcc089df64c54e8db29d62b0efe2e14eb0572c64e82261283dda93ce8b0d34",
   "apk_bytes": 11066199,
-  "html_md5": "c65e03cd67948a2a3ae3db25c827cf52",
+  "html_md5": "76fb9b834170a454ff212d0d736b0adc",
   "roll": 100,
-  "sig": "f/eMSJVO3XS9IXX8W5oCnznKBz6h+BDM5+80VnbEPdK3OEtUXxTlneut5cvFAt0kDlZjUUPUDytBHiA481YdNujBvyGVjQ22EfMgzlhp+30IrwuVJmRfLRgb6kXRjoIemWLAhEH1cdDBGf4mcWaVUvTXb/J3/6P9rGLno8rjvnOd5mpZUgrbmmP4SIosEmdQNCw6k82qAv+siAGdc1CWZuuW7YFWWtZpGCSyvKwKTZZ9feUinM1bYr4Xv3H1bJ1qpuctCOzZbgmzplOobdJ3kctIKLy68YE/rBMDn4mG9khElIZPbfxVyOqycqY5Sk06rxnKemP1MFiQBUYbSrHjiP1RqIkbP+cY4uzgKfBwEDriFZE45c4cOIMEDcmjLSOV0mzs/91Rv4SoZRie0NcJK2CSmlyH/Cqdke1MeCBWjb/UZ8/9p2tBspueFbfJMhiy7QztHnJNHgstHQ1d2yLG8MaESp48Y0h2IrvPzNNksG+uTmRd52gRLh1mHIXMonPi"
+  "sig": "CAfcw1oLl6w9JCIKTdXhS4UYo25VwQUXz960JG3V8qfKre+5/CW2uWK2K9zD03rYvGuUiwvRi9y6+dGeWev8KyH4iMZtMW57jkkBNqCxvPODMVU1quM4jkRYOw4qCwgRIVBDd27dJdTk/3xW6g54XW8NRvgO5smIYzg5lFLnzBRxrgDrFE23WH+TUUc8Cn4bRdh7Qc1PRov9NLSqjJOJagGXIK60EyQsvnqkkcIemRLiLhBiDp3M4D0GlwfAZta5fU1wA7VYIcpm64e1Ca8LEWHdHjX1vo2ilymtHYDulLkhJqAksqeXz2j7NcNNWT19kPipBYRTz1MDkECa9JutgbjiOYvjvtY5VuHQqoB0jAVVA3yZxGarIWLCyvDa7615eCAZ8Y2IwsReOPwdRPlq7ywO6C5EenhKkdV2Lt1+IskBe3hY8E8NT3VY6uq+kXQsFsyG6zNyJ5hZY8kBYL2tvyUejT7ROTndTGogWsel3wPfBFupESLQoFa9Jno4TGI7"
 }
