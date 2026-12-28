@@ -1,17 +1,17 @@
 {
-  "v": "1.0.56",
+  "v": "1.0.57",
   "code": 43,
-  "ver": "1.0.56",
-  "versionName": "1.0.56",
+  "ver": "1.0.57",
+  "versionName": "1.0.57",
   "versionCode": 43,
   "apk": "app.apk",
   "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.46/app.apk",
   "at": "2026-12-28",
-  "note": "11.79 更新：修复发版与更新链路——备用下载通道与主通道同等校验（只认已验签清单 + 校验码 + 官方域名），更新更安全；发版脚本全面加固，版本清单签名校验更严格。保留全部学习进度、金币、考试、打卡、离线包与跟读打分规则，覆盖安装进度不变。",
+  "note": "1.0.57 手势小批优化候选",
   "apk_md5": "30cc9a1f98ace8b78f94bbcb73ab544f",
   "apk_sha256": "5bbcc089df64c54e8db29d62b0efe2e14eb0572c64e82261283dda93ce8b0d34",
   "apk_bytes": 11066199,
-  "html_md5": "15738039d22d17dac1306b620f540604",
+  "html_md5": "83318afeac9272fee440802a72aa5b8b",
   "roll": 100,
-  "sig": "WR6f4jOjtmJ/ho2yI2f1mF8gGYokHKbUGDJYsfS//IAb+ppy53HQzvrXFvzFseacsGszg/FdpWZPrC/gG0EDzqLantOZtXgp/ykHC0x3VBaNweazZhQYmyOEJlwsLZTU1kk3odXB2WaIptwYSRmlLGp7PPbKEVdcYwzrE8hNpqkN2j2VnBIIWHbuXJk/l9ztn+X8fzrGreAkMVW4T5sn4LDKR0qJjxICDqxPSeD12wctHXtxzmBNqSam4phPsHTA+0b48G6XNTCbhzps6yMHXbmIdnps24K4lFxvdteg+q6YHLOo+rjAzudUWwQlhYI4BSmB90zV8cV+Lcfre/9RGkh5OmJvSiqdeTZ7QKSuN+hYHzWHKveK1FFgQwB2xER/6f+rfVsBub+WhgpsC1msNfxZ5wHN0dHKfsVVjoN9+GD1J6agrmdI4RbyQOeh0sZH2T1Ve8/kjjJJgcxwT19ERM/ALaNFHXOxE/K1/zfWVOU+I+YLan6zoNXKO3BFrYsf"
+  "sig": "iMu0rFyo+h+xO4oWrmWBuEzDlkY/bwu8SHE8uUf1e1RFuXKUDOOn3VkDXjYJvuZOYyH51THLca0SQHAjSeiQ6POn/J4T0kEBjrMbn2ROO2dyEOoqcWuVojihAgbFUEikYTskL+EvWckZ07rzsgwHrQlofp1evmDB86xewIAYmvLFOPDqT7/155OcBhamHVZ849wWy8sxp4zEOPal2DUcoQIZ9kmkvGbMNvYUEWRhUEuHGiypIxzyjSe+JMGYrDsmdPhmQhfhKhp2vDx7kGzzm7NgYmX9lX6CFvNn42dBDJL1X+5UtJtob3iQ5jzUgyVVyOd6kAugPNJPuQiqfYpPPEiyZFiPr9z9pDlhuZ5lEN0lcH2LIt4RTBdJeYSb7ux/29Rw8TDrzGcI2jZS3+/OSTDh52wjFK8WDG2O8fSq9wrFoVbSqJ09jey3nUij6TYvwx9XVexd14IABW1miXikfbo7iqtIiGsO7QUT4KyhSZTyhZmrft/04tRL7xKD16rV"
 }
