@@ -1,17 +1,17 @@
 {
-  "v": "1.0.54",
+  "v": "1.0.55",
   "code": 43,
-  "ver": "1.0.54",
-  "versionName": "1.0.54",
+  "ver": "1.0.55",
+  "versionName": "1.0.55",
   "versionCode": 43,
   "apk": "app.apk",
   "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.46/app.apk",
   "at": "2026-12-28",
-  "note": "1.0.54 今日页整页划切卡+划屏淡入淡出（候选未发布）",
+  "note": "1.0.55 划屏只淡不移+子页右划返回（候选未发布）",
   "apk_md5": "30cc9a1f98ace8b78f94bbcb73ab544f",
   "apk_sha256": "5bbcc089df64c54e8db29d62b0efe2e14eb0572c64e82261283dda93ce8b0d34",
   "apk_bytes": 11066199,
-  "html_md5": "b6de8e2acaad74962b888be6357e11fc",
+  "html_md5": "41c22fa27d374295481fcf385d314914",
   "roll": 100,
-  "sig": "vZu+Gu/jfrp6F083ti0rs7ENbUtcqopPXNF5bnrz/IrJZ5TlvMSHo4tBZ/mhuR6iM1QJ6AouaAwIfDm+wbtJ5u6Uacrb6W6SUWqnwPU2rjgwDKvz+p9VvePm36e50GbynGpoE+9QRtZTvLCyt4QLweZ9xr6GLLArC69bs6OtjCgswJApJkEiz2EtNXyMQtYgMie6+x/+mqrk03MFw6AZaVIJJok/Vh7eU5ZEpTgxSKfhuGJfPq49qrRcYBevPahEsGR65WMDCdJBX815Q+LOG8nbaPTj2LR9NMXVao8quUJK+Ei42CNRffmKKkr9YB8+HajhmThloSIFylZbCMeJkVitWgl97bCzXFhQQuBwaGEpObDVnonZZMk4gxCmHezuuNEez2iPBODU8MJ2se/nsQlqDyEUV0WKexVWx8eeNBl6aLTk/avD96F8sJT1czZetsFjugjRnahFL7ZyNZolpV+3oQdc2XoqytMaTXhD41r6BALJr6AYeS1m5uzCgSsZ"
+  "sig": "d/i0QPIBR+OEqjXBgshLtHdUkRA1ZXnqVyqLKFgbr2pjwkKZwQO1ipwPQ9LByvOV9eXbDLzXvIGfYtC4S2/sSIuTK6GUl65fL5M8VMVEkIk39qFUm1FiC1rz/WQqEjc3W89mp0h9u64NgLpteaaeYrhnpMsUl457E8Bp9cJATJXDCJB1HAajcijbzmUlKX+SnXyq8CXZcDoRzgjVekmDIOrjh3ygMHjIis19lbNf8xP4rhq1ykTcXVleW+Y1wuoyln3dkst6Ad03W44oVCQLw8wYDzfE6C5FvbEZjH8S/4p81N3ciHSE6RKuRmBY9PDckFiMguDyNZZf6sgeYCh0y3noHHH5nT3wEuJi8tnczWzYLfOzEp7pixP18stQoevYLpWm2CCtQi2Q1L3RK861GOUl+XQh/ruSZLvk2PHOV66tHtx4QgkLO6dTLN3C5cWBTGLyW+UBehCHGJAe295fhWFxwID9KzisEXrL57LWXtLzErMfImX6hqRvVBgtQ+Yz"
 }
