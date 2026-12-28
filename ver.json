@@ -1,17 +1,17 @@
 {
-  "v": "1.0.51",
+  "v": "1.0.52",
   "code": 43,
-  "ver": "1.0.51",
-  "versionName": "1.0.51",
+  "ver": "1.0.52",
+  "versionName": "1.0.52",
   "versionCode": 43,
   "apk": "app.apk",
   "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.46/app.apk",
-  "at": "2026-12-27",
-  "note": "1.0.51 随身听暂停键改深绿协调色",
+  "at": "2026-12-28",
+  "note": "1.0.52 安全治理：远程语音清单签名、逐片校验、下载进度不闪、发版密钥门禁；进度金币语音包不动。",
   "apk_md5": "30cc9a1f98ace8b78f94bbcb73ab544f",
   "apk_sha256": "5bbcc089df64c54e8db29d62b0efe2e14eb0572c64e82261283dda93ce8b0d34",
   "apk_bytes": 11066199,
-  "html_md5": "de6d2f747ebb0f0ead204524594d8a79",
+  "html_md5": "c65e03cd67948a2a3ae3db25c827cf52",
   "roll": 100,
-  "sig": "DuUf0MYKN7FoQMwYWz7yyluqXdirZuqcvEPQ5gt3StY1EgyGmPmmbtmf/0Eiv7hIoHLaH/wZ2sxaoT+tNlVNcbwTgmiXwmuhIpvPPIZJ8t0Pzp5xBz+ebp4vdZAZzw6KOmnu8ZKkB4reZgpUiB5qrPLboXDGstLiFivT2O+8lgPVvhXF8kjGaTX6Gl+IqmHtikHswWZ2kCy2iPyHQi4aF0cSl9FHzXy+VETpxH06O13ItTsxBy40WvfQt1rbLifOxiRDHTsp5XIwuV00p4pp1YgOOUPQNjwO6iBPCjimF1y1RzKqYrBzMmK6W4F293Bml6G99wl1I5O5puZGHZfDNLQ0CaVqjk7YE5FZLfDxUXjyZSYXFtkC3DAhNJtaNhKTnqe96MUeoWYexlqrni9XojmcBb9SB/rhfcpxEU3S7LX8RY2q3kInbVgJCKnodX5C6EFNV5F5zEaUuLt+F0ueCR7/ZMq3L8jTatwoX368v5IQWAouuiNoUj62pjYGYrzJ"
+  "sig": "f/eMSJVO3XS9IXX8W5oCnznKBz6h+BDM5+80VnbEPdK3OEtUXxTlneut5cvFAt0kDlZjUUPUDytBHiA481YdNujBvyGVjQ22EfMgzlhp+30IrwuVJmRfLRgb6kXRjoIemWLAhEH1cdDBGf4mcWaVUvTXb/J3/6P9rGLno8rjvnOd5mpZUgrbmmP4SIosEmdQNCw6k82qAv+siAGdc1CWZuuW7YFWWtZpGCSyvKwKTZZ9feUinM1bYr4Xv3H1bJ1qpuctCOzZbgmzplOobdJ3kctIKLy68YE/rBMDn4mG9khElIZPbfxVyOqycqY5Sk06rxnKemP1MFiQBUYbSrHjiP1RqIkbP+cY4uzgKfBwEDriFZE45c4cOIMEDcmjLSOV0mzs/91Rv4SoZRie0NcJK2CSmlyH/Cqdke1MeCBWjb/UZ8/9p2tBspueFbfJMhiy7QztHnJNHgstHQ1d2yLG8MaESp48Y0h2IrvPzNNksG+uTmRd52gRLh1mHIXMonPi"
 }
