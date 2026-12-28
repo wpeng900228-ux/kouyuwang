@@ -1,17 +1,17 @@
 {
-  "v": "1.0.53",
+  "v": "1.0.54",
   "code": 43,
-  "ver": "1.0.53",
-  "versionName": "1.0.53",
+  "ver": "1.0.54",
+  "versionName": "1.0.54",
   "versionCode": 43,
   "apk": "app.apk",
   "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.46/app.apk",
   "at": "2026-12-28",
-  "note": "1.0.53 质量修复+划屏优化：备份校验和与恢复撤销、弱网退避续传、点选不闪、主页/我的页跟手划、边缘返回交系统手势；",
+  "note": "1.0.54 今日页整页划切卡+划屏淡入淡出（候选未发布）",
   "apk_md5": "30cc9a1f98ace8b78f94bbcb73ab544f",
   "apk_sha256": "5bbcc089df64c54e8db29d62b0efe2e14eb0572c64e82261283dda93ce8b0d34",
   "apk_bytes": 11066199,
-  "html_md5": "76fb9b834170a454ff212d0d736b0adc",
+  "html_md5": "b6de8e2acaad74962b888be6357e11fc",
   "roll": 100,
-  "sig": "CAfcw1oLl6w9JCIKTdXhS4UYo25VwQUXz960JG3V8qfKre+5/CW2uWK2K9zD03rYvGuUiwvRi9y6+dGeWev8KyH4iMZtMW57jkkBNqCxvPODMVU1quM4jkRYOw4qCwgRIVBDd27dJdTk/3xW6g54XW8NRvgO5smIYzg5lFLnzBRxrgDrFE23WH+TUUc8Cn4bRdh7Qc1PRov9NLSqjJOJagGXIK60EyQsvnqkkcIemRLiLhBiDp3M4D0GlwfAZta5fU1wA7VYIcpm64e1Ca8LEWHdHjX1vo2ilymtHYDulLkhJqAksqeXz2j7NcNNWT19kPipBYRTz1MDkECa9JutgbjiOYvjvtY5VuHQqoB0jAVVA3yZxGarIWLCyvDa7615eCAZ8Y2IwsReOPwdRPlq7ywO6C5EenhKkdV2Lt1+IskBe3hY8E8NT3VY6uq+kXQsFsyG6zNyJ5hZY8kBYL2tvyUejT7ROTndTGogWsel3wPfBFupESLQoFa9Jno4TGI7"
+  "sig": "vZu+Gu/jfrp6F083ti0rs7ENbUtcqopPXNF5bnrz/IrJZ5TlvMSHo4tBZ/mhuR6iM1QJ6AouaAwIfDm+wbtJ5u6Uacrb6W6SUWqnwPU2rjgwDKvz+p9VvePm36e50GbynGpoE+9QRtZTvLCyt4QLweZ9xr6GLLArC69bs6OtjCgswJApJkEiz2EtNXyMQtYgMie6+x/+mqrk03MFw6AZaVIJJok/Vh7eU5ZEpTgxSKfhuGJfPq49qrRcYBevPahEsGR65WMDCdJBX815Q+LOG8nbaPTj2LR9NMXVao8quUJK+Ei42CNRffmKKkr9YB8+HajhmThloSIFylZbCMeJkVitWgl97bCzXFhQQuBwaGEpObDVnonZZMk4gxCmHezuuNEez2iPBODU8MJ2se/nsQlqDyEUV0WKexVWx8eeNBl6aLTk/avD96F8sJT1czZetsFjugjRnahFL7ZyNZolpV+3oQdc2XoqytMaTXhD41r6BALJr6AYeS1m5uzCgSsZ"
 }
