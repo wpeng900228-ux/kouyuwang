@@ -2188,7 +2188,7 @@ const DEFAULTS = {
   identityLevels: {},        // 三身份已提示等级（成长值现算，只记升级提示）
   chWrong: [],               // 闯关错题队列（待巩固）
   /* 11.81：新用户默认英音（加纳场景）；老用户已保存的 en-US 在 loadState 合并时保留，不被默认值覆盖 */
-  settings: { ttsMode: 'auto', voice: 'en-GB', rate: 1, slowRate: 0.65, clarity: 'clear', cnOn: false, showPhon: true, autoPlay: true, gap: 1500, repeat: 2, order: 'en-cn', scope: 'cat', listenCats: [], theme: 'auto', fs: 'n', remind: '', wifiOnly: true, cloudOn: false, cloudUrl: '', cloudUser: '', netText: true, netNotice: false, autoBk: true, shuffle: false, rpHint: 2, acc: 'us', accN: 0 }
+  settings: { ttsMode: 'auto', voice: 'en-GB', rate: 1, slowRate: 0.65, clarity: 'clear', cnOn: false, showPhon: true, autoPlay: true, gap: 1500, repeat: 2, order: 'en-cn', scope: 'cat', listenCats: [], theme: 'auto', fs: 'n', remind: '', wifiOnly: true, cloudOn: false, cloudUrl: '', cloudUser: '', netText: true, netNotice: false, autoBk: true, shuffle: false, testUnlockAll: false, rpHint: 2, acc: 'us', accN: 0 }
 };
 /* 校验用的类型表：缺字段就补、类型不对就重置，不靠各处 if 兜底 */
 const STATE_ARR = ['fav', 'favW', 'wrong', 'custom', 'pqWrong', 'drillWrong', 'guideDone', 'chWrong', 'coinPend'];
@@ -2523,7 +2523,7 @@ function sanitizeSettings(iset0) {
   pickEnum('fs', ['n', 'l', 'xl']);
   pickEnum('remind', ['', '19:00', '20:00', '21:00', '22:00']);
   pickEnum('acc', ['local', 'us']);
-  ['cnOn', 'showPhon', 'autoPlay', 'wifiOnly', 'cloudOn', 'netText', 'netNotice', 'autoBk', 'shuffle'].forEach(pickBool);
+  ['cnOn', 'showPhon', 'autoPlay', 'wifiOnly', 'cloudOn', 'netText', 'netNotice', 'autoBk', 'shuffle', 'testUnlockAll'].forEach(pickBool);
   if (typeof iset.gap === 'number' && isFinite(iset.gap)) set.gap = Math.max(0, Math.min(10000, Math.round(iset.gap)));
   else if (iset.gap !== undefined) fixed++;
   if (typeof iset.repeat === 'number' && isFinite(iset.repeat)) set.repeat = Math.max(1, Math.min(10, Math.round(iset.repeat)));
@@ -3769,6 +3769,10 @@ function chSubIndex(id, subId) {
    (examFinish 写入)。课内小测成绩只记 learnScore，永不解锁。
    历史旧 done 无 gate 视为已过关，避免老用户被锁回去。 */
 const LESSON_PASS = 80;
+/* 测试解锁开关（王朋 2026-12-30 要求）：只为测试时进后面课程。
+   打开后全部课/单元测/阶段考可进；不写进度、不伪造通过、不动金币与考试记录；
+   关掉即恢复 >=80 解锁硬规则，原进度原样保留。状态存 S.settings 持久化。 */
+function testUnlockOn() { try { return !!(S.settings && S.settings.testUnlockAll); } catch (e) { return false; } }
 function lessonPassed(subId) {
   const d = S.done && S.done[subId];
   if (d && !d.gate) return true; /* 历史进度迁移 */
@@ -3789,6 +3793,7 @@ function lessonUnlockState(id, subId) {
   const arr = chSubs(id);
   const idx = arr.findIndex(x => x.sub.id === subId);
   if (idx < 0) return { unlocked: true, idx: -1, cur: null }; /* 自定义课等非主线不锁 */
+  if (testUnlockOn()) return { unlocked: true, idx, cur: null, testUnlock: true };
   if (S.done && S.done[subId]) return { unlocked: true, idx, cur: null, review: true };
   const p = curProgress(id);
   const curIdx = p.cur ? p.i - 1 : arr.length;
@@ -12149,6 +12154,8 @@ function viewMe() {
       <button class="btn sm ${S.settings.cnOn ? 'ghost' : 'soft'}" data-act="toggleCn">${S.settings.cnOn ? '显示中文' : '先藏中文'}</button></div>
     <div class="item"><div class="it"><b>显示音标</b><span>每句都带国际音标</span></div>
       <button class="btn sm ${S.settings.showPhon ? 'soft' : 'ghost'}" data-act="togglePhon">${S.settings.showPhon ? '开' : '关'}</button></div>
+    <div class="item"><div class="it"><b>🔓 测试解锁全部课程</b><span>只为测试：打开后三身份全部课、单元测、期中期末都能进，不改真实进度和金币；关掉恢复考过 80 分才解锁</span></div>
+      <button class="btn sm ${S.settings.testUnlockAll ? 'soft' : 'ghost'}" data-act="toggleTestUnlock" aria-pressed="${S.settings.testUnlockAll ? 'true' : 'false'}">${S.settings.testUnlockAll ? '开' : '关'}</button></div>
     <div class="item theme-item"><div class="it"><b>外观</b><span>浅色不刺眼、深色省电；跟随系统会随手机深浅实时切换</span></div>
       <div class="seg theme-seg" role="group" aria-label="外观模式">
         <button type="button" class="${themeGet() === 'light' ? 'on' : ''}" data-act="setTheme" data-t="light" aria-pressed="${themeGet() === 'light' ? 'true' : 'false'}">浅色</button>
@@ -26305,6 +26312,7 @@ document.addEventListener('click', e => {
     case 'cycleFs': { const fs = ['n', 'l', 'xl']; const i = fs.indexOf(S.settings.fs || 'n'); S.settings.fs = fs[(i + 1) % fs.length]; save(); ppKeepTop(el, () => { applyLook(); ppSetBtn(el, S.settings.fs === 'l' ? '大' : S.settings.fs === 'xl' ? '特大' : '标准'); }); toast(S.settings.fs === 'l' ? '字大小：大' : S.settings.fs === 'xl' ? '字大小：特大' : '字大小：标准'); break; }
     case 'cycleRemind': { const rs = ['', '19:00', '20:00', '21:00', '22:00']; const i = rs.indexOf(S.settings.remind || ''); S.settings.remind = rs[(i + 1) % rs.length]; save(); ppSetBtn(el, S.settings.remind || '关'); toast(S.settings.remind ? '每天 ' + S.settings.remind + ' 后打开 App 会弹横幅提醒（今日已学 ' + goalTodayN() + '/' + S.goal + ' 句）' : '提醒已关', 3600); break; }
     case 'toggleCn': S.settings.cnOn = !S.settings.cnOn; save(); ppSetBtn(el, S.settings.cnOn ? '显示中文' : '先藏中文', 'btn sm ' + (S.settings.cnOn ? 'ghost' : 'soft')); break;
+    case 'toggleTestUnlock': S.settings.testUnlockAll = !S.settings.testUnlockAll; save(); ppSetBtn(el, S.settings.testUnlockAll ? '开' : '关', 'btn sm ' + (S.settings.testUnlockAll ? 'soft' : 'ghost')); el.setAttribute('aria-pressed', S.settings.testUnlockAll ? 'true' : 'false'); toast(S.settings.testUnlockAll ? '测试解锁已开：全部课都能进了' : '测试解锁已关：恢复考过 80 分才解锁'); break;
     case 'togglePhon': S.settings.showPhon = !S.settings.showPhon; save(); ppSetBtn(el, S.settings.showPhon ? '开' : '关', 'btn sm ' + (S.settings.showPhon ? 'soft' : 'ghost')); break;
     case 'cycleGoal': { const gs = [5, 8, 12, 20]; const i = gs.indexOf(S.goal); S.goal = gs[(i + 1) % gs.length]; save(); ppSetBtn(el, S.goal + ' 句'); ppSetDesc(el, '按句数算 · 今日已学 ' + goalTodayN() + ' / ' + S.goal + ' 句' + (goalTodayN() >= (S.goal || 8) ? ' · 已达标 ✓' : '')); toast('每日目标 ' + S.goal + ' 句 · 今日已学 ' + goalTodayN() + ' 句'); break; }
     case 'trimRestore': {
@@ -27912,7 +27920,7 @@ function examStart(type, id) {
        就能跳课考试拿过关凭证。已过关可重考；未过必须已学完且是当前解锁课。 */
     const hitSub = ALL_SUBS.find(x => x.sub.id === id);
     if (!hitSub) { toast('找不到这一课'); return; }
-    if (!subExamOK(id)) {
+    if (!subExamOK(id) && !testUnlockOn()) {
       let unlocked = true;
       try {
         if (typeof lessonUnlockState === 'function') {
@@ -27923,13 +27931,13 @@ function examStart(type, id) {
       if (!(S.done && S.done[id])) { toast('先把这一课学完，再来考课末考试', 2800); return; }
     }
   }
-  if (type === 'unit' && !unitExamOK(id)) {
+  if (type === 'unit' && !unitExamOK(id) && !testUnlockOn()) {
     const lv = (DATA.levels || []).find(x => x.id === id);
     const subs = lv ? (lv.subs || []).filter(x => (x.sentences || []).length || x.type === 'phon') : [];
     if (!subs.length || !subs.every(x => subExamOK(x.id))) { toast('把这一册的小节考都过 80 分，再来考单元测', 2800); return; }
   }
-  if (type === 'mid' && !midAvailable()) { toast('期中考试要 ' + midRangeText() + ' 单元测全过 80 分', 2800); return; }
-  if (type === 'final' && !finalAvailable()) { toast('期末考试要全册单元测全过 80 分（含新册）', 2800); return; }
+  if (type === 'mid' && !testUnlockOn() && !midAvailable()) { toast('期中考试要 ' + midRangeText() + ' 单元测全过 80 分', 2800); return; }
+  if (type === 'final' && !testUnlockOn() && !finalAvailable()) { toast('期末考试要全册单元测全过 80 分（含新册）', 2800); return; }
   const key = examKeyFor(type, id);
   const rec = examRecFor(type, id) || {};
   const round = (rec.rounds || 0) + 1;
@@ -28418,6 +28426,7 @@ function unitExamOK(lvId) {
   return !!(rec && rec.pass && (+rec.best || 0) >= EXAM.PASS);
 }
 function unitUnlocked(lvId) {
+  if (testUnlockOn()) return true;
   const idx = (DATA.levels || []).findIndex(x => x.id === lvId);
   if (idx <= 0) return true;                       /* 第一级永远开着 */
   const prevId = DATA.levels[idx - 1].id;
@@ -28441,6 +28450,7 @@ function midRangeText() {
   return a.id === b.id ? levelCode(a) : (levelCode(a) + '–' + levelCode(b));
 }
 function midAvailable() {
+  if (testUnlockOn()) return true;
   /* P0 修复：经典考试中心只认经典进度（前半册单元测全过 >=80）。
      以前先查闯关档案 chExamReady().ok，闯关下线后 cleared 对新进度
      永不更新，期中/期末对新用户是死门；下面的经典判断永远走不到。
@@ -28451,6 +28461,7 @@ function midAvailable() {
   return ids.length > 0 && ids.every(id => unitExamOK(id));
 }
 function finalAvailable() {
+  if (testUnlockOn()) return true;
   const rec = examRecFor('final', '');
   if (rec && rec.pass && (+rec.best || 0) >= EXAM.FINAL_PASS) return true;
   const ids = (DATA.levels || []).map(l => l.id);
@@ -28522,6 +28533,7 @@ function viewExam(h) {
   {
     const pendingUnits = (DATA.levels || []).filter(lv => {
       const allS = (lv.subs || []).filter(x => (x.sentences || []).length || x.type === 'phon');
+      if (testUnlockOn()) return allS.length > 0; /* 测试解锁：全部单元测可进 */
       return allS.length && allS.every(x => subExamOK(x.id)) && !unitExamOK(lv.id);
     });
     const curLvObj = curLv ? (DATA.levels || []).find(x => x.id === curLv) : null;
@@ -28531,7 +28543,7 @@ function viewExam(h) {
       pendingUnits.forEach(lv => {
         const rec = examRec('unit:' + lv.id);
         html += `<div class="row" style="padding:9px 0;border-bottom:1px dashed var(--line)">
-          <div style="flex:1"><b>${levelCode(lv)} ${esc(lv.name)}</b><div class="small muted">小节考已全过${rec ? ' · 上次 ' + rec.last + ' 分（听力 ' + rec.listen + '）' : ''}</div></div>
+          <div style="flex:1"><b>${levelCode(lv)} ${esc(lv.name)}</b><div class="small muted">${testUnlockOn() ? '测试解锁可考' : '小节考已全过'}${rec ? ' · 上次 ' + rec.last + ' 分（听力 ' + rec.listen + '）' : ''}</div></div>
           <button class="btn sm primary" data-act="examStart" data-t="unit" data-id="${lv.id}">${rec ? '再考单元测' : '开始单元测'}</button>
         </div>`;
       });
@@ -34135,7 +34147,7 @@ function viewTodayV2() {
     for (let k = i; k < Math.min(tot, i + 2); k++) {
       const x = q.arr[k];
       const done = !!(S.done && S.done[x.sub.id]);
-      next.push(v2NodeRow(x, k + 1, lessonPassed(x.sub.id) ? 'done' : 'locked'));
+      next.push(v2NodeRow(x, k + 1, lessonPassed(x.sub.id) ? 'done' : (testUnlockOn() ? 'todo' : 'locked')));
     }
   }
   const homeCard = Math.max(0, Math.min(2, window.__homeCard || 0));
