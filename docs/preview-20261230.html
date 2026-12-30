@@ -4919,39 +4919,6 @@ function gramFor(text) {
   if (/\b(am|is|are)\b/i.test(t)) return pick(/be 动词/);
   return null;   /* 匹配不上就别硬推一课，以前默认推 be 动词导致 See you later. 挂着第 1 课 */
 }
-function remindDue() {
-  const t = S.settings.remind || '';
-  if (!t) return 0;
-  const now = new Date();
-  const hm = String(now.getHours()).padStart(2, '0') + ':' + String(now.getMinutes()).padStart(2, '0');
-  if (hm < t) return 0;
-  const left = Math.max(0, (S.goal || 8) - (S.todayS.list || []).length);
-  return left;
-}
-function goalRow(label, cur, goal, go) {
-  const done = cur >= goal;
-  const pct = Math.min(100, Math.round(cur / goal * 100));
-  return `<div class="grow${done ? ' done' : ''}"${go ? ` data-go="${go}"` : ''} style="min-height:34px;align-items:center">
-    <span class="gn">${done ? '✓' : ''}${label}</span>
-    <span class="gb"><i style="width:${pct}%"></i></span>
-    <span class="gv">${Math.min(cur, goal)}/${goal}</span></div>`;
-}
-function goalRows(t) {
-  const nl = (S.todayS && S.todayS.date === t) ? (S.todayS.list || []).length : 0;
-  const rv = dailyN('rev'), sh = dailyN('sh');
-  const cell = (label, cur, goal, go) => {
-    const done = cur >= goal;
-    return `<div class="gtile${done ? ' done' : ''}" data-go="${go}">
-      <b>${done ? '✓' : Math.min(cur, goal)}<i>/${goal}</i></b>
-      <span>${label}</span>
-    </div>`;
-  };
-  return `<div class="goal3">
-    ${cell('新学', nl, 5, '#/path')}
-    ${cell('复习', rv, 20, '#/review')}
-    ${cell('跟读', sh, 3, '#/bank')}
-  </div>`;
-}
 function viewHome() {
   const t = today();
   if (S.daily.date !== t) S.daily = { date: t, n: 0 };
@@ -4959,16 +4926,10 @@ function viewHome() {
   return viewHomeCh(t);
 }
 
-/* 首页尾部（打卡提醒 + 快捷入口 + 离线包提示 + 复习预取） */
+/* 首页尾部（快捷入口 + 离线包提示 + 复习预取） */
 let TOOL_OPEN = false;
 function homeTail(nx, opt) {
-  return `  ${remindDue() ? `<div class="card tight mt12" style="background:var(--accent-l);border:1px solid rgba(233,148,44,.35)">
-    <div class="row"><span style="font-size:18px">⏰</span><div style="flex:1">
-      <b style="font-size:14px">到点了：今天还差 ${remindDue()} 句</b>
-      <div class="small muted">你设的 ${esc(S.settings.remind)} 提醒 · 练 3 分钟就够</div>
-    </div>${nx && nx.sub ? `<button class="btn sm accent" data-act="start" data-sub="${nx.sub.id}">练</button>` : `<button class="btn sm accent" data-go="#/review">练</button>`}</div>
-  </div>` : ''}
-  ${(() => {
+  return `  ${(() => {
     const cards = [
       { go: '#/review', i: '🔁', n: '复习', s: (function () {
           const pl = dayPlan().revN || 0, dn = dailyN('rev');
@@ -12120,7 +12081,7 @@ function viewMe() {
   <div class="me-swipe-body ${swipeCls}">
   <div class="card tight warn-card me-card ${ME_TAB === 'settings' ? 'on' : ''}" data-me-group="settings">
     <div class="row"><b style="font-size:15px">🔧 没声音？点这里排查</b><span class="spacer"></span>
-      <span class="small muted">今日 ${goalTodayN()} / ${esc(S.goal)} 句</span></div>
+</div>
     <div class="row mt8" style="gap:8px;flex-wrap:wrap">
       <button class="btn sm primary" data-act="soundTest" style="flex:1;min-height:44px">三连检</button>
       <button class="btn sm soft" data-act="testVoice" style="flex:1;min-height:44px">🔈 试一下声音</button>
@@ -12144,10 +12105,6 @@ function viewMe() {
   <div class="card me-card ${ME_TAB === 'settings' ? 'on' : ''}" data-me-group="settings">
     <div class="h3">📚 学习</div>
     <div class="item" data-go="#/prof"><div class="it"><b>🎽 学习身份</b><span>${pmeta(CURP).icon} ${pmeta(CURP).name} · 点这里换教材，进度各自存</span></div></div>
-    <div class="item"><div class="it"><b>每日目标</b><span>按句数算 · 今日已学 ${goalTodayN()} / ${esc(S.goal)} 句${goalTodayN() >= (S.goal || 8) ? ' · 已达标 ✓' : ''}</span></div>
-      <button class="btn sm ghost" data-act="cycleGoal">${esc(S.goal)} 句</button></div>
-    <div class="item"><div class="it"><b>每天提醒</b><span>到点后打开 App 会弹横幅（不是系统通知）；今日已学 ${goalTodayN()} / ${esc(S.goal)} 句</span></div>
-      <button class="btn sm ghost" data-act="cycleRemind">${esc(S.settings.remind || '关')}</button></div>
     <div class="item"><div class="it"><b>进句自动朗读</b><span>关掉就自己点才读，适合旁边有人时刷</span></div>
       <button class="btn sm ${S.settings.autoPlay ? 'soft' : 'ghost'}" data-act="toggleAutoPlay">${S.settings.autoPlay ? '开' : '关'}</button></div>
     <div class="item"><div class="it"><b>句卡先藏中文</b><span>先听英文再揭翻译，逼耳朵工作</span></div>
@@ -17624,33 +17581,8 @@ function speakFailGuide() {
       ppBarBtn('ppBarClose', '关闭', false) + '</div>', 15000);
   } catch (e) { errLog('14-packs:speakFailGuide', e && e.message); }
 }
-/* 每日目标/提醒真生效：目标按今日已学句数计数（todayS），到提醒时间且没达标，
-   打开 App 时弹横幅（不是系统通知，设置页文案已如实写）。每天最多弹一次。 */
-function goalTodayN() {
-  try { return (S.todayS && S.todayS.date === today() && Array.isArray(S.todayS.list)) ? S.todayS.list.length : 0; }
-  catch (e) { return 0; }
-}
-function remindCheck() {
-  try {
-    const t = (S.settings && S.settings.remind) || '';
-    if (!t) return;
-    const now = new Date();
-    const hm = String(now.getHours()).padStart(2, '0') + ':' + String(now.getMinutes()).padStart(2, '0');
-    if (hm < t) return;
-    const left = Math.max(0, (S.goal || 8) - goalTodayN());
-    if (!left) return;
-    if (safeGet('pp2.remindShown') === today()) return;
-    safeSet('pp2.remindShown', today());
-    ppBar('<b>⏰ 到点了：今天还差 ' + left + ' 句</b><br>' +
-      '<span style="opacity:.88">你设的 ' + esc(t) + ' 提醒 · 今日已学 ' + goalTodayN() + '/' + (S.goal || 8) + ' 句，练 3 分钟就够。</span>' +
-      '<div class="row" style="gap:8px;margin-top:10px">' +
-      ppBarBtn('ppBarGo', '去练 ›', true) +
-      ppBarBtn('ppBarClose', '知道了', false) + '</div>', 20000);
-  } catch (e) { errLog('14-packs:remindCheck', e && e.message); }
-}
 try { packMetaMigrate(); } catch (e) { errLog('14-packs:bootMetaMigrate', e && e.message); }
-setTimeout(function () { firstDayGuide(); remindCheck(); }, 1600);
-setInterval(remindCheck, 60000);
+setTimeout(function () { firstDayGuide(); }, 1600);
 /* ================= 学习流程 ================= */
 let L = null; // 当前学习会话
 function startSub(subId) {
@@ -24255,7 +24187,7 @@ function renderFallbackHtml(e) {
 let PP_ANCHOR = null;
 let PP_ANCHOR_SEQ = 0;
 /* 本意就是回顶/换内容的动作不保位：meTab 切组、pvUS/pvGB 切口音后代码显式 scrollTo(0,0) */
-const PP_ANCHOR_SKIP = { meTab: 1, pvUS: 1, pvGB: 1, cycleFs: 1, setTheme: 1, cycleTheme: 1, cycleGoal: 1, cycleRemind: 1, toggleAutoPlay: 1, toggleCn: 1, togglePhon: 1, cycleVoice: 1, cycleTts: 1, tgWifi: 1, tgNetText: 1, cycleRate: 1, setSlow: 1, cycleClarity: 1, tgAutoBk: 1, tgCloud: 1, packHd: 1 };
+const PP_ANCHOR_SKIP = { meTab: 1, pvUS: 1, pvGB: 1, cycleFs: 1, setTheme: 1, cycleTheme: 1, toggleAutoPlay: 1, toggleCn: 1, togglePhon: 1, cycleVoice: 1, cycleTts: 1, tgWifi: 1, tgNetText: 1, cycleRate: 1, setSlow: 1, cycleClarity: 1, tgAutoBk: 1, tgCloud: 1, packHd: 1 };
 function ppAnchorSig(el) {
   try {
     const parts = [el.tagName || ''];
@@ -26310,11 +26242,9 @@ document.addEventListener('click', e => {
     case 'cycleTheme': { const ts = ['light', 'dark', 'auto']; const i = ts.indexOf(themeGet()); const t = themeSet(ts[(i + 1) % ts.length]); save(); ppKeepTop(el, () => { applyLook(); ppThemePaint(); if (typeof themeSync === 'function') themeSync(true); }); toast(t === 'dark' ? '深色模式' : t === 'auto' ? '跟随系统深浅' : '浅色模式'); break; }
     case 'pronNoteDone': S.mig = S.mig || {}; S.mig.pronNote = 1; save(); try { const c = el.closest('.card'); if (c) c.remove(); else render(); } catch (e) { render(); } break;
     case 'cycleFs': { const fs = ['n', 'l', 'xl']; const i = fs.indexOf(S.settings.fs || 'n'); S.settings.fs = fs[(i + 1) % fs.length]; save(); ppKeepTop(el, () => { applyLook(); ppSetBtn(el, S.settings.fs === 'l' ? '大' : S.settings.fs === 'xl' ? '特大' : '标准'); }); toast(S.settings.fs === 'l' ? '字大小：大' : S.settings.fs === 'xl' ? '字大小：特大' : '字大小：标准'); break; }
-    case 'cycleRemind': { const rs = ['', '19:00', '20:00', '21:00', '22:00']; const i = rs.indexOf(S.settings.remind || ''); S.settings.remind = rs[(i + 1) % rs.length]; save(); ppSetBtn(el, S.settings.remind || '关'); toast(S.settings.remind ? '每天 ' + S.settings.remind + ' 后打开 App 会弹横幅提醒（今日已学 ' + goalTodayN() + '/' + S.goal + ' 句）' : '提醒已关', 3600); break; }
     case 'toggleCn': S.settings.cnOn = !S.settings.cnOn; save(); ppSetBtn(el, S.settings.cnOn ? '显示中文' : '先藏中文', 'btn sm ' + (S.settings.cnOn ? 'ghost' : 'soft')); break;
     case 'toggleTestUnlock': S.settings.testUnlockAll = !S.settings.testUnlockAll; save(); ppSetBtn(el, S.settings.testUnlockAll ? '开' : '关', 'btn sm ' + (S.settings.testUnlockAll ? 'soft' : 'ghost')); el.setAttribute('aria-pressed', S.settings.testUnlockAll ? 'true' : 'false'); toast(S.settings.testUnlockAll ? '测试解锁已开：全部课都能进了' : '测试解锁已关：恢复考过 80 分才解锁'); break;
     case 'togglePhon': S.settings.showPhon = !S.settings.showPhon; save(); ppSetBtn(el, S.settings.showPhon ? '开' : '关', 'btn sm ' + (S.settings.showPhon ? 'soft' : 'ghost')); break;
-    case 'cycleGoal': { const gs = [5, 8, 12, 20]; const i = gs.indexOf(S.goal); S.goal = gs[(i + 1) % gs.length]; save(); ppSetBtn(el, S.goal + ' 句'); ppSetDesc(el, '按句数算 · 今日已学 ' + goalTodayN() + ' / ' + S.goal + ' 句' + (goalTodayN() >= (S.goal || 8) ? ' · 已达标 ✓' : '')); toast('每日目标 ' + S.goal + ' 句 · 今日已学 ' + goalTodayN() + ' 句'); break; }
     case 'trimRestore': {
       const b = S._trimBackup;
       if (!b || !b.items) { toast('没有可恢复的记录'); break; }
