@@ -9833,8 +9833,9 @@ function viewStory(id) {
     const _toks = String(ln[1]).split(/\s+/).filter(Boolean);
     const words = _toks.map((t, ti) => {
       const k = wordTokenOf(t);
-      const cls = newW[k.toLowerCase()] ? 'nw' : '';
-      return `<span class="w ${cls}" data-act="word" data-w="${esc(k)}"${wordCtxAttrs(_toks, ti)}>${esc(t)}</span>`;
+      const lk = k.toLowerCase();
+      const cls = (newW[lk] || (S.tough && S.tough[lk] && !(S.known && S.known[lk]))) ? 'nw' : '';
+      return `<span class="w ${cls}" data-act="word" data-w="${esc(k)}"${newW[lk] ? ' data-nw="1"' : ''}${wordCtxAttrs(_toks, ti)}>${esc(t)}</span>`;
     }).join(' ');
     return `<div class="rdline ${isYou ? 'you' : ''}" id="rdl${i}">
       <div class="rdwho">${esc(isYou ? (ln[0] === 'You' || ln[0] === '你' ? '你' : ln[0]) : ln[0])}</div>
@@ -18340,7 +18341,7 @@ function cardQuiz() {
   </div>`;
 }
 
-function sentSheetClose() { const el = document.getElementById('sentSheet'); if (el) el.remove(); }
+function sentSheetClose() { const el = document.getElementById('sentSheet'); if (el) { el.remove(); ppSheetTrapRelease(); } }
 function showSentList(kind) {
   if (!L) return;
   const gs = L.grades || {};
@@ -18360,6 +18361,7 @@ function showSentList(kind) {
         </div>`).join('') : '<div class="empty">这一格还没有句子</div>'}</div>
     </div>`;
   document.body.appendChild(wrap);
+  ppSheetTrapAcquire();   /* 句单同样：边缘返回先关句单不退页 */
   /* 句单也能下滑/右划关（以前只有点遮罩/✕，返回还退页）：横向右划不看滚动位置，
      下滑只在列表滚到顶时接管，不抢正常滚动。 */
   (function () {
@@ -20376,6 +20378,88 @@ function finishSub() {
 }
 
 /* ================= 弹层 ================= */
+/* 边缘返回先关弹窗、不退页面（2026-12-31 王朋真机截图：点词弹窗开着，
+   屏幕边划后主页跑了、弹窗还挂着）。根因：浏览器/系统边缘返回走的是
+   history 后退，hash 直接退回上一页，绕过 __backSmart 先关弹层的逻辑；
+   而 #mask/#sentSheet 在 render() 重绘范围之外，换页也不关，就挂在新页上。
+   修法两层：
+   1) 弹窗打开时压一条同址 history 记录（hash 不变）：边缘返回先被这条
+      记录吃掉，popstate 只关最上层弹窗，页面原地不动。手动关弹窗时
+      把这条记录退掉，不留尾巴；关完马上又打开则复用，不叠记录。
+   2) 任何 hash 变化（底栏/按钮/边缘返回真退页）同步关全部弹窗，
+      不许弹窗跟到新页面。随身听本体跨页保留，只收它的子面板。 */
+let _ppTrapPopping = false;          /* 我们主动退掉陷阱记录时，popstate 别误判 */
+let _ppTrapStale = [];               /* 弹窗里点按钮跳页后，陷阱记录留在新页下面 */
+let _ppPrevHash = location.hash || '';
+function ppPopupOpen() {
+  return (typeof sheetIsOpen === 'function' && sheetIsOpen()) || !!document.getElementById('sentSheet');
+}
+function ppSheetTrapAcquire() {
+  try {
+    if (history.state && history.state.ppSheet) return;   /* 已在陷阱记录上，复用 */
+    history.pushState({ ppSheet: 1 }, '', location.href);
+  } catch (e) { /* pushState 不可用（个别 WebView）：退到 hashchange 关弹窗兜底 */ }
+}
+function ppSheetTrapRelease() {
+  if (ppPopupOpen()) return;                              /* 还有一层弹窗开着，不退记录 */
+  const h = location.hash || '';
+  setTimeout(function () {
+    if (ppPopupOpen()) return;                            /* 关完马上又打开：复用这条记录 */
+    if ((location.hash || '') !== h) {                    /* 关弹窗后已跳页：记录留在下面 */
+      if (_ppTrapStale.indexOf(h) < 0) _ppTrapStale.push(h);
+      return;
+    }
+    try {
+      if (!(history.state && history.state.ppSheet)) return;
+      _ppTrapPopping = true;
+      history.back();                                     /* 退回页面本身那条，hash 不变不重绘 */
+    } catch (e) { _ppTrapPopping = false; }
+  }, 0);
+}
+function ppCloseAllPopups() {
+  const ss = document.getElementById('sentSheet');
+  if (ss) ss.remove();
+  if (typeof sheetIsOpen === 'function' && sheetIsOpen()) closeSheet();
+  document.querySelectorAll('.modal.open,.drawer.open').forEach(el => el.classList.remove('open'));
+  try {
+    if (typeof LI !== 'undefined' && LI && (LI.pick || LI.listOpen || LI.catPick)) {
+      LI.pick = null; LI.listOpen = false; LI.catPick = false;
+      if (typeof renderListen === 'function') renderListen();
+    }
+  } catch (e) { errLog('15-flow:closePopupsListen', e && e.message); }
+}
+try {
+  window.addEventListener('popstate', function () {
+    const h = location.hash || '';
+    const sameHash = h === _ppPrevHash;
+    _ppPrevHash = h;
+    if (_ppTrapPopping) { _ppTrapPopping = false; return; }
+    if (ppPopupOpen()) {
+      /* 边缘返回被陷阱记录吃掉：只关最上层弹窗，页面不动。
+         若这次后退同时换了页（hash 变了），hashchange 还会把剩下的全关。 */
+      const ss = document.getElementById('sentSheet');
+      if (ss) { ss.remove(); ppSheetTrapRelease(); }
+      else closeSheet();
+      if (ppPopupOpen()) ppSheetTrapAcquire();   /* 还叠着一层：重新压记录，下一次返回再关它 */
+      return;
+    }
+    /* 跳页后陷阱记录成重复页：后退落到它上面先停（页面已正确恢复），
+       再退一次落到页面本身那条（hash 没变）就直接转发真后退，不让用户多退一次 */
+    if (sameHash && !(history.state && history.state.ppSheet)) {
+      const i = _ppTrapStale.indexOf(h);
+      if (i >= 0) { _ppTrapStale.splice(i, 1); try { history.back(); } catch (e) {} }
+    }
+  });
+  window.addEventListener('hashchange', function () {
+    const prev = _ppPrevHash, h = location.hash || '';
+    _ppPrevHash = h;
+    if (ppPopupOpen()) {
+      /* 弹窗开着跳页：陷阱记录留在旧页下面，记下来免得后退时多退一次 */
+      if (prev !== h && _ppTrapStale.indexOf(prev) < 0) _ppTrapStale.push(prev);
+      ppCloseAllPopups();                                 /* 换页同步关弹窗，不跟到新页 */
+    }
+  });
+} catch (e) { errLog('15-flow:sheetTrap', e && e.message); }
 let _sheetCloseTimer = null;
 function openSheet(html) {
   /* 快速关→开：先掐掉上一次关闭的 180ms 定时器并摘 .off，
@@ -20385,6 +20469,7 @@ function openSheet(html) {
   $('#sheet').innerHTML = '<div class="grab"></div>' + html;
   $('#mask').classList.remove('off');
   $('#mask').classList.add('on');
+  ppSheetTrapAcquire();   /* 边缘返回先关弹窗不退页 */
   /* A16：弹层内容是在 render() 之外注入的，不补这一行，层里的纯图标按钮就没有无障碍名 */
   if (typeof a11yPatch === 'function') a11yPatch();
   if (typeof a11yEnhance === 'function') a11yEnhance();   /* P2：弹层里可点 div 补 role/tabindex */
@@ -20396,6 +20481,7 @@ function closeSheet() {
   if (_sheetCloseTimer) { clearTimeout(_sheetCloseTimer); _sheetCloseTimer = null; }
   m.classList.remove('on'); m.classList.remove('off');
   const sh = $('#sheet'); if (sh) { sh.innerHTML = ''; sh.style.transform = ''; sh.style.opacity = ''; sh.style.transition = ''; }   /* 关掉就清 DOM：备份码/PIN 不留在页面里 */
+  ppSheetTrapRelease();   /* 手动关：退掉陷阱记录，不让下一次边缘返回被空吃 */
 }
 function sheetIsOpen() { const m = document.getElementById('mask'); return !!(m && m.classList.contains('on') && !m.classList.contains('off')); }
 /* 全局弹窗关闭（1.0.26 王朋反馈：不点关闭一直在）：点外面 / 下滑或右划拖关 /
@@ -23925,7 +24011,10 @@ function markSpans(en, opt) {
   return toks.map(function (t, i) {
     const k = wordTokenOf(t);
     const click = opt.click ? ` data-act="word" data-w="${esc(k)}"${wordCtxAttrs(toks, i)}` : '';
-    return `<span class="w"${click}>${esc(t)}</span>`;
+    /* 手动标的生词（S.tough）全课标黄，认识了（S.known）不标；按人保存 */
+    const lk = String(k).toLowerCase();
+    const nw = (typeof S !== 'undefined' && S.tough && S.tough[lk] && !(S.known && S.known[lk])) ? ' nw' : '';
+    return `<span class="w${nw}"${click}>${esc(t)}</span>`;
   }).join(' ');
 }
 function wordSpans(en) { return markSpans(en, { click: true }); }
@@ -24610,6 +24699,13 @@ function showWord(w, ctx) {
     ${(function () {
       const fv = (S.favW || []).some(x => String(x).toLowerCase() === k);
       return `<button id="wFavBtn" class="btn ${fv ? 'primary' : 'soft'} block mt16" data-act="wordFav" data-w="${esc(k)}">${fv ? '★ 已收藏，点一下取消' : '☆ 收藏这个词'}</button>`;
+    })()}
+    ${(function () {
+      const know = !!(S.known && S.known[k]), tough = !!(S.tough && S.tough[k]);
+      return `<div class="row mt8" style="gap:8px">
+      <button class="btn ${know ? 'primary' : 'soft'}" style="flex:1" data-act="wordKnow" data-k="${esc(k)}">${know ? '✓ 认识了（已去掉标注）' : '✓ 认识了，去掉标注'}</button>
+      <button class="btn ${tough ? 'primary' : 'ghost'}" style="flex:1" data-act="wordNo" data-k="${esc(k)}">${tough ? '✗ 已标为生词' : '✗ 不认识，标为生词'}</button>
+    </div>`;
     })()}
     <div class="row mt8" style="gap:8px">
       <button class="btn soft" style="flex:1" data-act="play" data-en="${esc(sayW)}"${ctxAttrs}>🔊 听原速</button>
@@ -25406,14 +25502,30 @@ function ppKeepTop(el, fn) {
    以前每点一次整页 render，长故事页闪跳还丢阅读位置。 */
 function ppWordTagPaint(el, k) {
   try {
-    const row = el.closest('.nwr'); if (!row) { render(); return; }
+    /* 句中标黄同步：认识了去黄，标为生词加黄，取消后生词表原词恢复标黄 */
+    const know0 = !!(S.known && S.known[k]), tough0 = !!(S.tough && S.tough[k]);
+    document.querySelectorAll('[data-act="word"][data-w]').forEach(sp => {
+      if (String(sp.dataset.w).toLowerCase() !== k) return;
+      sp.classList.toggle('nw', tough0 || (sp.dataset.nw === '1' && !know0));
+    });
+    /* 词卡弹窗里的认识/生词按钮同步状态 */
+    document.querySelectorAll('[data-act="wordKnow"][data-k],[data-act="wordNo"][data-k]').forEach(b => {
+      if (b.dataset.k !== k || b.closest('.nwr')) return;
+      const isKnow = b.dataset.act === 'wordKnow', on = isKnow ? know0 : tough0;
+      b.className = 'btn ' + (on ? 'primary' : isKnow ? 'soft' : 'ghost');
+      b.textContent = isKnow ? (on ? '✓ 认识了（已去掉标注）' : '✓ 认识了，去掉标注') : (on ? '✗ 已标为生词' : '✗ 不认识，标为生词');
+    });
     const know = !!(S.known && S.known[k]), tough = !!(S.tough && S.tough[k]);
-    row.classList.toggle('done', know);
-    row.querySelectorAll('[data-act="wordKnow"],[data-act="wordNo"]').forEach(b => {
+    document.querySelectorAll('.nwr').forEach(r => {
+      const bk = r.querySelector('[data-act="wordKnow"][data-k]');
+      if (!bk || bk.dataset.k !== k) return;
+      r.classList.toggle('done', know);
+      r.querySelectorAll('[data-act="wordKnow"],[data-act="wordNo"]').forEach(b => {
       const isKnow = b.dataset.act === 'wordKnow', on = isKnow ? know : tough;
       b.classList.toggle('on', on);
       b.textContent = isKnow ? (on ? '✓ 会了' : '会了') : (on ? '✗ 不会' : '不会');
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
     });
     const cnt = document.getElementById('nwCount');
     if (cnt) {
@@ -37683,13 +37795,23 @@ function unitReadings() {
 }
 function urDone(id) { return !!(S.ureadDone && S.ureadDone[id]); }
 function urMarkNew(en, words) {
-  /* 生词标黄：本篇生词表里的词在句中高亮，点词查义（既有 word 入口） */
-  let html = esc(en);
-  (words || []).forEach(w => {
-    const re = new RegExp('\\b(' + w.w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + 's?)\\b', 'i');
-    html = html.replace(re, '<span data-act="word" data-w="' + esc(w.w) + '" style="background:rgba(246,212,124,.55);border-radius:4px;padding:0 2px;cursor:pointer">$1</span>');
-  });
-  return html;
+  /* 生词标黄可控（王朋2026-12-31）：本篇生词表里的词标黄；点词卡里点「认识了」
+     就去掉标注（S.known，按人保存），点「标为生词」手动加标注（S.tough），
+     手动标的词不在生词表也标黄。data-nw=1 记原始生词表身份，取消认识后恢复。 */
+  const list = {};
+  (words || []).forEach(w => { list[String(w.w).toLowerCase()] = w.w; });
+  return String(en || '').split(/(\s+)/).map(tok => {
+    if (!tok || /^\s+$/.test(tok)) return tok;
+    const m = tok.match(/^([^A-Za-z']*)([A-Za-z][A-Za-z'-]*)([^A-Za-z']*)$/);
+    if (!m) return esc(tok);
+    const base = m[2].toLowerCase().replace(/'s$/, '');
+    const inList = list[base] || list[base.replace(/s$/, '')];
+    const key = inList ? String(inList).toLowerCase() : base;
+    const known = !!(S.known && S.known[key]);
+    const tough = !!(S.tough && S.tough[key]);
+    const cls = (tough || (inList && !known)) ? 'w nw' : 'w';
+    return esc(m[1]) + '<span class="' + cls + '" data-act="word" data-w="' + esc(key) + '"' + (inList ? ' data-nw="1"' : '') + ' style="cursor:pointer">' + esc(m[2]) + '</span>' + esc(m[3]);
+  }).join('');
 }
 function urLineHtml(sub, x, i) {
   const mine = x.role === 'me';
@@ -37769,8 +37891,12 @@ function viewUnitRead(id) {
       <div class="row mt8" style="gap:8px"><button class="btn sm ghost" data-act="play" data-en="${esc(x.en)}" data-story="${esc(urStoryKey(sub, 'p', i, x.en))}">🔊 听一句</button><button class="btn sm ghost" data-act="shadow" data-en="${esc(x.en)}" data-story="${esc(urStoryKey(sub, 'p', i, x.en))}">🎤 跟读</button></div>
     </div>`).join('')}
   </div>
-  <div class="card tight mt10"><b>生词（点词查）</b>
-    <div class="row mt8" style="gap:8px;flex-wrap:wrap">${(sub.words || []).map(w => `<button class="btn sm ghost" data-act="word" data-w="${esc(w.w)}">${esc(w.w)} ${esc(w.phon)} · ${esc(w.cn)}</button>`).join('')}</div>
+  <div class="card tight mt10"><b>生词（点词查）</b><span class="small muted"> 认识了点「会了」去掉标黄，不认识点「不会」加标注</span>
+    <div class="rdnw mt8">${(sub.words || []).map(w => { const key = String(w.w).toLowerCase(); const know = !!(S.known && S.known[key]); const tough = !!(S.tough && S.tough[key]); return `<div class="nwr ${know ? 'done' : ''}">
+      <button class="nwbtn" data-act="word" data-w="${esc(w.w)}">${esc(w.w)} ${esc(w.phon)} · ${esc(w.cn)}</button>
+      <button class="tag ${know ? 'on' : ''}" data-act="wordKnow" data-k="${esc(key)}">${know ? '✓ 会了' : '会了'}</button>
+      <button class="tag nono ${tough ? 'on' : ''}" data-act="wordNo" data-k="${esc(key)}">${tough ? '✗ 不会' : '不会'}</button>
+    </div>`; }).join('')}</div>
   </div>
   <div class="card tight mt10"><b>知识点概括</b>
     ${(sub.points || []).map(p => `<p class="small" style="line-height:1.65;margin:8px 0 0">· ${esc(p)}</p>`).join('')}
