@@ -1,8 +1,8 @@
 {
-  "v": "1.0.63",
+  "v": "1.0.67",
   "code": 47,
-  "ver": "1.0.63",
-  "versionName": "1.0.63",
+  "ver": "1.0.67",
+  "versionName": "1.0.67",
   "versionCode": 47,
   "apk": "app.apk",
   "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.62/app.apk",
@@ -11,8 +11,8 @@
   "apk_md5": "a26861607a2a5e2174e6ec6a2f46a922",
   "apk_sha256": "75b9c5cb36bd0f57c3ae8f272461910f7c2f9fc38e22bfdc4a706cfeafbc12a2",
   "apk_bytes": 11537239,
-  "html_md5": "0704375587ebae05527c8a91ec4694a9",
+  "html_md5": "fa8bd5a1122cca6195c230cfa06c9159",
   "roll": 100,
-  "sig": "DwbSh6WAwbiLDpxCsYU6p/5qmeU0utzexfQrcn8IhwKRGulXeIXEL85UQ3nB6rLaQ/01Ps73CVhbA/vUF/Xs9YG4ZkXsIZ2hmjMc7E28j3zPfhd/hHGMoKvy8ThRXett/XOwOKITuf9WXP2YcrAZhPpI7BKaKtTitIz4PWGXrIsNV29FT+tG21u4ZJi3sppICp0VJyDQBWSuwZ7Ibt7te86528LauAkyaDcX/J2WQDsi87xxvdpypR1ykipVml/1ayeEbVfCzOCsz1Ni+Le+tZwRc5+rnR3DH34zrE1B+WJpR7z/ucm4iSznFRk6PTehGCK0I82eJSryy32Aa02pw6RHSLS+SU2qPoFoh82cV5/6l/ABeclzfP2W+PQa0WPP+mUaok6fmFPecEyCtJsA5qFn3xz1tD5FiyoVPPHLWf6QNPxROiYzfRb8O2iD7tFUebpj++KbhURQ90DI6GGqmh8RZeCfm/GsVU7CSvbUdvjenZFDsgxbqY5M6CRhdnH2",
-  "sig2": "PDOjIeAkAKYSYrS0pK+50L/pf1Z8q6Swc3+NAbL/Smeon9lJFBbbikb35/WPbOxhLmR90bfb6hgOeRHwA8f5fRlS5hTMnX+owFYslDxtJ2KGDPvMyFcxT/Kgioaob7Twtykfi8QV7snj6q2i/1fAbtGHw7tKHgLq2EtKUkUhInR9TwfOhaN6rpwbccZib+gXPJwnsePssX0Y4hDD6OBzUNEEFveBrMfwaBES/rm2dJZ/6VA9mG4JyxRPfoEfgeEc325Tvj0OcJron0DnlwWWj1ojDH1N+GQjPYT/MUyHUzXx7C262jSNUeLJEGIsd61DqRMIkMl6mV56dzQT1USDHLM7l/t+fqitXPYF02HdgFkmdWRA9MLGULvrZSRkTNficc55wlWI+aeUMiK0nAtWrMlw4p3kdR62Vx7Zdrqc+eRu6zNe9sPRD8ZvOb5H3b8rPr3LKxrZkoPBnLBRXCdAvgrWPpwOpGRA6DTJSmwYN/VpygQ28QO1oEGCEyRC33SG"
+  "sig": "HjVsF4U0pJZY3nGMtR8p7WnFXAwOLcgD5louKjdKd2Bd7vf67fwp/77sr+lI4RNo5SrTGt75Ntwf5vhol6nnJVfZXYCsd/jPwj37i/lTozqIn22LbnBC9iXTRsg940RlGOXTm3bM4/B2o1j2Jjeq7OIU/kTwkVouhPLv4ub606aM2Gb3m4ZFtQr44utapcmZ/Ap9hXzAFt7U12eXMEmsbvmCSZ4odh8NVQKcvyY/H1/k/v1c6/WYnLYn5ShaPbqmeiZC2xfJSsLsQmXWrV60pby0CAUsSlNxaeUcy1TOBoVf2gCYbOZHAPh4zLgzstXwX4+MFzV+heVoiv6kUz17pJ2oq1WewGVnMKEr+FFbrqMzjYgYPdwp8Uk2wmpbBhP8OaJR5QBElBazUTPZMUaCfXFH/JLGn6kkAvMGY8rT20LNKLJQPVjzMKIEPJUbDiwxnHAvGNKGb5r9tvdtfg2XGoll7P9pw7r5JWyKsVN2z0va6e/3CT74/TzFslWhyb1c",
+  "sig2": "M6rtYpwYLmMc/S8fvYarlPo0ecDaxLaxjRH6eEAs4Lbxa1sUylA/ywFTHAxtC3GolU2MuaEYMewPCba+qTEU3omjXrdP5uouzFQ4oZTCtu1TPnXOTBLyjLns+iWFskTmKEYFMkxQkj8Mw2bkbZBqKnqnrs1UuzWo84ZjTTSj6K/VmkHjdefQzbJ42ueW5hUJ4dPd5kN/a3UVkT5wBi4KQQP0ReGgO+sT0DUB1KWqWhYPierRJqwcBz123PUpNK4Y5G3YuQH+5jWpp+KfWu6b8scrOYXT5Y8Sf0ykOtuVFTaoUJAYQTwFV+hSIf/L3p95WZBUdPfoovjKZIK6RGZblyJzqxAGyt7K7izsoNZmND3yrIRy+7cm0cDs2wCeWR72W8pfzhZRk0OZSX1SHSLiHQaHl2Alg00j8fyKpWLMK7/GDlifg2vKmLR0v6naMtEL+8tLRA2FTSePyycnFlpn6MAeRtjL/a99IkoJAnmh3EIaLRdoTaDuvqdhMkCD1PGR"
 }
