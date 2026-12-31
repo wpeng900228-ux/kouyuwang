@@ -25464,6 +25464,9 @@ document.addEventListener('click', e => {
     return;
   }
   const act = el.dataset.act;
+  /* 选人 pp* 动作由 39-people 自己的监听器处理，这里放行，
+     否则落到 default 弹「这个按钮暂时用不了」误报（王朋真机截图） */
+  if (['ppPickFirst', 'ppSwitch', 'ppPickSwitch', 'ppPinManage', 'ppPinOk', 'ppPinRemove', 'ppPinForgot', 'ppPinCancel'].indexOf(act) >= 0) return;
   /* 设置类长页点哪停哪：分发前先记被点控件的视口位置（applyLook 改 zoom/主题
      之前），render() 同路由重绘后按锚点对回原位，见 17-phonrule ppAnchorCapture */
   try { if (typeof ppAnchorCapture === 'function') ppAnchorCapture(el); } catch (e) { errLog('18-events:ppAnchorCapture', e && e.message); }
@@ -37833,16 +37836,22 @@ function peopleFaceHtml(k, size) {
   const s = size || 52;
   return '<span style="width:' + s + 'px;height:' + s + 'px;border-radius:50%;overflow:hidden;display:inline-flex;line-height:0;background:#0d3b2e"><img src="' + src + '" width="' + s + '" height="' + s + '" alt="" style="width:' + s + 'px;height:' + s + 'px;object-fit:cover;display:block"></span>';
 }
+/* 爷爷奶奶已过世，不作学习者：选人页隐藏，对话里纪念出场保留（映射/称呼不动） */
+const PEOPLE_HIDDEN_PICK = ['elder', 'grandma'];
+function peoplePickKinds() {
+  return PEOPLE_KINDS.filter(function (k) { return PEOPLE_HIDDEN_PICK.indexOf(k) < 0; });
+}
 function peopleGridHtml(act) {
   const r = peopleReg();
+  const pickKinds = peoplePickKinds();
   /* 辈分称呼会重名（爸爸视角两个儿子、三个孙子），重名的加注王朋视角名区分；
      本人标“我”，免得妈妈视角自己和奶奶都叫妈妈、爸爸视角自己和爷爷都叫爸爸。
      首次选人还没视角，王朋标“我（店主）”，不和爸爸（爷爷的儿子）重名。 */
-  const names = PEOPLE_KINDS.map(function (k) { return personName(k); });
+  const names = pickKinds.map(function (k) { return personName(k); });
   const dup = {};
   names.forEach(function (n) { dup[n] = (dup[n] || 0) + 1; });
   return '<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px">' +
-    PEOPLE_KINDS.map(function (k, i) {
+    pickKinds.map(function (k, i) {
       const cur = PEOPLE_CUR === k;
       const locked = !!(r.pins[k] && r.pins[k].hash);
       let label = names[i];
@@ -37865,10 +37874,12 @@ function peopleFirstPick() {
     peopleGridHtml('ppPickFirst'));
 }
 function peopleSwitchSheet() {
+  const r = peopleReg();
+  const hasPin = !!(r.pins[myKind()] && r.pins[myKind()].hash);
   openSheet('<div class="h3">切换人</div>' +
     '<p class="small muted" style="line-height:1.6">现在是「' + myName() + '」。点谁就换成谁，进度金币各记各的。带 🔒 的要输密码。</p>' +
     peopleGridHtml('ppPickSwitch') +
-    '<button class="btn soft block mt10" data-act="ppPinManage" style="min-height:44px">给「' + myName() + '」设 / 改密码</button>');
+    '<button class="btn soft block mt10" data-act="ppPinManage" style="min-height:44px">给「' + myName() + '」' + (hasPin ? '改 / 去掉密码' : '设密码') + '</button>');
 }
 function peopleCardHtml() {
   return '<div class="card tight me-card ' + (typeof ME_TAB !== 'undefined' && ME_TAB === 'asset' ? 'on' : '') + '" data-me-group="asset">' +
@@ -37879,6 +37890,7 @@ function peopleCardHtml() {
 }
 function peopleDoSwitch(kind) {
   if (PEOPLE_KINDS.indexOf(kind) < 0) return;
+  if (PEOPLE_HIDDEN_PICK.indexOf(kind) >= 0) return; /* 爷爷奶奶不作学习者 */
   if (kind === PEOPLE_CUR) { closeSheet(); return; }
   /* 切人前先把当前人的金币事务结清：结不清（存储满）就不切，
      免得事务日志切人后退/扣到新人钱包（B路审计实测串过币） */
@@ -37925,16 +37937,24 @@ function peoplePinHash(salt, pin) {
   return '';
 }
 function peoplePinPrompt(kind, mode) {
-  /* mode: verify 切换验证 / set 设新密码 / admin 管理员重置验证 */
+  /* mode: verify 切换验证 / set 设新密码 / remove 去掉密码（验当前密码）/ admin 管理员重置验证 */
   /* 标题按当前选人的辈分称呼：孩子切换到爸爸（他的爷爷）不能显示「爸爸」 */
-  const title = mode === 'set' ? '给「' + personName(kind) + '」设 4 位密码'
+  const r = peopleReg();
+  const hasPin = !!(r.pins[kind] && r.pins[kind].hash);
+  const title = mode === 'set' ? '给「' + personName(kind) + '」' + (hasPin ? '改' : '设') + ' 4 位密码'
+    : mode === 'remove' ? '去掉「' + personName(kind) + '」的密码'
     : mode === 'admin' ? '输管理员 PIN 重置「' + personName(kind) + '」的密码'
     : '「' + personName(kind) + '」设了密码，输密码切换';
+  const hint = mode === 'set' ? '设了以后，别人切换到你名下要先输这个密码。不设也可以，点下面取消。'
+    : mode === 'remove' ? '输现在的密码确认，去掉以后切换到你名下就不用输密码了。忘了现在的密码，可以用管理员 PIN 去掉。'
+    : mode === 'admin' ? '输对了就清除这个人的密码。'
+    : '输对了就切换。';
   openSheet('<div class="h3">' + title + '</div>' +
-    '<p class="small muted" style="line-height:1.6">' + (mode === 'set' ? '设了以后，别人切换到你名下要先输这个密码。不设也可以，点下面取消。' : '输对了就切换。') + '</p>' +
-    '<input id="ppPinIn" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="' + (mode === 'admin' ? 6 : 4) + '" autocomplete="off" placeholder="' + (mode === 'admin' ? '管理员 PIN' : '4 位数字') + '" style="width:100%;box-sizing:border-box;padding:14px;font-size:20px;text-align:center;letter-spacing:8px;border-radius:12px;border:1px solid var(--line,#2a4a3a);background:transparent;color:inherit;margin-top:10px">' +
-    '<button class="btn primary block mt10" data-act="ppPinOk" data-k="' + kind + '" data-m="' + mode + '" style="min-height:48px">确定</button>' +
-    (mode === 'verify' ? '<button class="btn ghost block mt8" data-act="ppPinForgot" data-k="' + kind + '" style="min-height:44px">忘了密码（管理员重置）</button>' : '') +
+    '<p class="small muted" style="line-height:1.6">' + hint + '</p>' +
+    '<input id="ppPinIn" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="' + (mode === 'admin' ? 6 : 4) + '" autocomplete="off" placeholder="' + (mode === 'admin' ? '管理员 PIN' : mode === 'remove' ? '现在的 4 位密码' : '4 位数字') + '" style="width:100%;box-sizing:border-box;padding:14px;font-size:20px;text-align:center;letter-spacing:8px;border-radius:12px;border:1px solid var(--line,#2a4a3a);background:transparent;color:inherit;margin-top:10px">' +
+    '<button class="btn primary block mt10" data-act="ppPinOk" data-k="' + kind + '" data-m="' + mode + '" style="min-height:48px">' + (mode === 'remove' ? '确认去掉密码' : '确定') + '</button>' +
+    (mode === 'set' && hasPin ? '<button class="btn ghost block mt8" data-act="ppPinRemove" data-k="' + kind + '" style="min-height:44px">去掉密码（不用密码了）</button>' : '') +
+    (mode === 'verify' || mode === 'remove' ? '<button class="btn ghost block mt8" data-act="ppPinForgot" data-k="' + kind + '" style="min-height:44px">忘了密码（管理员重置）</button>' : '') +
     '<button class="btn ghost block mt8" data-act="ppPinCancel" style="min-height:44px">取消</button>');
   setTimeout(function () { const i = document.getElementById('ppPinIn'); if (i) i.focus(); }, 60);
 }
@@ -37975,7 +37995,27 @@ function peoplePinSubmit(kind, mode) {
     try { GIFT_PIN_FAILS = 0; GIFT_PIN_LOCK_UNTIL = 0; if (typeof giftPinLockSave === 'function') giftPinLockSave(); } catch (e) {}
     delete r.pins[kind]; peopleRegSave(r);
     toast('已清除「' + personName(kind) + '」的密码');
-    peopleDoSwitch(kind);
+    if (kind === PEOPLE_CUR) { closeSheet(); try { render(); } catch (e) {} }
+    else peopleDoSwitch(kind);
+    return;
+  }
+  if (mode === 'remove') {
+    /* 去掉密码：只能去掉自己的，输当前密码确认；输错计数/锁定与切换验证共用 */
+    if (kind !== myKind() || !PEOPLE_CUR) { toast('只能去掉自己的密码'); return; }
+    const rec0 = r.pins[kind];
+    if (!rec0 || !rec0.hash) { closeSheet(); toast('「' + PEOPLE_NAMES[kind] + '」本来就没有密码'); return; }
+    if (rec0.until && Date.now() < rec0.until) { toast('输错太多次，等几分钟再试'); return; }
+    if (peoplePinHash(rec0.salt, pin) === rec0.hash) {
+      delete r.pins[kind]; peopleRegSave(r);
+      closeSheet(); toast('「' + PEOPLE_NAMES[kind] + '」的密码已去掉');
+      try { render(); } catch (e) {}
+    } else {
+      rec0.fails = (rec0.fails || 0) + 1;
+      if (rec0.fails >= 5) { rec0.until = Date.now() + 5 * 60 * 1000; rec0.fails = 0; }
+      peopleRegSave(r);
+      toast('现在的密码不对');
+      if (inp) { inp.value = ''; inp.focus(); }
+    }
     return;
   }
   /* verify */
@@ -38005,6 +38045,7 @@ document.addEventListener('click', function (e) {
     else peopleDoSwitch(k);
   }
   else if (act === 'ppPinManage') { peoplePinPrompt(myKind(), 'set'); }
+  else if (act === 'ppPinRemove') { peoplePinPrompt(k, 'remove'); }
   else if (act === 'ppPinOk') { peoplePinSubmit(k, b.getAttribute('data-m')); }
   else if (act === 'ppPinForgot') {
     if (typeof giftPinState === 'function' && giftPinState() === 'unset') {
