@@ -1,18 +1,18 @@
 {
-  "v": "1.0.72",
+  "v": "1.0.73",
   "code": 47,
-  "ver": "1.0.72",
-  "versionName": "1.0.72",
+  "ver": "1.0.73",
+  "versionName": "1.0.73",
   "versionCode": 47,
   "apk": "app.apk",
   "apk2": "https://github.com/wpeng900228-ux/kouyuwang/releases/download/app-v1.0.62/app.apk",
   "at": "2026-12-31",
-  "note": "11.79 更新：修复发版与更新链路——备用下载通道与主通道同等校验（只认已验签清单 + 校验码 + 官方域名），更新更安全；发版脚本全面加固，版本清单签名校验更严格。保留全部学习进度、金币、考试、打卡、离线包与跟读打分规则，覆盖安装进度不变。",
+  "note": "1.0.73 修复语音包分片下载：raw 对 gzip 流做 Range 给空体（0/524288），改走 GitHub API identity 分片续传，毒镜像立即拉黑，整包兜底。保留进度金币语音包。",
   "apk_md5": "a26861607a2a5e2174e6ec6a2f46a922",
   "apk_sha256": "75b9c5cb36bd0f57c3ae8f272461910f7c2f9fc38e22bfdc4a706cfeafbc12a2",
   "apk_bytes": 11537239,
-  "html_md5": "0f9ccfa71cc954e465b0cf4dbdd7ceec",
+  "html_md5": "1e2b9e22b8107a1e5130a33b39c02745",
   "roll": 100,
-  "sig": "gazXXJ3hgqvZRTZkrPeG6/ZM5OdHGo6skyGwMLEYRZCO0YnVG8CdbhGF/UnzbRfL7BiCvqQRVpSZ8PYSmlAtsNd6ylYrfVkoQWJAY9JPf8wBL197E3UW/u6EEl5Vyqm7hCeQDS6fQ41HbzmWUu1+Cg02u5LrM3AC+cxllbHHaaBLEUPFxtFwDf0LiU0zni7fIxjRl1Yd4/72sDmnQ6zHbPiSMxDmZ2Z0qPDogtKklveP0yu+XSJuJtdfO4lMTZrYHmY/QSiNjvgZswsMMBFph9Pn2I6vDnP01NNZctmuSz9X2B0wnaPENBcRj4KeucIczJ149S8U2l9Vel4Cm2WqN9Tjakf0Z6NK7xb0Y3T8xDl7Z4JTKtkspqCeImhJutZf7w7NKcQnpiXH3VbyjqGT7yBHtA78sJHLvmNh/Q/AP/8a8U+FTie/kGkI9QZot2rFAlnvZcvrQrsBKgTWtHRcGA4DMSI2EqjcZj9IexPm+olelqPyghJCryCIQMwE4l3E",
-  "sig2": "I9FhCSNpp3LTrR8kEWwG6Jld5TRsWeqwu6l+ch2bBJ6H87QLhvyszAygaaqPUEwY4J8o9KW4sy650BRjtmjwflEw7Lu3ycCJZQdAPd8k2h7m/6IbzobqWugfB7g1YIhqc2tqWTzV8cXWD5P/44YVx8uXb3jfzjEmhCnF/ohUiUjKdCDbJXFo6Fx+rvlZbFrEcx4MAly5ofARNXXyikBrcMP0m5DyP8O2D6kTJtaEvHdwK6yfoGsoihztlmW0DahbCa0eCvVZSkaSCwPnpG/RkFBZuLgyZ0o6FtaIKNYNAUrqFX8WlhybLV/q31muUp3WEA+sti7o4rJgbxsK8FQy6hFYDVgfp1imnhrR4g1yyMIapazn1ZKEhFJ6ojxSR3pMBjVqVZZ8oGTzxCbgPjxEfH/0ZzD+73qwoyNQldRLKtWNgp3+ndwOPLPpU3rgv6xeotTltcDqXVb50X7rhwmon+smxl6e0y6Qqz3Tdwg18HNfIanW/Aw1f4g/Naob4t0h"
+  "sig": "v4ck94MXKe5iEDn+K723+Hk8Euqpqg/Ji5YdsAcTuvuj/3l3kYT8yCzmlrdWQkAlW0dETLiv3T53fchdKQU0d0IjwAxq9u8zRrxfSQZpi+UWkjCuh3ZitM9zS8sOfmghRylbMhbEyUdI2DBRiglilCrJOjN1+EKQQ49jBOYKeOUSord+JhX4tSz4BXyraiy7BS+SrwR2JqpbLFcp5wyZSjxDreANVdB0hMKKrkUNARwyhhOHw8si6dbeNhhazjfIK29pvYyLWZjBwwS8OFkih7cIyXZC5YUXpq55e+q6ZWVHYAoLIGlw7xE0BM1IC1BFFADoMNGwgWbfjQSI6xbIH3FHwEVz/SjDP5yy89ZlFqfWNRQFQjO0sHaZ72BUEobbJYEAtqxPi1vxHI/o/CgXGvdAGCFPXTFLzQ13/36hOKuSttNS+xknGF0bnH2esautq2MHtaEIeEoOcM06CJNLib0L2C28rJmlLe7AxGmbdbWEwPBIf7luK0U+lzWXsn+k",
+  "sig2": "kFb5RkQkYaKndlv6b7SK/JxfCihaOeqzxgw2NhlCq0k2wfqjYi+9uSmWnngygg0xQTqeHrbT88o7B5UoD5zDnyFRRwZr95YHlwnNpj/hoq86GGN1r5OM7LCILRtyj3eSENWFr+jm7rM9Ib4KEir4EIzB8jGIbilPTTcpjyLMOB2qKFicx+mOxL1eigfaE17LiYjHv6ucrQDQ9nFqw9LcBbl9rM936e3u6hGFm1gOjCPrP2vz7rFWsjcqJFMT9ybKbzwN55jT5K3UDpYx7AT2HkfZ2lRtmLSHZPW6ARVVuhK544HsbcjWqXHK816it3pzHgc7LAuQDmfpdyWkd0I8JXV6PqPtIyZWd09p7/X+vZoVMks7W4WEJ//RjucrRF7Y2d1gsN+TBZPaTdsxOKdB+LivTFMJfn8Uwa3plcQiIOavV4/HxrWHuuWSebeI8B6/s5oVck3wHvuwOzHQsfgL11JQgQVoHwZPijk8m3ajGf4qCb6vt8eRqV6frVSnxtb0"
 }
