@@ -1,0 +1,127 @@
+{
+ "ver": 2,
+ "accent": "gb",
+ "era": "gb-fullfix-overlay-v2-20270102",
+ "files": [
+  {
+   "file": "nv_gb-common-f_v2overlay.ppv",
+   "vol": "gb-common-f",
+   "part": 1,
+   "parts": 1,
+   "n": 117,
+   "bytes": 857874,
+   "sha256": "6b75e564e4aebdf508c74d82aec0dd74f13aa92de582626d95330cb61dd91660",
+   "payload_sha256": "94f219626ff65ea34e94d852447a91be7f2a5be38556f862d18017b8f476dcaf"
+  },
+  {
+   "file": "nv_gb-common-m_v2overlay.ppv",
+   "vol": "gb-common-m",
+   "part": 1,
+   "parts": 1,
+   "n": 26,
+   "bytes": 568086,
+   "sha256": "3518315b7579d15fdb1adca90e7b16c9851036b5fe53d587e37d516a5d1bd812",
+   "payload_sha256": "784511f1e72bfe0baaaf2ff4d5cd7a46f44bca904608b2d13e8b84df2f89c458"
+  },
+  {
+   "file": "nv_gb-common-role_v2overlay.ppv",
+   "vol": "gb-common-role",
+   "part": 1,
+   "parts": 1,
+   "n": 101,
+   "bytes": 2176961,
+   "sha256": "91d2dcc8e2b99515c93efd907dd7a66e7c1a1473b0186baa579c60ff387584fa",
+   "payload_sha256": "2ca487a987d8512c5daa4ac49cd065810dc5cd0b43063f59f231afc33f6e9160"
+  },
+  {
+   "file": "nv_gb-daily-f_v2overlay.ppv",
+   "vol": "gb-daily-f",
+   "part": 1,
+   "parts": 1,
+   "n": 34,
+   "bytes": 749164,
+   "sha256": "83744c54418c166469faab4c5af2d5fd9df263d90adf2b86de0f70bcf745bb41",
+   "payload_sha256": "bd905d160ac0382104d50adea8c81c30ce410f397a6050dc623e62532b158ed7"
+  },
+  {
+   "file": "nv_gb-daily-m_v2overlay.ppv",
+   "vol": "gb-daily-m",
+   "part": 1,
+   "parts": 1,
+   "n": 43,
+   "bytes": 1216330,
+   "sha256": "313a32fcf393c6328303e4c2a4cf4aa2857620b4d6d83c4895df9ec7ef00823b",
+   "payload_sha256": "0f782f2a4c1cb51811abc3661b66f28d0325046c977c378310b44078e13d7b2d"
+  },
+  {
+   "file": "nv_gb-daily-role_v2overlay.ppv",
+   "vol": "gb-daily-role",
+   "part": 1,
+   "parts": 1,
+   "n": 290,
+   "bytes": 8255107,
+   "sha256": "59ad66c5b649e0e520b4952ea9a006cadc89ea7f9b03f6565edd5b6ecc626c39",
+   "payload_sha256": "e49cdcdc1fc7d9970da05705ff76cee8dba8d357550c2d7710e662d917009294"
+  },
+  {
+   "file": "nv_gb-merchant-f_v2overlay.ppv",
+   "vol": "gb-merchant-f",
+   "part": 1,
+   "parts": 1,
+   "n": 129,
+   "bytes": 2915025,
+   "sha256": "ea397a8994d0b1d67a372dccc4db8f1f3bac8b9549cfa661f63d4790e797c3f2",
+   "payload_sha256": "77398dbb47e55e4edbf2dc3c39d6ca1ee028fa8663e15106424dc6c054bab52b"
+  },
+  {
+   "file": "nv_gb-merchant-m_v2overlay.ppv",
+   "vol": "gb-merchant-m",
+   "part": 1,
+   "parts": 1,
+   "n": 87,
+   "bytes": 2342384,
+   "sha256": "333b2b4fea57271a25c892380506eccc575d3ae5bd24d78925dcac4b5bce4560",
+   "payload_sha256": "04d056754226a04700b9751a1f041df59bf5feb7b87b4c8ab9a8cb3c6531ba84"
+  },
+  {
+   "file": "nv_gb-merchant-role_v2overlay.ppv",
+   "vol": "gb-merchant-role",
+   "part": 1,
+   "parts": 1,
+   "n": 455,
+   "bytes": 11611205,
+   "sha256": "e9a98e94cc4cea9a7def57afac5a58acbb7b9914a47aabe672cf9abc73911c37",
+   "payload_sha256": "f0a584ffd4e268dd6763c473d6ac1385d58050649f62092dff4cd003b210919e"
+  },
+  {
+   "file": "nv_gb-zero-f_v2overlay.ppv",
+   "vol": "gb-zero-f",
+   "part": 1,
+   "parts": 1,
+   "n": 12,
+   "bytes": 265982,
+   "sha256": "28d7e30189c6baf35d4baac2479810e6191b8418de37fd57bd26ab306c090120",
+   "payload_sha256": "408090ac548388af9af0e69a8d190029a310d58ed28065466a8c59a12b1a9f0d"
+  },
+  {
+   "file": "nv_gb-zero-m_v2overlay.ppv",
+   "vol": "gb-zero-m",
+   "part": 1,
+   "parts": 1,
+   "n": 38,
+   "bytes": 955482,
+   "sha256": "6c8d5a2e7d2ba6edf9347d97c56f07399bc102dc601d4ae3da833fa551b207ff",
+   "payload_sha256": "75bf2c65cdcb409f54f5d8a26cca21f0f31d3e0221ed29436c77b63e81991213"
+  },
+  {
+   "file": "nv_gb-zero-role_v2overlay.ppv",
+   "vol": "gb-zero-role",
+   "part": 1,
+   "parts": 1,
+   "n": 395,
+   "bytes": 9226898,
+   "sha256": "76786ee359b155cbf410a62454b3dfe7c9ce575e353e9766874316211d3c40a1",
+   "payload_sha256": "557249f07d954aeb51fe79fce7c54fe4f975fba4d7ea9ff5a870f18931dcfe40"
+  }
+ ]
+}
